@@ -5,6 +5,66 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.63.0] - 2026-12-01
+
+### Added
+
+- Schema `AcceptedTermsCreateResource409ResponseBody`
+- Schema `AlbumsArtistsUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsArtistsUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsCreateResource400ResponseBody`
+- Schema `AlbumsCreateResource403ResponseBody`
+- Schema `AlbumsDeleteResource400ResponseBody`
+- Schema `AlbumsDeleteResource403ResponseBody`
+- Schema `AlbumsItemsUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsItemsUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsUpdateResource400ResponseBody`
+- Schema `AlbumsUpdateResource403ResponseBody`
+- Schema `AlbumsUpdateResource503ResponseBody`
+- Schema `ArtistsCreateResource409ResponseBody`
+- Schema `ArtistsUpdateResource400ResponseBody`
+- Schema `ArtistsUpdateResource409ResponseBody`
+- Schema `ClientCertificatesCreateResource403ResponseBody`
+- Schema `ClientCertificatesCreateResource409ResponseBody`
+- Schema `ClientCertificatesOwnersReadMultiDataRelationship403ResponseBody`
+- Schema `ClientCertificatesReadById403ResponseBody`
+- Schema `ClientsCreateResource403ResponseBody`
+- Schema `ClientsDeleteResource403ResponseBody`
+- Schema `ClientsReadByFilter403ResponseBody`
+- Schema `ClientsReadById403ResponseBody`
+- Schema `ClientsUpdateResource403ResponseBody`
+- Schema `CollaborationInviteRedemptionsCreateResource503ResponseBody`
+- Schema `CollaborationInvitesCreateResource400ResponseBody`
+- Schema `CollaborationInvitesCreateResource403ResponseBody`
+- Schema `CollaborationInvitesCreateResource503ResponseBody`
+- Schema `CollaborationInvitesDeleteResource503ResponseBody`
+- Schema `ContentClaimsCreateResource409ResponseBody`
+- Schema `Default403ResponseBody`
+- Schema `FolderItemsCreateResource403ResponseBody`
+- Schema `FolderItemsCreateResource409ResponseBody`
+- Schema `FolderItemsCreateResource503ResponseBody`
+- Schema `FolderItemsDeleteResource403ResponseBody`
+- Schema `FolderItemsDeleteResource503ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship403ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship503ResponseBody`
+- Schema `FoldersCreateResource403ResponseBody`
+- Schema `FoldersCreateResource503ResponseBody`
+- Schema `FoldersDeleteResource403ResponseBody`
+- Schema `FoldersDeleteResource409ResponseBody`
+- Schema `FoldersDeleteResource503ResponseBody`
+- Schema `FoldersUpdateResource403ResponseBody`
+- Schema `FoldersUpdateResource503ResponseBody`
+- Schema `LyricsCreateResource409ResponseBody`
+- Schema `PlaylistGenerationSchedulesCreateResource409ResponseBody`
+- Schema `PlaylistGenerationSchedulesUpdateResource409ResponseBody`
+- …and 34 more
+
+### Changed
+
+- Sync to new API definitions (version: 1.10.281)
+
 ## [0.62.0] - 2026-11-27
 
 ### Added
