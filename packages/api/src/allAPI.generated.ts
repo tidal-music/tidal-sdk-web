@@ -48,6 +48,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -88,10 +89,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["AcceptedTermsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -149,6 +151,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -208,6 +211,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -271,6 +275,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -332,6 +337,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -409,6 +415,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -448,7 +455,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Albums_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsCreateResource400Response"];
+                403: components["responses"]["AlbumsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -522,6 +530,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -567,7 +576,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsDeleteResource400Response"];
+                403: components["responses"]["AlbumsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -619,7 +629,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsUpdateResource400Response"];
+                403: components["responses"]["AlbumsUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -628,7 +639,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["AlbumsUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -677,6 +688,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -750,6 +762,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -802,7 +815,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsArtistsUpdateMultiDataRelationship400Response"];
+                403: components["responses"]["AlbumsArtistsUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -867,6 +881,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -919,7 +934,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsCoverArtUpdateMultiDataRelationship400Response"];
+                403: components["responses"]["AlbumsCoverArtUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -984,6 +1000,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1057,6 +1074,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1109,7 +1127,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["AlbumsItemsUpdateMultiDataRelationship400Response"];
+                403: components["responses"]["AlbumsItemsUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1172,6 +1191,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1235,6 +1255,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1301,6 +1322,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1369,6 +1391,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1440,6 +1463,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1509,6 +1533,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1582,6 +1607,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1645,6 +1671,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1711,6 +1738,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1776,6 +1804,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1839,6 +1868,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1889,6 +1919,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1946,6 +1977,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -1996,6 +2028,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2058,6 +2091,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2098,6 +2132,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2164,6 +2199,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2207,6 +2243,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2256,6 +2293,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2318,6 +2356,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2368,6 +2407,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2425,6 +2465,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2491,6 +2532,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2544,6 +2586,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2606,6 +2649,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2670,6 +2714,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2736,6 +2781,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2798,6 +2844,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2862,6 +2909,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2928,6 +2976,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -2999,6 +3048,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3048,10 +3098,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["ArtistsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -3119,6 +3170,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3168,11 +3220,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["ArtistsUpdateResource400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["ArtistsUpdateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -3236,6 +3289,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3302,6 +3356,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3352,6 +3407,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3412,6 +3468,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3471,6 +3528,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3538,6 +3596,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3605,6 +3664,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3651,6 +3711,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3698,6 +3759,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3763,6 +3825,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3813,6 +3876,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3870,6 +3934,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3936,6 +4001,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -3986,6 +4052,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4053,6 +4120,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4114,6 +4182,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4185,6 +4254,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4246,6 +4316,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4322,6 +4393,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4393,6 +4465,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4450,6 +4523,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4511,6 +4585,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4572,6 +4647,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4631,6 +4707,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4690,6 +4767,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4730,6 +4808,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4793,6 +4872,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4854,6 +4934,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -4910,10 +4991,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientCertificatesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["ClientCertificatesCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -4968,6 +5050,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientCertificatesReadById403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5029,6 +5112,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientCertificatesOwnersReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5086,6 +5170,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientsReadByFilter403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5126,6 +5211,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5187,6 +5273,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientsReadById403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5230,6 +5317,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5279,6 +5367,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["ClientsUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5336,6 +5425,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5397,6 +5487,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5454,6 +5545,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5462,7 +5554,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["CollaborationInviteRedemptionsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -5517,6 +5609,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5557,7 +5650,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["CollaborationInvites_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["CollaborationInvitesCreateResource400Response"];
+                403: components["responses"]["CollaborationInvitesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5566,7 +5660,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["CollaborationInvitesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -5625,6 +5719,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5669,6 +5764,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5677,7 +5773,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["CollaborationInvitesDeleteResource503Response"];
             };
         };
         options?: never;
@@ -5730,6 +5826,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5795,6 +5892,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5864,6 +5962,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5927,6 +6026,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -5993,6 +6093,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6033,6 +6134,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6099,6 +6201,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6142,6 +6245,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6191,6 +6295,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6251,6 +6356,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6310,6 +6416,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6371,6 +6478,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6430,6 +6538,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6489,6 +6598,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6553,6 +6663,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6615,6 +6726,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6655,10 +6767,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["ContentClaimsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -6721,6 +6834,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6785,6 +6899,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6849,6 +6964,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6910,6 +7026,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -6976,6 +7093,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7040,6 +7158,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7099,6 +7218,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7153,6 +7273,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7211,6 +7332,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7272,6 +7394,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7344,6 +7467,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7408,6 +7532,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7497,6 +7622,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7590,6 +7716,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7683,6 +7810,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7774,6 +7902,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7865,6 +7994,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -7958,6 +8088,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8022,6 +8153,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8100,6 +8232,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8141,15 +8274,16 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["FolderItemsCreateResource400Response"];
+                403: components["responses"]["FolderItemsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["FolderItemsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FolderItemsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -8209,6 +8343,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8255,6 +8390,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["FolderItemsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8263,7 +8399,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FolderItemsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -8322,6 +8458,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8385,6 +8522,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8451,6 +8589,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8504,6 +8643,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["FolderItemsParentUpdateSingleDataRelationship400Response"];
+                403: components["responses"]["FolderItemsParentUpdateSingleDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8512,7 +8652,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FolderItemsParentUpdateSingleDataRelationship503Response"];
             };
         };
         trace?: never;
@@ -8566,6 +8706,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8632,6 +8773,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8696,6 +8838,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8736,6 +8879,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["FoldersCreateResource400Response"];
+                403: components["responses"]["FoldersCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8744,7 +8888,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FoldersCreateResource503Response"];
             };
         };
         delete?: never;
@@ -8804,6 +8948,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8850,15 +8995,16 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["FoldersDeleteResource400Response"];
+                403: components["responses"]["FoldersDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["FoldersDeleteResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FoldersDeleteResource503Response"];
             };
         };
         options?: never;
@@ -8902,6 +9048,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["FoldersUpdateResource400Response"];
+                403: components["responses"]["FoldersUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -8910,7 +9057,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["FoldersUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -8966,6 +9113,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9032,6 +9180,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9095,6 +9244,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9162,6 +9312,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9230,6 +9381,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9287,6 +9439,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9346,6 +9499,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9396,6 +9550,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9449,6 +9604,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9515,6 +9671,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9555,6 +9712,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9621,6 +9779,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9693,6 +9852,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9739,6 +9899,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9786,6 +9947,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9846,6 +10008,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -9902,10 +10065,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["LyricsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -9968,6 +10132,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10011,6 +10176,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10060,6 +10226,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10117,6 +10284,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10186,6 +10354,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10242,6 +10411,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10306,6 +10476,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10372,6 +10543,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10422,6 +10594,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10482,6 +10655,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10546,6 +10720,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10607,6 +10782,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10728,6 +10904,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10768,6 +10945,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10834,6 +11012,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10877,6 +11056,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10926,6 +11106,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -10977,6 +11158,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11041,6 +11223,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11091,6 +11274,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11153,6 +11337,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11199,6 +11384,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11246,6 +11432,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11295,6 +11482,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11352,6 +11540,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11418,6 +11607,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11480,6 +11670,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11524,7 +11715,7 @@ export interface paths {
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["PlaylistGenerationSchedulesCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -11583,6 +11774,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11622,6 +11814,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11667,10 +11860,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["PlaylistGenerationSchedulesUpdateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -11723,6 +11917,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11787,6 +11982,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11827,6 +12023,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11893,6 +12090,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -11957,6 +12155,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12021,6 +12220,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12087,6 +12287,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12133,6 +12334,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12180,6 +12382,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12229,6 +12432,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12300,6 +12504,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12340,6 +12545,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12411,6 +12617,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12454,6 +12661,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12503,6 +12711,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12561,6 +12770,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12609,6 +12819,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12669,6 +12880,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12735,6 +12947,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12785,6 +12998,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12847,6 +13061,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12922,6 +13137,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -12968,6 +13184,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13015,6 +13232,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13064,6 +13282,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13122,6 +13341,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13183,6 +13403,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13244,6 +13465,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13294,6 +13516,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13333,7 +13556,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["PriceConfigurationsCreateResource400Response"];
+                403: components["responses"]["PriceConfigurationsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13387,6 +13611,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13444,6 +13669,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13502,6 +13728,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13558,6 +13785,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13629,6 +13857,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13685,6 +13914,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13751,6 +13981,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13804,6 +14035,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13870,6 +14102,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13931,6 +14164,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -13995,6 +14229,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14064,6 +14299,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14127,6 +14363,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14193,6 +14430,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14233,6 +14471,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14292,6 +14531,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14355,6 +14595,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14416,6 +14657,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14480,6 +14722,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14548,6 +14791,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14587,7 +14831,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrantInvitations_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["ResourceGrantInvitationsCreateResource400Response"];
+                403: components["responses"]["ResourceGrantInvitationsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14596,7 +14841,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["ResourceGrantInvitationsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -14654,6 +14899,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14700,6 +14946,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14708,7 +14955,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["ResourceGrantInvitationsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -14760,6 +15007,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14824,6 +15072,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14888,6 +15137,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14958,6 +15208,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -14997,17 +15248,17 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrants_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["ResourceGrantsCreateResource400Response"];
                 403: components["responses"]["ResourceGrantsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["ResourceGrantsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["ResourceGrantsCreateResource429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["ResourceGrantsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -15062,6 +15313,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15102,6 +15354,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15110,7 +15363,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["ResourceGrantsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -15147,7 +15400,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrants_Update_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["ResourceGrantsUpdateResource400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15156,7 +15410,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["ResourceGrantsUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -15205,6 +15459,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15266,6 +15521,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15327,6 +15583,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15393,7 +15650,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["SavedSharesCreateResource429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["SavedSharesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -15417,9 +15674,9 @@ export interface paths {
             parameters: {
                 query?: {
                     /** @description Filters scopes by their required client access tier. (e.g. `THIRD_PARTY`) */
-                    "filter[requiredAccessTier]"?: ("THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "INTERNAL")[];
+                    "filter[requiredAccessTier]"?: ("THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "PARTNER_TIDAL_CONNECT" | "INTERNAL")[];
                     /** @description Selects scopes whose required access tier is satisfied by the client tier. (e.g. `PARTNER`) */
-                    "filter[requiredAccessTier][satisfiedBy]"?: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "INTERNAL";
+                    "filter[requiredAccessTier][satisfiedBy]"?: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "PARTNER_TIDAL_CONNECT" | "INTERNAL";
                 };
                 header?: never;
                 path?: never;
@@ -15437,6 +15694,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15496,6 +15754,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15582,6 +15841,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15670,6 +15930,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15758,6 +16019,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15846,6 +16108,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -15934,6 +16197,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16022,6 +16286,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16110,6 +16375,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16182,6 +16448,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16255,6 +16522,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16323,6 +16591,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16390,6 +16659,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16430,7 +16700,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Shares_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["SharesCreateResource400Response"];
+                403: components["responses"]["SharesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16439,7 +16710,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["SharesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -16498,6 +16769,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16545,6 +16817,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16553,7 +16826,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["SharesDeleteResource503Response"];
             };
         };
         options?: never;
@@ -16595,6 +16868,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16603,7 +16877,7 @@ export interface paths {
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
+                503: components["responses"]["SharesUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -16652,6 +16926,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16719,6 +16994,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16781,6 +17057,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16842,6 +17119,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -16898,6 +17176,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["SquareConnectionsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -17568,6 +17847,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -17847,6 +18127,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -17957,6 +18238,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18278,6 +18560,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18318,6 +18601,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18379,6 +18663,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18433,6 +18718,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18494,6 +18780,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18547,6 +18834,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18613,6 +18901,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18679,6 +18968,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18740,6 +19030,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18801,6 +19092,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18860,6 +19152,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18926,6 +19219,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -18992,6 +19286,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19049,6 +19344,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19089,10 +19385,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["SubscriptionPriceChangeDecisionsCreateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -19155,10 +19452,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["SubscriptionPriceChangeDecisionsUpdateResource409Response"];
                 415: components["responses"]["Default415Response"];
                 422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
@@ -19210,6 +19508,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19266,6 +19565,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19324,6 +19624,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19385,6 +19686,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19439,6 +19741,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19492,6 +19795,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19668,7 +19972,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["TrackSourceFiles_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TrackSourceFilesCreateResource400Response"];
+                403: components["responses"]["TrackSourceFilesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19732,6 +20037,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19793,6 +20099,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19856,6 +20163,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19917,6 +20225,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -19980,6 +20289,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20041,6 +20351,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20118,6 +20429,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20157,7 +20469,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Tracks_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TracksCreateResource400Response"];
+                403: components["responses"]["TracksCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20231,6 +20544,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20276,7 +20590,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TracksDeleteResource400Response"];
+                403: components["responses"]["TracksDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20328,7 +20643,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TracksUpdateResource400Response"];
+                403: components["responses"]["TracksUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20398,6 +20714,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20450,7 +20767,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TracksAlbumsUpdateMultiDataRelationship400Response"];
+                403: components["responses"]["TracksAlbumsUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20520,6 +20838,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20572,7 +20891,8 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["TracksArtistsUpdateMultiDataRelationship400Response"];
+                403: components["responses"]["TracksArtistsUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20637,6 +20957,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20698,6 +21019,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20766,6 +21088,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20834,6 +21157,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20895,6 +21219,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -20958,6 +21283,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21024,6 +21350,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21092,6 +21419,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21160,6 +21488,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21231,6 +21560,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21300,6 +21630,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21373,6 +21704,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21434,6 +21766,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21507,6 +21840,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21568,6 +21902,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21634,6 +21969,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21687,6 +22023,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21742,7 +22079,7 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["UsageRules_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["UsageRulesCreateResource400Response"];
                 403: components["responses"]["UsageRulesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
@@ -21797,6 +22134,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21868,6 +22206,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -21990,6 +22329,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22037,6 +22377,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22097,6 +22438,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22168,6 +22510,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22290,6 +22633,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22337,6 +22681,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22397,6 +22742,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22459,6 +22805,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22499,6 +22846,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22565,6 +22913,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22608,6 +22957,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["UserCollectionFoldersDeleteResource400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22657,6 +23007,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22721,6 +23072,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22767,6 +23119,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22814,6 +23167,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22874,6 +23228,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -22938,6 +23293,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23009,6 +23365,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23127,6 +23484,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23174,6 +23532,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23234,6 +23593,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23300,6 +23660,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23366,6 +23727,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23412,6 +23774,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23459,6 +23822,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23519,6 +23883,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23590,6 +23955,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23712,6 +24078,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23759,6 +24126,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23819,6 +24187,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -23890,6 +24259,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24012,6 +24382,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24059,6 +24430,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24119,6 +24491,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24190,6 +24563,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24261,6 +24635,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24317,6 +24692,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24373,6 +24749,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24413,6 +24790,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["UserDataExportsCreateResource400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24467,6 +24845,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24524,6 +24903,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24595,6 +24975,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24666,6 +25047,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24732,6 +25114,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24798,6 +25181,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24862,6 +25246,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24915,6 +25300,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -24965,6 +25351,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25032,6 +25419,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25103,6 +25491,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25174,6 +25563,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25245,6 +25635,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25311,6 +25702,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25361,6 +25753,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25421,6 +25814,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25471,6 +25865,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25533,6 +25928,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25579,6 +25975,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25626,6 +26023,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25680,6 +26078,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25744,6 +26143,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25794,6 +26194,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25861,6 +26262,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25927,6 +26329,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -25973,6 +26376,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26020,6 +26424,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26080,6 +26485,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26146,6 +26552,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26192,6 +26599,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26239,6 +26647,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26304,6 +26713,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26350,6 +26760,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26397,6 +26808,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26510,6 +26922,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26569,6 +26982,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26635,6 +27049,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26699,6 +27114,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26825,6 +27241,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26896,6 +27313,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -26967,6 +27385,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27038,6 +27457,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27104,6 +27524,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27170,6 +27591,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27239,6 +27661,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27310,6 +27733,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27381,6 +27805,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27447,6 +27872,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27511,6 +27937,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27573,6 +28000,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27636,6 +28064,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27699,6 +28128,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27762,6 +28192,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27823,6 +28254,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27884,6 +28316,7 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
                 406: components["responses"]["Default406Response"];
@@ -27923,6 +28356,19 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "terms";
+        };
+        AcceptedTermsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         AcceptedTerms_Attributes: {
             /** Format: date-time */
@@ -28028,6 +28474,32 @@ export interface components {
             /** @enum {string} */
             type: "artists";
         };
+        AlbumsArtistsUpdateMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsArtistsUpdateMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         AlbumsCoverArtRelationshipUpdateOperation_Payload: {
             data: components["schemas"]["AlbumsCoverArtRelationshipUpdateOperation_Payload_Data"][];
             meta?: {
@@ -28043,6 +28515,32 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "artworks";
+        };
+        AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         AlbumsCreateOperation_Payload: {
             data: components["schemas"]["AlbumsCreateOperation_Payload_Data"];
@@ -28098,6 +28596,58 @@ export interface components {
             /** @enum {string} */
             type: "folders";
         };
+        AlbumsCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        AlbumsDeleteResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsDeleteResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         AlbumsItemsRelationshipUpdateOperation_Payload: {
             data: components["schemas"]["AlbumsItemsRelationshipUpdateOperation_Payload_Data"][];
             meta: {
@@ -28125,6 +28675,32 @@ export interface components {
              * @description 1-based index
              */
             positionIndex: number;
+        };
+        AlbumsItemsUpdateMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsItemsUpdateMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         AlbumsUpdateOperation_Payload: {
             data: components["schemas"]["AlbumsUpdateOperation_Payload_Data"];
@@ -28174,6 +28750,45 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "genres";
+        };
+        AlbumsUpdateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example BARCODE_NOT_ASSIGNABLE
+                 * @enum {string}
+                 */
+                code: "BARCODE_NOT_ASSIGNABLE" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example This barcode cannot be claimed. */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        AlbumsUpdateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "NOT_ACCEPTABLE" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        AlbumsUpdateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
         };
         Albums_AlbumStatistics_Single_Relationship_Data_Document: components["schemas"]["Albums_AlbumStatistics_Single_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `albumStatistics`. */
@@ -29218,6 +29833,19 @@ export interface components {
         ArtistsCreateOperation_Payload_Meta: {
             dryRun?: boolean;
         };
+        ArtistsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         ArtistsFollowingRelationshipAddOperation_Payload: {
             data: components["schemas"]["ArtistsFollowingRelationshipAddOperation_Payload_Data"][];
         };
@@ -29289,6 +29917,32 @@ export interface components {
         };
         ArtistsUpdateOperation_Payload_Meta: {
             dryRun?: boolean;
+        };
+        ArtistsUpdateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PROFILE_COLOR_CONTRAST_TOO_LOW" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        ArtistsUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         Artists_Albums_Multi_Relationship_Data_Document: components["schemas"]["Artists_Albums_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `albums`. */
@@ -29816,6 +30470,11 @@ export interface components {
         };
         AtomicOperations400ResponseBody: {
             errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
@@ -29828,7 +30487,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -29838,6 +30497,11 @@ export interface components {
         };
         AtomicOperations404ResponseBody: {
             errors: {
+                /**
+                 * @example NOT_FOUND
+                 * @enum {string}
+                 */
+                code: "NOT_FOUND";
                 /** @example Resource not found */
                 detail?: string;
                 /** @example 404 */
@@ -29846,6 +30510,11 @@ export interface components {
         };
         AtomicOperations405ResponseBody: {
             errors: {
+                /**
+                 * @example METHOD_NOT_ALLOWED
+                 * @enum {string}
+                 */
+                code: "METHOD_NOT_ALLOWED";
                 /** @example HTTP method not allowed */
                 detail?: string;
                 /** @example 405 */
@@ -29854,6 +30523,11 @@ export interface components {
         };
         AtomicOperations406ResponseBody: {
             errors: {
+                /**
+                 * @example NOT_ACCEPTABLE
+                 * @enum {string}
+                 */
+                code: "NOT_ACCEPTABLE";
                 /** @example No acceptable response media type */
                 detail?: string;
                 /** @example 406 */
@@ -29867,7 +30541,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
-                /** @example Request already in progress for this idempotency key */
+                /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -29875,6 +30549,11 @@ export interface components {
         };
         AtomicOperations415ResponseBody: {
             errors: {
+                /**
+                 * @example UNSUPPORTED_MEDIA_TYPE
+                 * @enum {string}
+                 */
+                code: "UNSUPPORTED_MEDIA_TYPE";
                 /** @example Unsupported request media type or encoding */
                 detail?: string;
                 /** @example 415 */
@@ -29896,6 +30575,11 @@ export interface components {
         };
         AtomicOperations429ResponseBody: {
             errors: {
+                /**
+                 * @example TOO_MANY_REQUESTS
+                 * @enum {string}
+                 */
+                code: "TOO_MANY_REQUESTS";
                 /** @example Rate limit exceeded */
                 detail?: string;
                 /** @example 429 */
@@ -29904,6 +30588,11 @@ export interface components {
         };
         AtomicOperations500ResponseBody: {
             errors: {
+                /**
+                 * @example INTERNAL_SERVER_ERROR
+                 * @enum {string}
+                 */
+                code: "INTERNAL_SERVER_ERROR";
                 /** @example Internal server error */
                 detail?: string;
                 /** @example 500 */
@@ -29912,6 +30601,11 @@ export interface components {
         };
         AtomicOperations503ResponseBody: {
             errors: {
+                /**
+                 * @example SERVICE_UNAVAILABLE
+                 * @enum {string}
+                 */
+                code: "SERVICE_UNAVAILABLE";
                 /** @example Service temporarily unavailable */
                 detail?: string;
                 /** @example 503 */
@@ -30006,6 +30700,61 @@ export interface components {
             /** @enum {string} */
             type: "clients";
         };
+        ClientCertificatesCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientCertificatesCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
+        ClientCertificatesOwnersReadMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientCertificatesReadById403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         ClientCertificates_Attributes: {
             /**
              * Format: date-time
@@ -30083,6 +30832,62 @@ export interface components {
             description?: string;
             name: string;
         };
+        ClientsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example QUOTA_EXCEEDED
+                 * @enum {string}
+                 */
+                code: "QUOTA_EXCEEDED" | "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Quota exceeded */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientsDeleteResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientsReadByFilter403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientsReadById403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         ClientsUpdateOperation_Payload: {
             data: components["schemas"]["ClientsUpdateOperation_Payload_Data"];
         };
@@ -30103,9 +30908,23 @@ export interface components {
             redirectUris?: string[];
             scopes?: string[];
         };
+        ClientsUpdateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example QUOTA_EXCEEDED
+                 * @enum {string}
+                 */
+                code: "QUOTA_EXCEEDED" | "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Quota exceeded */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         Clients_Attributes: {
             /** @enum {string} */
-            accessTier: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "INTERNAL";
+            accessTier: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "PARTNER_TIDAL_CONNECT" | "INTERNAL";
             /**
              * @description Client preset defining default OAuth settings and supported audio formats.
              * @enum {string}
@@ -30186,6 +31005,19 @@ export interface components {
             /** @enum {string} */
             type: "collaborationInvites";
         };
+        CollaborationInviteRedemptionsCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
         CollaborationInviteRedemptions_Attributes: {
             /**
              * Format: date-time
@@ -30228,6 +31060,58 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "playlists";
+        };
+        CollaborationInvitesCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        CollaborationInvitesCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example QUOTA_EXCEEDED
+                 * @enum {string}
+                 */
+                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Quota exceeded */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        CollaborationInvitesCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
+        CollaborationInvitesDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
         };
         CollaborationInvites_Attributes: {
             /** @description Opaque invite code embedded in the share link */
@@ -30505,6 +31389,19 @@ export interface components {
             /** @enum {string} */
             type: "artists";
         };
+        ContentClaimsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         ContentClaims_Attributes: {
             /**
              * @description The claim assertion type
@@ -30647,14 +31544,37 @@ export interface components {
         };
         Default400ResponseBody: {
             errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
                 status: string;
             }[];
         };
+        Default403ResponseBody: {
+            errors: {
+                /**
+                 * @example UNAUTHORIZED
+                 * @enum {string}
+                 */
+                code: "UNAUTHORIZED";
+                /** @example Access forbidden */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         Default404ResponseBody: {
             errors: {
+                /**
+                 * @example NOT_FOUND
+                 * @enum {string}
+                 */
+                code: "NOT_FOUND";
                 /** @example Resource not found */
                 detail?: string;
                 /** @example 404 */
@@ -30663,6 +31583,11 @@ export interface components {
         };
         Default405ResponseBody: {
             errors: {
+                /**
+                 * @example METHOD_NOT_ALLOWED
+                 * @enum {string}
+                 */
+                code: "METHOD_NOT_ALLOWED";
                 /** @example HTTP method not allowed */
                 detail?: string;
                 /** @example 405 */
@@ -30671,6 +31596,11 @@ export interface components {
         };
         Default406ResponseBody: {
             errors: {
+                /**
+                 * @example NOT_ACCEPTABLE
+                 * @enum {string}
+                 */
+                code: "NOT_ACCEPTABLE";
                 /** @example No acceptable response media type */
                 detail?: string;
                 /** @example 406 */
@@ -30679,6 +31609,11 @@ export interface components {
         };
         Default415ResponseBody: {
             errors: {
+                /**
+                 * @example UNSUPPORTED_MEDIA_TYPE
+                 * @enum {string}
+                 */
+                code: "UNSUPPORTED_MEDIA_TYPE";
                 /** @example Unsupported request media type or encoding */
                 detail?: string;
                 /** @example 415 */
@@ -30687,6 +31622,11 @@ export interface components {
         };
         Default429ResponseBody: {
             errors: {
+                /**
+                 * @example TOO_MANY_REQUESTS
+                 * @enum {string}
+                 */
+                code: "TOO_MANY_REQUESTS";
                 /** @example Rate limit exceeded */
                 detail?: string;
                 /** @example 429 */
@@ -30695,6 +31635,11 @@ export interface components {
         };
         Default500ResponseBody: {
             errors: {
+                /**
+                 * @example INTERNAL_SERVER_ERROR
+                 * @enum {string}
+                 */
+                code: "INTERNAL_SERVER_ERROR";
                 /** @example Internal server error */
                 detail?: string;
                 /** @example 500 */
@@ -30703,6 +31648,11 @@ export interface components {
         };
         Default503ResponseBody: {
             errors: {
+                /**
+                 * @example SERVICE_UNAVAILABLE
+                 * @enum {string}
+                 */
+                code: "SERVICE_UNAVAILABLE";
                 /** @example Service temporarily unavailable */
                 detail?: string;
                 /** @example 503 */
@@ -30825,11 +31775,11 @@ export interface components {
              */
             headerActions: ("SPOTLIGHT_INFO" | "UNKNOWN")[];
             /**
-             * @description Presentation family for items in a dynamic module preview. The API selects the semantic presentation intent while clients own platform-specific geometry. A layout does not prescribe scroll direction, row or column count, dimensions, spacing, breakpoints, or visible item count; clients preserve the server-provided item order. GRID means artwork-forward tiles or cards. LIST means detail-forward row cells, which clients may arrange in one or more columns. SHORTCUT means compact quick-access items, which clients may arrange as a responsive grid or rail. UNKNOWN is the forward-compatible default; clients should skip the module or use a safe default.
+             * @description Presentation intent for the items in a dynamic module preview; clients own the concrete rendering. GRID means artwork-forward tiles or cards, LIST detail-forward rows, SHORTCUT compact quick-access items, TAB one tab per item presenting the selected item, and UNKNOWN an unsupported layout: skip the module or use a safe default.
              * @example GRID
              * @enum {string}
              */
-            previewLayout: "GRID" | "LIST" | "SHORTCUT" | "UNKNOWN";
+            previewLayout: "GRID" | "LIST" | "SHORTCUT" | "TAB" | "UNKNOWN";
             /**
              * @description Subtitle of the module
              * @example Short description of this module
@@ -30841,7 +31791,7 @@ export interface components {
              */
             title?: string;
             /**
-             * @description Presentation family for items on a dynamic module's view-all screen. The API selects the semantic presentation intent while clients own platform-specific geometry. A layout does not prescribe scroll direction, row or column count, dimensions, spacing, or breakpoints; clients preserve the server-provided item order. When viewAllLayout is omitted, the module has no view-all screen. GRID means artwork-forward tiles or cards. LIST means detail-forward row cells, which clients may arrange in one or more columns or as a table. UNKNOWN is the forward-compatible default; clients should skip the module or use a safe default.
+             * @description Presentation intent for the items on a dynamic module's view-all screen, omitted when the module has none; clients own the concrete rendering. GRID means artwork-forward tiles or cards, LIST detail-forward rows, and UNKNOWN an unsupported layout: skip the module or use a safe default.
              * @example LIST
              * @enum {string}
              */
@@ -31116,10 +32066,75 @@ export interface components {
                  * @example FOLDER_CYCLE_NOT_ALLOWED
                  * @enum {string}
                  */
-                code: "FOLDER_CYCLE_NOT_ALLOWED";
+                code: "FOLDER_CYCLE_NOT_ALLOWED" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example A folder cannot be placed inside itself or one of its descendants */
                 detail?: string;
                 /** @example 400 */
+                status: string;
+            }[];
+        };
+        FolderItemsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FolderItemsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
+        FolderItemsCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
+        FolderItemsDeleteResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FolderItemsDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -31138,10 +32153,36 @@ export interface components {
                  * @example FOLDER_CYCLE_NOT_ALLOWED
                  * @enum {string}
                  */
-                code: "FOLDER_CYCLE_NOT_ALLOWED";
+                code: "FOLDER_CYCLE_NOT_ALLOWED" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example A folder cannot be placed inside itself or one of its descendants */
                 detail?: string;
                 /** @example 400 */
+                status: string;
+            }[];
+        };
+        FolderItemsParentUpdateSingleDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FolderItemsParentUpdateSingleDataRelationship503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -31270,26 +32311,91 @@ export interface components {
         FoldersCreateResource400ResponseBody: {
             errors: {
                 /**
-                 * @example LOCATION_AND_PARENT
+                 * @example GENERIC_REQUEST_ERROR
                  * @enum {string}
                  */
-                code: "LOCATION_AND_PARENT" | "ROOT_FOLDER_NOT_MODIFIABLE";
-                /** @example The root folder cannot be renamed or deleted */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
+                status: string;
+            }[];
+        };
+        FoldersCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FoldersCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
         FoldersDeleteResource400ResponseBody: {
             errors: {
                 /**
-                 * @example LOCATION_AND_PARENT
+                 * @example GENERIC_REQUEST_ERROR
                  * @enum {string}
                  */
-                code: "LOCATION_AND_PARENT" | "ROOT_FOLDER_NOT_MODIFIABLE";
-                /** @example The root folder cannot be renamed or deleted */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
+                status: string;
+            }[];
+        };
+        FoldersDeleteResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FoldersDeleteResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
+        FoldersDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -31319,13 +32425,39 @@ export interface components {
         FoldersUpdateResource400ResponseBody: {
             errors: {
                 /**
-                 * @example LOCATION_AND_PARENT
+                 * @example GENERIC_REQUEST_ERROR
                  * @enum {string}
                  */
-                code: "LOCATION_AND_PARENT" | "ROOT_FOLDER_NOT_MODIFIABLE";
-                /** @example The root folder cannot be renamed or deleted */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
+                status: string;
+            }[];
+        };
+        FoldersUpdateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        FoldersUpdateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -31694,6 +32826,19 @@ export interface components {
         };
         LyricsCreateOperation_Payload_Meta: {
             generate?: boolean;
+        };
+        LyricsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         LyricsProvider: components["schemas"]["TidalLyricsProvider"] | components["schemas"]["ThirdPartyLyricsProvider"];
         LyricsUpdateOperation_Payload: {
@@ -32430,10 +33575,23 @@ export interface components {
                  * @example QUOTA_EXCEEDED
                  * @enum {string}
                  */
-                code: "QUOTA_EXCEEDED";
+                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
                 /** @example Active playlist schedule limit reached */
                 detail?: string;
                 /** @example 403 */
+                status: string;
+            }[];
+        };
+        PlaylistGenerationSchedulesCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -32454,6 +33612,19 @@ export interface components {
             timeZone?: string;
             /** @enum {string} */
             weekday?: "MONDAY" | "TUESDAY" | "WEDNESDAY" | "THURSDAY" | "FRIDAY" | "SATURDAY" | "SUNDAY";
+        };
+        PlaylistGenerationSchedulesUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         PlaylistGenerationSchedules_Attributes: {
             /** Format: int32 */
@@ -33182,6 +34353,32 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums";
         };
+        PriceConfigurationsCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        PriceConfigurationsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         PriceConfigurations_Attributes: {
             /**
              * @description Currency code (ISO 4217)
@@ -33605,6 +34802,58 @@ export interface components {
             /** @enum {string} */
             type: "albums" | "tracks" | "folders" | "playlists";
         };
+        ResourceGrantInvitationsCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        ResourceGrantInvitationsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        ResourceGrantInvitationsCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
+        ResourceGrantInvitationsDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
         ResourceGrantInvitations_Attributes: {
             /** @description Code that identifies the invitation to its recipients. */
             code: string;
@@ -33740,16 +34989,42 @@ export interface components {
              */
             password?: string;
         };
+        ResourceGrantsCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
         ResourceGrantsCreateResource403ResponseBody: {
             errors: {
                 /**
-                 * @example SHARE_PASSWORD_INVALID
+                 * @example GENERIC_REQUEST_ERROR
                  * @enum {string}
                  */
-                code: "SHARE_PASSWORD_INVALID" | "SHARE_PASSWORD_REQUIRED" | "UNAUTHORIZED";
-                /** @example This invitation can no longer be accepted */
+                code: "GENERIC_REQUEST_ERROR" | "SHARE_PASSWORD_INVALID" | "SHARE_PASSWORD_REQUIRED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
                 detail?: string;
                 /** @example 403 */
+                status: string;
+            }[];
+        };
+        ResourceGrantsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -33759,10 +35034,36 @@ export interface components {
                  * @example SHARE_PASSWORD_ATTEMPTS_EXCEEDED
                  * @enum {string}
                  */
-                code: "SHARE_PASSWORD_ATTEMPTS_EXCEEDED";
+                code: "SHARE_PASSWORD_ATTEMPTS_EXCEEDED" | "TOO_MANY_REQUESTS";
                 /** @example Too many invitation password attempts; try again later */
                 detail?: string;
                 /** @example 429 */
+                status: string;
+            }[];
+        };
+        ResourceGrantsCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
+        ResourceGrantsDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -33804,6 +35105,32 @@ export interface components {
         ResourceGrantsUpdateOperation_Payload_Data_Attributes: {
             /** @enum {string} */
             role: "VIEWER" | "COLLABORATOR";
+        };
+        ResourceGrantsUpdateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        ResourceGrantsUpdateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
         };
         ResourceGrants_Attributes: {
             /** @description Code of a bearer grant: whoever presents it as `shareCode` holds the role on the subject and everything below it. */
@@ -33949,7 +35276,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "SHARE_PASSWORD_INVALID" | "SHARE_PASSWORD_REQUIRED" | "UNAUTHORIZED";
-                /** @example This invitation can no longer be accepted */
+                /** @example The invitation password is incorrect */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -33961,10 +35288,23 @@ export interface components {
                  * @example SHARE_PASSWORD_ATTEMPTS_EXCEEDED
                  * @enum {string}
                  */
-                code: "SHARE_PASSWORD_ATTEMPTS_EXCEEDED";
+                code: "SHARE_PASSWORD_ATTEMPTS_EXCEEDED" | "TOO_MANY_REQUESTS";
                 /** @example Too many invitation password attempts; try again later */
                 detail?: string;
                 /** @example 429 */
+                status: string;
+            }[];
+        };
+        SavedSharesCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
                 status: string;
             }[];
         };
@@ -34013,7 +35353,7 @@ export interface components {
              * @example THIRD_PARTY
              * @enum {string}
              */
-            requiredAccessTier: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "INTERNAL";
+            requiredAccessTier: "THIRD_PARTY" | "THIRD_PARTY_PROD" | "PARTNER" | "PARTNER_TIDAL_CONNECT" | "INTERNAL";
         };
         Scopes_Multi_Resource_Data_Document: {
             data: components["schemas"]["Scopes_Resource_Object"][];
@@ -34322,6 +35662,58 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums" | "playlists";
         };
+        SharesCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        SharesCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        SharesCreateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
+        SharesDeleteResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
+        };
         SharesUpdateOperation_Payload: {
             data: components["schemas"]["SharesUpdateOperation_Payload_Data"];
         };
@@ -34333,6 +35725,19 @@ export interface components {
         };
         SharesUpdateOperation_Payload_Data_Attributes: {
             password?: string | (never | null);
+        };
+        SharesUpdateResource503ResponseBody: {
+            errors: {
+                /**
+                 * @example ACCESS_OPERATION_RETRY
+                 * @enum {string}
+                 */
+                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
+                /** @example The operation could not finish; retry the request */
+                detail?: string;
+                /** @example 503 */
+                status: string;
+            }[];
         };
         Shares_Attributes: {
             /**
@@ -34523,13 +35928,27 @@ export interface components {
              */
             redirectUrl?: string;
         };
+        SquareConnectionsCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
+                 * @enum {string}
+                 */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
+                detail?: string;
+                meta?: components["schemas"]["MissingTermsMeta"];
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         SquareConnectionsReadById403ResponseBody: {
             errors: {
                 /**
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34543,7 +35962,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34566,7 +35985,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34581,7 +36000,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_SITES_SCOPE";
-                /** @example Square credential lacks required site scopes; run Square onboarding again */
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -34593,7 +36012,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34712,7 +36131,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34727,7 +36146,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog and inventory scopes; reconnect Square */
+                /** @example Square inventory cannot accept this physical count in its current state */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -34763,7 +36182,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34778,7 +36197,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -34813,7 +36232,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34900,7 +36319,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34915,7 +36334,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Square item changed; reload it before changing its variations */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -34927,7 +36346,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -34942,7 +36361,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "LAST_VARIATION" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Square item changed; reload it before changing its variations */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -34954,7 +36373,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35009,7 +36428,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35024,7 +36443,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "UNSUPPORTED_VARIATION_PRICING";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Square variation changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35173,7 +36592,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35237,7 +36656,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35252,7 +36671,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35264,7 +36683,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35291,7 +36710,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35341,7 +36760,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35356,7 +36775,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Square catalog item changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35368,7 +36787,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35416,7 +36835,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35431,7 +36850,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Square catalog item changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35550,7 +36969,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35565,7 +36984,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35577,7 +36996,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35624,7 +37043,7 @@ export interface components {
                  * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "REQUIRED_TERMS_NOT_ACCEPTED";
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
                 /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
@@ -35639,7 +37058,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
-                /** @example Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+                /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -35995,6 +37414,19 @@ export interface components {
             /** @enum {string} */
             type: "userSubscriptionPriceChanges";
         };
+        SubscriptionPriceChangeDecisionsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         SubscriptionPriceChangeDecisionsUpdateOperation_Payload: {
             data: components["schemas"]["SubscriptionPriceChangeDecisionsUpdateOperation_Payload_Data"];
         };
@@ -36010,6 +37442,19 @@ export interface components {
              * @enum {string}
              */
             status: "ACCEPTED" | "REJECTED";
+        };
+        SubscriptionPriceChangeDecisionsUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         SubscriptionPriceChangeDecisions_Attributes: {
             /**
@@ -36161,8 +37606,8 @@ export interface components {
                  * @example CLIENT_NOT_ENTITLED
                  * @enum {string}
                  */
-                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED";
-                /** @example Required playback prerequisites are missing */
+                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED" | "UNAUTHORIZED";
+                /** @example Client cannot access this content */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -36174,7 +37619,7 @@ export interface components {
                  * @example CONTENT_NOT_FOUND
                  * @enum {string}
                  */
-                code: "CONTENT_NOT_FOUND";
+                code: "CONTENT_NOT_FOUND" | "NOT_FOUND";
                 /** @example Content does not exist or is no longer available */
                 detail?: string;
                 /** @example 404 */
@@ -36227,8 +37672,8 @@ export interface components {
                  * @example CLIENT_NOT_ENTITLED
                  * @enum {string}
                  */
-                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED";
-                /** @example Required playback prerequisites are missing */
+                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED" | "UNAUTHORIZED";
+                /** @example Client cannot access this content */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -36240,7 +37685,7 @@ export interface components {
                  * @example CONTENT_NOT_FOUND
                  * @enum {string}
                  */
-                code: "CONTENT_NOT_FOUND";
+                code: "CONTENT_NOT_FOUND" | "NOT_FOUND";
                 /** @example Content does not exist or is no longer available */
                 detail?: string;
                 /** @example 404 */
@@ -36317,6 +37762,32 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "tracks";
+        };
+        TrackSourceFilesCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_ERROR" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid upload request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TrackSourceFilesCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example SOURCE_FILES_QUOTA_EXCEEDED
+                 * @enum {string}
+                 */
+                code: "SOURCE_FILES_QUOTA_EXCEEDED" | "STORAGE_QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Upload quota exceeded */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         TrackSourceFiles_Attributes: {
             downloadLink?: components["schemas"]["Link_Object"];
@@ -36433,6 +37904,32 @@ export interface components {
             /** @enum {string} */
             type: "albums";
         };
+        TracksAlbumsUpdateMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TracksAlbumsUpdateMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
         TracksArtistsRelationshipUpdateOperation_Payload: {
             data: components["schemas"]["TracksArtistsRelationshipUpdateOperation_Payload_Data"][];
             meta?: {
@@ -36448,6 +37945,32 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "artists";
+        };
+        TracksArtistsUpdateMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TracksArtistsUpdateMultiDataRelationship403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         TracksCreateOperation_Payload: {
             data: components["schemas"]["TracksCreateOperation_Payload_Data"];
@@ -36500,6 +38023,58 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "genres";
+        };
+        TracksCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TracksCreateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
+        };
+        TracksDeleteResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TracksDeleteResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         TracksMetadataStatus_Attributes: {
             /**
@@ -36568,6 +38143,32 @@ export interface components {
             id: string;
             /** @enum {string} */
             type: "genres";
+        };
+        TracksUpdateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "ISRC_NOT_ASSIGNABLE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        TracksUpdateResource403ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "NOT_ACCEPTABLE" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
+                detail?: string;
+                /** @example 403 */
+                status: string;
+            }[];
         };
         Tracks_Albums_Multi_Relationship_Data_Document: components["schemas"]["Tracks_Albums_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `albums`. */
@@ -36902,14 +38503,30 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums" | "videos";
         };
+        UsageRulesCreateResource400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
         UsageRulesCreateResource403ResponseBody: {
             errors: {
-                /** @example UNAUTHORIZED */
-                code?: string;
-                /** @example An active seller connection is required for paid usage rules */
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
+                /** @example Request not allowed */
                 detail?: string;
                 /** @example 403 */
-                status?: string;
+                status: string;
             }[];
         };
         UsageRules_Attributes: {
@@ -36966,7 +38583,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -36979,7 +38596,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "UNAUTHORIZED";
-                /** @example filter[self][matchesQuery] requires INTERNAL access tier */
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -37103,7 +38720,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -37116,7 +38733,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "UNAUTHORIZED";
-                /** @example filter[self][matchesQuery] requires INTERNAL access tier */
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -37256,7 +38873,7 @@ export interface components {
                  * @example FOLDER_NOT_EMPTY
                  * @enum {string}
                  */
-                code: "FOLDER_NOT_EMPTY";
+                code: "FOLDER_NOT_EMPTY" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example Folder must be empty and owned by you */
                 detail?: string;
                 /** @example 400 */
@@ -37375,7 +38992,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -37388,7 +39005,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "UNAUTHORIZED";
-                /** @example filter[self][matchesQuery] requires INTERNAL access tier */
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -37511,7 +39128,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -37630,7 +39247,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -37643,7 +39260,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "UNAUTHORIZED";
-                /** @example filter[self][matchesQuery] requires INTERNAL access tier */
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -37767,7 +39384,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
-                /** @example Collection item limit reached */
+                /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -37780,7 +39397,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "UNAUTHORIZED";
-                /** @example filter[self][matchesQuery] requires INTERNAL access tier */
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -37988,7 +39605,7 @@ export interface components {
                  * @example DATA_TYPES_NOT_AVAILABLE
                  * @enum {string}
                  */
-                code: "DATA_TYPES_NOT_AVAILABLE";
+                code: "DATA_TYPES_NOT_AVAILABLE" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
                 /** @example One or more of the selected data types are not available */
                 detail?: string;
                 /** @example 400 */
@@ -38002,7 +39619,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "DATA_EXPORT_REQUESTED_TOO_RECENTLY" | "DATA_EXPORT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
-                /** @example Another data export request is being handled; try again shortly */
+                /** @example A data export was prepared recently; wait before requesting another */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -38568,7 +40185,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
-                /** @example Recommendation block limit reached */
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -38597,7 +40214,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
-                /** @example Recommendation block limit reached */
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -38626,7 +40243,7 @@ export interface components {
                  * @enum {string}
                  */
                 code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
-                /** @example Recommendation block limit reached */
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
                 status: string;
@@ -38818,7 +40435,7 @@ export interface components {
                  * @example QUOTA_EXCEEDED
                  * @enum {string}
                  */
-                code: "QUOTA_EXCEEDED";
+                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
                 /** @example Active report limit reached */
                 detail?: string;
                 /** @example 403 */
@@ -38984,8 +40601,8 @@ export interface components {
                  * @example CLIENT_NOT_ENTITLED
                  * @enum {string}
                  */
-                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED";
-                /** @example Required playback prerequisites are missing */
+                code: "CLIENT_NOT_ENTITLED" | "CONCURRENT_PLAYBACK" | "GEO_RESTRICTED" | "PREREQUISITE_MISSING" | "PURCHASE_REQUIRED" | "UNAUTHORIZED";
+                /** @example Client cannot access this content */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -38997,7 +40614,7 @@ export interface components {
                  * @example CONTENT_NOT_FOUND
                  * @enum {string}
                  */
-                code: "CONTENT_NOT_FOUND";
+                code: "CONTENT_NOT_FOUND" | "NOT_FOUND";
                 /** @example Content does not exist or is no longer available */
                 detail?: string;
                 /** @example 404 */
@@ -39321,7 +40938,474 @@ export interface components {
         };
     };
     responses: {
-        /** @description Invalid request */
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        AcceptedTermsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AcceptedTermsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsArtistsUpdateMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsArtistsUpdateMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsArtistsUpdateMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsArtistsUpdateMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsCoverArtUpdateMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsCoverArtUpdateMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsDeleteResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsDeleteResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsDeleteResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsDeleteResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsItemsUpdateMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsItemsUpdateMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsItemsUpdateMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsItemsUpdateMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `BARCODE_NOT_ASSIGNABLE`: This barcode cannot be claimed.
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        AlbumsUpdateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `NOT_ACCEPTABLE`: An album cannot be published until at least one of its tracks has passed moderation
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        AlbumsUpdateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        AlbumsUpdateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        ArtistsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtistsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `PROFILE_COLOR_CONTRAST_TOO_LOW`: Foreground and background colours must have at least 3:1 contrast
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        ArtistsUpdateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtistsUpdateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        ArtistsUpdateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtistsUpdateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         AtomicOperations400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39330,7 +41414,11 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations400ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         AtomicOperations403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39339,7 +41427,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations403ResponseBody"];
             };
         };
-        /** @description Resource not found */
+        /** @description `NOT_FOUND`: Resource not found */
         AtomicOperations404Response: {
             headers: {
                 [name: string]: unknown;
@@ -39348,7 +41436,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations404ResponseBody"];
             };
         };
-        /** @description HTTP method not allowed */
+        /** @description `METHOD_NOT_ALLOWED`: HTTP method not allowed */
         AtomicOperations405Response: {
             headers: {
                 [name: string]: unknown;
@@ -39357,7 +41445,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations405ResponseBody"];
             };
         };
-        /** @description No acceptable response media type */
+        /** @description `NOT_ACCEPTABLE`: No acceptable response media type */
         AtomicOperations406Response: {
             headers: {
                 [name: string]: unknown;
@@ -39366,7 +41454,15 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations406ResponseBody"];
             };
         };
-        /** @description Request already in progress for this idempotency key; Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog; The site isn't the seller's selected Square Online site; select it to manage its items */
+        /**
+         * @description `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         *
+         *     `SITE_NOT_SELECTED`: The site isn't the seller's selected Square Online site; select it to manage its items
+         */
         AtomicOperations409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39375,7 +41471,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations409ResponseBody"];
             };
         };
-        /** @description Unsupported request media type or encoding */
+        /** @description `UNSUPPORTED_MEDIA_TYPE`: Unsupported request media type or encoding */
         AtomicOperations415Response: {
             headers: {
                 [name: string]: unknown;
@@ -39384,7 +41480,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations415ResponseBody"];
             };
         };
-        /** @description Idempotency key reused for a different request */
+        /** @description `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request */
         AtomicOperations422Response: {
             headers: {
                 [name: string]: unknown;
@@ -39393,7 +41489,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations422ResponseBody"];
             };
         };
-        /** @description Rate limit exceeded */
+        /** @description `TOO_MANY_REQUESTS`: Rate limit exceeded */
         AtomicOperations429Response: {
             headers: {
                 [name: string]: unknown;
@@ -39402,7 +41498,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations429ResponseBody"];
             };
         };
-        /** @description Internal server error */
+        /** @description `INTERNAL_SERVER_ERROR`: Internal server error */
         AtomicOperations500Response: {
             headers: {
                 [name: string]: unknown;
@@ -39411,7 +41507,7 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations500ResponseBody"];
             };
         };
-        /** @description Service temporarily unavailable */
+        /** @description `SERVICE_UNAVAILABLE`: Service temporarily unavailable */
         AtomicOperations503Response: {
             headers: {
                 [name: string]: unknown;
@@ -39420,7 +41516,264 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations503ResponseBody"];
             };
         };
-        /** @description Invalid request */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientCertificatesCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientCertificatesCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        ClientCertificatesCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientCertificatesCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientCertificatesOwnersReadMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientCertificatesOwnersReadMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientCertificatesReadById403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientCertificatesReadById403ResponseBody"];
+            };
+        };
+        /**
+         * @description `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientsDeleteResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsDeleteResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientsReadByFilter403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsReadByFilter403ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientsReadById403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsReadById403ResponseBody"];
+            };
+        };
+        /**
+         * @description `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ClientsUpdateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsUpdateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        CollaborationInviteRedemptionsCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CollaborationInviteRedemptionsCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        CollaborationInvitesCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        CollaborationInvitesCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        CollaborationInvitesCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        CollaborationInvitesDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CollaborationInvitesDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        ContentClaimsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ContentClaimsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         Default400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39429,7 +41782,16 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default400ResponseBody"];
             };
         };
-        /** @description Resource not found */
+        /** @description `UNAUTHORIZED`: Access forbidden */
+        Default403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["Default403ResponseBody"];
+            };
+        };
+        /** @description `NOT_FOUND`: Resource not found */
         Default404Response: {
             headers: {
                 [name: string]: unknown;
@@ -39438,7 +41800,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default404ResponseBody"];
             };
         };
-        /** @description HTTP method not allowed */
+        /** @description `METHOD_NOT_ALLOWED`: HTTP method not allowed */
         Default405Response: {
             headers: {
                 [name: string]: unknown;
@@ -39447,7 +41809,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default405ResponseBody"];
             };
         };
-        /** @description No acceptable response media type */
+        /** @description `NOT_ACCEPTABLE`: No acceptable response media type */
         Default406Response: {
             headers: {
                 [name: string]: unknown;
@@ -39456,7 +41818,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default406ResponseBody"];
             };
         };
-        /** @description Unsupported request media type or encoding */
+        /** @description `UNSUPPORTED_MEDIA_TYPE`: Unsupported request media type or encoding */
         Default415Response: {
             headers: {
                 [name: string]: unknown;
@@ -39465,7 +41827,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default415ResponseBody"];
             };
         };
-        /** @description Rate limit exceeded */
+        /** @description `TOO_MANY_REQUESTS`: Rate limit exceeded */
         Default429Response: {
             headers: {
                 [name: string]: unknown;
@@ -39474,7 +41836,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default429ResponseBody"];
             };
         };
-        /** @description Internal server error */
+        /** @description `INTERNAL_SERVER_ERROR`: Internal server error */
         Default500Response: {
             headers: {
                 [name: string]: unknown;
@@ -39483,7 +41845,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default500ResponseBody"];
             };
         };
-        /** @description Service temporarily unavailable */
+        /** @description `SERVICE_UNAVAILABLE`: Service temporarily unavailable */
         Default503Response: {
             headers: {
                 [name: string]: unknown;
@@ -39492,7 +41854,39 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default503ResponseBody"];
             };
         };
-        /** @description A folder cannot be placed inside itself or one of its descendants */
+        /**
+         * @description `FOLDER_CYCLE_NOT_ALLOWED`: A folder cannot be placed inside itself or one of its descendants
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         FolderItemsCreateResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39501,7 +41895,104 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource400ResponseBody"];
             };
         };
-        /** @description A folder cannot be placed inside itself or one of its descendants */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FolderItemsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        FolderItemsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FolderItemsCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FolderItemsDeleteResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsDeleteResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FolderItemsDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `FOLDER_CYCLE_NOT_ALLOWED`: A folder cannot be placed inside itself or one of its descendants
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         FolderItemsParentUpdateSingleDataRelationship400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39510,7 +42001,67 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship400ResponseBody"];
             };
         };
-        /** @description The root folder cannot be renamed or deleted; Supply location or the deprecated parent, not both */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FolderItemsParentUpdateSingleDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FolderItemsParentUpdateSingleDataRelationship503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         FoldersCreateResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39519,7 +42070,69 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["FoldersCreateResource400ResponseBody"];
             };
         };
-        /** @description The root folder cannot be renamed or deleted; Supply location or the deprecated parent, not both */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FoldersCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FoldersCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         FoldersDeleteResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39528,7 +42141,82 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["FoldersDeleteResource400ResponseBody"];
             };
         };
-        /** @description The root folder cannot be renamed or deleted; Supply location or the deprecated parent, not both */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FoldersDeleteResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        FoldersDeleteResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FoldersDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         FoldersUpdateResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -39537,7 +42225,33 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["FoldersUpdateResource400ResponseBody"];
             };
         };
-        /** @description Request already in progress for this idempotency key */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        FoldersUpdateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersUpdateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        FoldersUpdateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["FoldersUpdateResource503ResponseBody"];
+            };
+        };
+        /** @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key */
         Idempotency409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39546,7 +42260,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Idempotency409ResponseBody"];
             };
         };
-        /** @description Idempotency key reused for a different request */
+        /** @description `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request */
         Idempotency422Response: {
             headers: {
                 [name: string]: unknown;
@@ -39555,7 +42269,24 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Idempotency422ResponseBody"];
             };
         };
-        /** @description Active playlist schedule limit reached */
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        LyricsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["LyricsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `QUOTA_EXCEEDED`: Active playlist schedule limit reached
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         PlaylistGenerationSchedulesCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39564,7 +42295,37 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistGenerationSchedulesCreateResource403ResponseBody"];
             };
         };
-        /** @description The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        PlaylistGenerationSchedulesCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PlaylistGenerationSchedulesCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        PlaylistGenerationSchedulesUpdateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PlaylistGenerationSchedulesUpdateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
         PlaylistGenerationsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39573,7 +42334,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistGenerationsCreateResource409ResponseBody"];
             };
         };
-        /** @description The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
         PlaylistGenerationsTrackPreferencesAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39582,7 +42347,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistGenerationsTrackPreferencesAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
         PlaylistGenerationsTrackPreferencesRemoveMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39591,7 +42360,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistGenerationsTrackPreferencesRemoveMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
         PlaylistGenerationsTrackPreferencesUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39600,7 +42373,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistGenerationsTrackPreferencesUpdateMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Playlist already contains one or more requested items; Playlist item limit reached; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_PLAYLIST`: Playlist already contains one or more requested items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_PLAYLIST`: Playlist item limit reached
+         */
         PlaylistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39609,7 +42388,202 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["PlaylistsItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description This invitation can no longer be accepted; The invitation is password protected; send its password; The invitation password is incorrect */
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        PriceConfigurationsCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        PriceConfigurationsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        ResourceGrantInvitationsCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        ResourceGrantInvitationsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        ResourceGrantInvitationsCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        ResourceGrantInvitationsDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        ResourceGrantsCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `SHARE_PASSWORD_INVALID`: The invitation password is incorrect
+         *
+         *     `SHARE_PASSWORD_REQUIRED`: The invitation is password protected; send its password
+         *
+         *     `UNAUTHORIZED`: Access forbidden; This invitation can no longer be accepted
+         */
         ResourceGrantsCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39618,7 +42592,24 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource403ResponseBody"];
             };
         };
-        /** @description Too many invitation password attempts; try again later */
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        ResourceGrantsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `SHARE_PASSWORD_ATTEMPTS_EXCEEDED`: Too many invitation password attempts; try again later
+         *
+         *     `TOO_MANY_REQUESTS`: Rate limit exceeded
+         */
         ResourceGrantsCreateResource429Response: {
             headers: {
                 [name: string]: unknown;
@@ -39627,7 +42618,95 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource429ResponseBody"];
             };
         };
-        /** @description This invitation can no longer be accepted; The invitation is password protected; send its password; The invitation password is incorrect */
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        ResourceGrantsCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        ResourceGrantsDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        ResourceGrantsUpdateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsUpdateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        ResourceGrantsUpdateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ResourceGrantsUpdateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `SHARE_PASSWORD_INVALID`: The invitation password is incorrect
+         *
+         *     `SHARE_PASSWORD_REQUIRED`: The invitation is password protected; send its password
+         *
+         *     `UNAUTHORIZED`: Access forbidden; This invitation can no longer be accepted
+         */
         SavedSharesCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39636,7 +42715,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource403ResponseBody"];
             };
         };
-        /** @description Too many invitation password attempts; try again later */
+        /**
+         * @description `SHARE_PASSWORD_ATTEMPTS_EXCEEDED`: Too many invitation password attempts; try again later
+         *
+         *     `TOO_MANY_REQUESTS`: Rate limit exceeded
+         */
         SavedSharesCreateResource429Response: {
             headers: {
                 [name: string]: unknown;
@@ -39645,7 +42728,138 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource429ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        SavedSharesCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        SharesCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SharesCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        SharesCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SharesCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        SharesCreateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SharesCreateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        SharesDeleteResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SharesDeleteResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         *
+         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
+         *
+         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         */
+        SharesUpdateResource503Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SharesUpdateResource503ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        SquareConnectionsCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SquareConnectionsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareConnectionsReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39654,7 +42868,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareConnectionsReadById403ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareConnectionsSelectedSiteReadSingleDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39663,7 +42881,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareConnectionsSelectedSiteReadSingleDataRelationship403ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareConnectionsSelectedSiteUpdateSingleDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39672,7 +42894,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareConnectionsSelectedSiteUpdateSingleDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks required site scopes; run Square onboarding again; Request already in progress for this idempotency key */
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_SITES_SCOPE`: Square credential lacks required site scopes; run Square onboarding again
+         */
         SquareConnectionsSelectedSiteUpdateSingleDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39681,7 +42907,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareConnectionsSelectedSiteUpdateSingleDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareConnectionsSitesReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39690,7 +42920,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareConnectionsSitesReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationPhysicalCountsCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39699,7 +42933,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationPhysicalCountsCreateResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog and inventory scopes; reconnect Square; Square inventory cannot accept this physical count in its current state; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: Square inventory cannot accept this physical count in its current state
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog and inventory scopes; reconnect Square
+         */
         SquareItemVariationPhysicalCountsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39708,7 +42948,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationPhysicalCountsCreateResource409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsArtworksReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39717,7 +42961,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog */
+        /**
+         * @description `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemVariationsArtworksReadMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39726,7 +42974,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksReadMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsArtworksUpdateMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39735,7 +42987,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksUpdateMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square variation changed; reload it before editing its artworks; Another request is changing the Square catalog; Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square variation changed; reload it before editing its artworks
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemVariationsArtworksUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39744,7 +43004,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksUpdateMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Square images must be at most 15 MB (15,000,000 bytes) */
+        /** @description `ARTWORK_IMAGE_TOO_LARGE`: Square images must be at most 15 MB (15,000,000 bytes) */
         SquareItemVariationsArtworksUpdateMultiDataRelationship413Response: {
             headers: {
                 [name: string]: unknown;
@@ -39753,7 +43013,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksUpdateMultiDataRelationship413ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39762,7 +43026,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsCreateResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Square item changed; reload it before changing its variations; Another request is changing the Square catalog; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square item changed; reload it before changing its variations
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemVariationsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39771,7 +43043,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsCreateResource409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsDeleteResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39780,7 +43056,17 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsDeleteResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Square item changed; reload it before changing its variations; An item must retain at least one variation; Another request is changing the Square catalog; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square item changed; reload it before changing its variations
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `LAST_VARIATION`: An item must retain at least one variation
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemVariationsDeleteResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39789,7 +43075,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsDeleteResource409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39798,7 +43088,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsReadById403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+        /** @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
         SquareItemVariationsReadById409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39807,7 +43097,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsReadById409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemVariationsUpdateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39816,7 +43110,17 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsUpdateResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Square variation changed; reload it before editing; This variation's pricing cannot be edited here; edit it in Square Dashboard; Another request is changing the Square catalog; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square variation changed; reload it before editing
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         *
+         *     `UNSUPPORTED_VARIATION_PRICING`: This variation's pricing cannot be edited here; edit it in Square Dashboard
+         */
         SquareItemVariationsUpdateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39825,7 +43129,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsUpdateResource409ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+        /** @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
         SquareItemsArtworksReadMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39834,7 +43138,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsArtworksReadMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsArtworksUpdateMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39843,7 +43151,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsArtworksUpdateMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square item changed; reload it before editing its artworks; Another request is changing the Square catalog; Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square item changed; reload it before editing its artworks
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemsArtworksUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39852,7 +43168,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsArtworksUpdateMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Square images must be at most 15 MB (15,000,000 bytes) */
+        /** @description `ARTWORK_IMAGE_TOO_LARGE`: Square images must be at most 15 MB (15,000,000 bytes) */
         SquareItemsArtworksUpdateMultiDataRelationship413Response: {
             headers: {
                 [name: string]: unknown;
@@ -39861,7 +43177,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsArtworksUpdateMultiDataRelationship413ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsDeleteResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39870,7 +43190,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsDeleteResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemsDeleteResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39879,7 +43205,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsDeleteResource409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsReadByFilter403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39888,7 +43218,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsReadByFilter403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+        /** @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
         SquareItemsReadByFilter409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39897,7 +43227,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsReadByFilter409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39906,7 +43240,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsReadById403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+        /** @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
         SquareItemsReadById409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39915,7 +43249,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsReadById409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsUpdateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39924,7 +43262,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsUpdateResource403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog; Square catalog item changed; reload it before editing; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square catalog item changed; reload it before editing
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemsUpdateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39933,7 +43279,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsUpdateResource409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsVariationsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39942,7 +43292,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsVariationsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
+        /** @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect */
         SquareItemsVariationsReadMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39951,7 +43301,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsVariationsReadMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareItemsVariationsUpdateMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39960,7 +43314,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsVariationsUpdateMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Square catalog item changed; reload it before editing; Another request is changing the Square catalog; Request already in progress for this idempotency key */
+        /**
+         * @description `CATALOG_VERSION_MISMATCH`: Square catalog item changed; reload it before editing
+         *
+         *     `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         */
         SquareItemsVariationsUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39969,7 +43331,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareItemsVariationsUpdateMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareSitesItemsAddMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39978,7 +43344,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsAddMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog; The site isn't the seller's selected Square Online site; select it to manage its items; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         *
+         *     `SITE_NOT_SELECTED`: The site isn't the seller's selected Square Online site; select it to manage its items
+         */
         SquareSitesItemsAddMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -39987,7 +43361,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsAddMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareSitesItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -39996,7 +43374,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; The site isn't the seller's selected Square Online site; select it to manage its items */
+        /**
+         * @description `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         *
+         *     `SITE_NOT_SELECTED`: The site isn't the seller's selected Square Online site; select it to manage its items
+         */
         SquareSitesItemsReadMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40005,7 +43387,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsReadMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Latest terms and conditions must be accepted */
+        /**
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         SquareSitesItemsRemoveMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40014,7 +43400,15 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsRemoveMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Square credential lacks the catalog scopes; run Square onboarding again to reconnect; Another request is changing the Square catalog; The site isn't the seller's selected Square Online site; select it to manage its items; Request already in progress for this idempotency key */
+        /**
+         * @description `CONFLICT`: Another request is changing the Square catalog
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
+         *
+         *     `SITE_NOT_SELECTED`: The site isn't the seller's selected Square Online site; select it to manage its items
+         */
         SquareSitesItemsRemoveMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40023,7 +43417,45 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["SquareSitesItemsRemoveMultiDataRelationship409ResponseBody"];
             };
         };
-        /** @description Required playback prerequisites are missing; Content is unavailable in your location; Content must be purchased before playback; Client cannot access this content; Account is playing on another app or device */
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        SubscriptionPriceChangeDecisionsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SubscriptionPriceChangeDecisionsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
+        SubscriptionPriceChangeDecisionsUpdateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SubscriptionPriceChangeDecisionsUpdateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CLIENT_NOT_ENTITLED`: Client cannot access this content
+         *
+         *     `CONCURRENT_PLAYBACK`: Account is playing on another app or device
+         *
+         *     `GEO_RESTRICTED`: Content is unavailable in your location
+         *
+         *     `PREREQUISITE_MISSING`: Required playback prerequisites are missing
+         *
+         *     `PURCHASE_REQUIRED`: Content must be purchased before playback
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         TrackFilesReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40032,7 +43464,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["TrackFilesReadById403ResponseBody"];
             };
         };
-        /** @description Content does not exist or is no longer available */
+        /**
+         * @description `CONTENT_NOT_FOUND`: Content does not exist or is no longer available
+         *
+         *     `NOT_FOUND`: Resource not found
+         */
         TrackFilesReadById404Response: {
             headers: {
                 [name: string]: unknown;
@@ -40041,7 +43477,19 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["TrackFilesReadById404ResponseBody"];
             };
         };
-        /** @description Required playback prerequisites are missing; Content is unavailable in your location; Content must be purchased before playback; Client cannot access this content; Account is playing on another app or device */
+        /**
+         * @description `CLIENT_NOT_ENTITLED`: Client cannot access this content
+         *
+         *     `CONCURRENT_PLAYBACK`: Account is playing on another app or device
+         *
+         *     `GEO_RESTRICTED`: Content is unavailable in your location
+         *
+         *     `PREREQUISITE_MISSING`: Required playback prerequisites are missing
+         *
+         *     `PURCHASE_REQUIRED`: Content must be purchased before playback
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         TrackManifestsReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40050,7 +43498,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["TrackManifestsReadById403ResponseBody"];
             };
         };
-        /** @description Content does not exist or is no longer available */
+        /**
+         * @description `CONTENT_NOT_FOUND`: Content does not exist or is no longer available
+         *
+         *     `NOT_FOUND`: Resource not found
+         */
         TrackManifestsReadById404Response: {
             headers: {
                 [name: string]: unknown;
@@ -40059,7 +43511,402 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["TrackManifestsReadById404ResponseBody"];
             };
         };
-        /** @description An active seller connection is required for paid usage rules */
+        /**
+         * @description `GENERIC_ERROR`: Invalid upload request
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TrackSourceFilesCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TrackSourceFilesCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `SOURCE_FILES_QUOTA_EXCEEDED`: Upload quota exceeded
+         *
+         *     `STORAGE_QUOTA_EXCEEDED`: Upload quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TrackSourceFilesCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TrackSourceFilesCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TracksAlbumsUpdateMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksAlbumsUpdateMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TracksAlbumsUpdateMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksAlbumsUpdateMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TracksArtistsUpdateMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksArtistsUpdateMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TracksArtistsUpdateMultiDataRelationship403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksArtistsUpdateMultiDataRelationship403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TracksCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TracksCreateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TracksDeleteResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksDeleteResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TracksDeleteResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksDeleteResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `ISRC_NOT_ASSIGNABLE`: This ISRC cannot be claimed.
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        TracksUpdateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksUpdateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `NOT_ACCEPTABLE`: The access type is incompatible with the track's moderation status
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
+        TracksUpdateResource403Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["TracksUpdateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        UsageRulesCreateResource400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["UsageRulesCreateResource400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `UNAUTHORIZED`: Access forbidden; An active seller connection is required for paid usage rules
+         */
         UsageRulesCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40068,7 +43915,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UsageRulesCreateResource403ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionAlbumsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40077,7 +43930,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionAlbumsItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description filter[self][matchesQuery] requires INTERNAL access tier */
+        /** @description `UNAUTHORIZED`: Access forbidden; filter[self][matchesQuery] requires INTERNAL access tier */
         UserCollectionAlbumsItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40086,7 +43939,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionAlbumsItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionArtistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40095,7 +43954,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionArtistsItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description filter[self][matchesQuery] requires INTERNAL access tier */
+        /** @description `UNAUTHORIZED`: Access forbidden; filter[self][matchesQuery] requires INTERNAL access tier */
         UserCollectionArtistsItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40104,7 +43963,39 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionArtistsItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Folder must be empty and owned by you */
+        /**
+         * @description `FOLDER_NOT_EMPTY`: Folder must be empty and owned by you
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         UserCollectionFoldersDeleteResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -40113,7 +44004,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionFoldersDeleteResource400ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionPlaylistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40122,7 +44019,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionPlaylistsItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description filter[self][matchesQuery] requires INTERNAL access tier */
+        /** @description `UNAUTHORIZED`: Access forbidden; filter[self][matchesQuery] requires INTERNAL access tier */
         UserCollectionPlaylistsItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40131,7 +44028,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionPlaylistsItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionSaveForLatersItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40140,7 +44043,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionSaveForLatersItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionTracksItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40149,7 +44058,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionTracksItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description filter[self][matchesQuery] requires INTERNAL access tier */
+        /** @description `UNAUTHORIZED`: Access forbidden; filter[self][matchesQuery] requires INTERNAL access tier */
         UserCollectionTracksItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40158,7 +44067,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionTracksItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description Collection item limit reached; Collection already contains one or more items; Request already in progress for this idempotency key */
+        /**
+         * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         */
         UserCollectionVideosItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40167,7 +44082,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionVideosItemsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description filter[self][matchesQuery] requires INTERNAL access tier */
+        /** @description `UNAUTHORIZED`: Access forbidden; filter[self][matchesQuery] requires INTERNAL access tier */
         UserCollectionVideosItemsReadMultiDataRelationship403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40176,7 +44091,39 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserCollectionVideosItemsReadMultiDataRelationship403ResponseBody"];
             };
         };
-        /** @description One or more of the selected data types are not available */
+        /**
+         * @description `DATA_TYPES_NOT_AVAILABLE`: One or more of the selected data types are not available
+         *
+         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
         UserDataExportsCreateResource400Response: {
             headers: {
                 [name: string]: unknown;
@@ -40185,7 +44132,13 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserDataExportsCreateResource400ResponseBody"];
             };
         };
-        /** @description Another data export request is being handled; try again shortly; A data export was prepared recently; wait before requesting another; Request already in progress for this idempotency key */
+        /**
+         * @description `DATA_EXPORT_REQUESTED_TOO_RECENTLY`: A data export was prepared recently; wait before requesting another
+         *
+         *     `DATA_EXPORT_REQUEST_IN_PROGRESS`: Another data export request is being handled; try again shortly
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         */
         UserDataExportsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40194,7 +44147,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserDataExportsCreateResource409ResponseBody"];
             };
         };
-        /** @description Recommendation block limit reached; Request already in progress for this idempotency key */
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         */
         UserRecommendationBlocksArtistsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40203,7 +44160,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserRecommendationBlocksArtistsAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description Recommendation block limit reached; Request already in progress for this idempotency key */
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         */
         UserRecommendationBlocksTracksAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40212,7 +44173,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserRecommendationBlocksTracksAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description Recommendation block limit reached; Request already in progress for this idempotency key */
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         */
         UserRecommendationBlocksVideosAddMultiDataRelationshipWithResponse409Response: {
             headers: {
                 [name: string]: unknown;
@@ -40221,7 +44186,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserRecommendationBlocksVideosAddMultiDataRelationshipWithResponse409ResponseBody"];
             };
         };
-        /** @description Active report limit reached */
+        /**
+         * @description `QUOTA_EXCEEDED`: Active report limit reached
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         UserReportsCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40230,7 +44199,19 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["UserReportsCreateResource403ResponseBody"];
             };
         };
-        /** @description Required playback prerequisites are missing; Content is unavailable in your location; Content must be purchased before playback; Client cannot access this content; Account is playing on another app or device */
+        /**
+         * @description `CLIENT_NOT_ENTITLED`: Client cannot access this content
+         *
+         *     `CONCURRENT_PLAYBACK`: Account is playing on another app or device
+         *
+         *     `GEO_RESTRICTED`: Content is unavailable in your location
+         *
+         *     `PREREQUISITE_MISSING`: Required playback prerequisites are missing
+         *
+         *     `PURCHASE_REQUIRED`: Content must be purchased before playback
+         *
+         *     `UNAUTHORIZED`: Access forbidden
+         */
         VideoManifestsReadById403Response: {
             headers: {
                 [name: string]: unknown;
@@ -40239,7 +44220,11 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["VideoManifestsReadById403ResponseBody"];
             };
         };
-        /** @description Content does not exist or is no longer available */
+        /**
+         * @description `CONTENT_NOT_FOUND`: Content does not exist or is no longer available
+         *
+         *     `NOT_FOUND`: Resource not found
+         */
         VideoManifestsReadById404Response: {
             headers: {
                 [name: string]: unknown;
