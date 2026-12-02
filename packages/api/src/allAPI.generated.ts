@@ -31774,11 +31774,11 @@ export interface components {
              */
             headerActions: ("SPOTLIGHT_INFO" | "UNKNOWN")[];
             /**
-             * @description Presentation intent for the items in a dynamic module preview; clients own the concrete rendering. GRID means artwork-forward tiles or cards, LIST detail-forward rows, SHORTCUT compact quick-access items, TAB one tab per item presenting the selected item, and UNKNOWN an unsupported layout: skip the module or use a safe default.
+             * @description Presentation intent for the items in a dynamic module preview; clients own the concrete rendering. GRID means artwork-forward tiles or cards, LIST detail-forward rows, COMPACT small, dense items, TABS one tab per item presenting the selected item, and UNKNOWN an unsupported layout: skip the module or use a safe default.
              * @example GRID
              * @enum {string}
              */
-            previewLayout: "GRID" | "LIST" | "SHORTCUT" | "TAB" | "UNKNOWN";
+            previewLayout: "GRID" | "LIST" | "COMPACT" | "TABS" | "UNKNOWN";
             /**
              * @description Subtitle of the module
              * @example Short description of this module
