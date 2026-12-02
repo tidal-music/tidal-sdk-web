@@ -30011,7 +30011,6 @@ export interface components {
              * @example 48
              */
             numberOfFollowing?: number;
-            ownerAgeRestricted?: boolean;
             /** @enum {string} */
             ownerAgeRestriction?: "MINOR" | "NO_BIRTHDAY";
             /**
@@ -38276,7 +38275,7 @@ export interface components {
              * @description Track version, complements title
              * @example original, mix etc
              */
-            version?: string;
+            version?: string | null;
         };
         Tracks_Create_Single_Resource_Data_Document: {
             data: components["schemas"]["Tracks_Resource_Object"];
