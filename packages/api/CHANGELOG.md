@@ -5,6 +5,37 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.66.0] - 2026-12-04
+
+### Added
+
+- Endpoint `GET /catalogSubscriptionProducts`
+- Endpoint `GET /catalogSubscriptionProducts/{id}/relationships/priceConfigurations`
+- Schema `CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody`
+- Schema `CatalogSubscriptionProductsReadByFilter400ResponseBody`
+- Schema `CatalogSubscriptionProducts_Attributes`
+- Schema `CatalogSubscriptionProducts_Multi_Resource_Data_Document`
+- Schema `CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Data_Document`
+- Schema `CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Object`
+- Schema `CatalogSubscriptionProducts_Relationships`
+- Schema `CatalogSubscriptionProducts_Resource_Object`
+- Schema `OneTimePriceBilling`
+- Schema `PriceBilling`
+- Schema `PriceConfigurationsReadByFilter400ResponseBody`
+- Schema `PriceConfigurationsReadById400ResponseBody`
+- Schema `RecurringPriceBilling`
+- Schema `UserFeedItemFolderJoinedDetails`
+
+### Changed
+
+- Sync to new API definitions (version: 2026.12.03.1)
+- `Albums_Attributes`: `barcodeId` is now optional
+- `PriceConfigurations_Attributes`: added required property `billing`
+- `PriceConfigurations_Attributes`: added required property `countryCode`
+- `PriceConfigurations_Attributes`: added required property `taxIncluded`
+- `StudioHomeMerchTiles_Attributes`: added required property `hasRequiredMerchScopes`
+- `Tracks_Attributes`: `isrc` is now optional
+
 ## [0.65.0] - 2026-12-02
 
 ### Changed

@@ -4952,6 +4952,131 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/catalogSubscriptionProducts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get multiple catalogSubscriptionProducts.
+         * @description Retrieves multiple catalogSubscriptionProducts by available filters, or without if applicable.
+         */
+        get: {
+            parameters: {
+                query: {
+                    /**
+                     * @description Market whose catalog subscriptions are requested.
+                     * @example US
+                     */
+                    countryCode: string;
+                    /**
+                     * @description Include related resources. Available relationships: priceConfigurations
+                     * @example priceConfigurations
+                     */
+                    include?: string[];
+                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
+                    includeLinkage?: "priceConfigurations"[];
+                };
+                header?: never;
+                path?: never;
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description Successful response */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProducts_Multi_Resource_Data_Document"];
+                    };
+                };
+                400: components["responses"]["CatalogSubscriptionProductsReadByFilter400Response"];
+                403: components["responses"]["Default403Response"];
+                404: components["responses"]["Default404Response"];
+                405: components["responses"]["Default405Response"];
+                406: components["responses"]["Default406Response"];
+                415: components["responses"]["Default415Response"];
+                429: components["responses"]["Default429Response"];
+                500: components["responses"]["Default500Response"];
+                503: components["responses"]["Default503Response"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/catalogSubscriptionProducts/{id}/relationships/priceConfigurations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get priceConfigurations relationship ("to-many").
+         * @description Retrieves priceConfigurations relationship.
+         */
+        get: {
+            parameters: {
+                query: {
+                    /**
+                     * @description Market whose catalog subscriptions are requested.
+                     * @example US
+                     */
+                    countryCode: string;
+                    /**
+                     * @description Include related resources. Available relationships: priceConfigurations
+                     * @example priceConfigurations
+                     */
+                    include?: string[];
+                    /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
+                    "page[cursor]"?: string;
+                };
+                header?: never;
+                path: {
+                    /** @description Catalog subscription product identifier */
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description Successful response */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Data_Document"];
+                    };
+                };
+                400: components["responses"]["CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400Response"];
+                403: components["responses"]["Default403Response"];
+                404: components["responses"]["Default404Response"];
+                405: components["responses"]["Default405Response"];
+                406: components["responses"]["Default406Response"];
+                415: components["responses"]["Default415Response"];
+                429: components["responses"]["Default429Response"];
+                500: components["responses"]["Default500Response"];
+                503: components["responses"]["Default503Response"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/clientCertificates": {
         parameters: {
             query?: never;
@@ -13499,6 +13624,11 @@ export interface paths {
                 query: {
                     /** @description List of price configurations IDs (e.g. `3suohewWQFbLbNrEzU3xzB2Ead`) */
                     "filter[id]": string[];
+                    /**
+                     * @description Market of requested subscription prices; required for subscription reads.
+                     * @example US
+                     */
+                    countryCode?: string;
                 };
                 header?: never;
                 path?: never;
@@ -13515,7 +13645,7 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Multi_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["PriceConfigurationsReadByFilter400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
@@ -13588,11 +13718,17 @@ export interface paths {
          */
         get: {
             parameters: {
-                query?: never;
+                query?: {
+                    /**
+                     * @description Market of requested subscription prices; required for subscription reads.
+                     * @example US
+                     */
+                    countryCode?: string;
+                };
                 header?: never;
                 path: {
                     /**
-                     * @description Price configuration id
+                     * @description Price configuration identifier
                      * @example 3suohewWQFbLbNrEzU3xzB2Ead
                      */
                     id: string;
@@ -13610,7 +13746,7 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["Default400Response"];
+                400: components["responses"]["PriceConfigurationsReadById400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
                 405: components["responses"]["Default405Response"];
@@ -28825,7 +28961,7 @@ export interface components {
              */
             availability?: ("STREAM" | "DJ" | "STEM")[];
             /** @example 196589525444 */
-            barcodeId: string | null;
+            barcodeId?: string;
             copyright?: components["schemas"]["Copyright"];
             /**
              * Format: date-time
@@ -30664,6 +30800,66 @@ export interface components {
             /** Format: float */
             replayGain?: number;
         };
+        CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        CatalogSubscriptionProductsReadByFilter400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        CatalogSubscriptionProducts_Attributes: {
+            /** @enum {string} */
+            subscriptionPlan: "STANDARD" | "FAMILY" | "STUDENT";
+            /** @enum {string} */
+            subscriptionType: "INTRO" | "PREMIUM" | "PREMIUM_PLUS";
+        };
+        CatalogSubscriptionProducts_Multi_Resource_Data_Document: {
+            data: components["schemas"]["CatalogSubscriptionProducts_Resource_Object"][];
+            included?: components["schemas"]["Included"];
+            links: components["schemas"]["Links"];
+        };
+        CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Data_Document: components["schemas"]["CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
+        /** @description Target resource types: `priceConfigurations`. */
+        CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Object: {
+            data?: components["schemas"]["Resource_Identifier"][];
+            links: components["schemas"]["Links"];
+        };
+        CatalogSubscriptionProducts_Relationships: {
+            priceConfigurations?: components["schemas"]["CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Object"];
+        };
+        CatalogSubscriptionProducts_Resource_Object: {
+            attributes?: components["schemas"]["CatalogSubscriptionProducts_Attributes"];
+            /**
+             * @description Resource id
+             * @example 12345
+             */
+            id: string;
+            relationships?: components["schemas"]["CatalogSubscriptionProducts_Relationships"];
+            /**
+             * @description Resource type (enum property replaced by openapi-typescript)
+             * @enum {string}
+             */
+            type: "catalogSubscriptionProducts";
+        };
         ChangeEventStreams_Attributes: {
             eventStreamLink: components["schemas"]["Link_Object"];
         };
@@ -31797,7 +31993,7 @@ export interface components {
             viewAllLayout?: "GRID" | "LIST" | "UNKNOWN";
         };
         DynamicModules_Items_Multi_Relationship_Data_Document: components["schemas"]["DynamicModules_Items_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
-        /** @description Target resource types: `albums`, `artistStreamsStatistics`, `artists`, `dynamicPages`, `playlists`, `squareItems`, `studioHomeEventTiles`, `studioHomeInsightTiles`, `studioHomeMerchTiles`, `studioHomeMusicTiles`, `tracks`, `videos`. */
+        /** @description Target resource types: `albums`, `artistStreamsStatistics`, `artists`, `dynamicModules`, `dynamicPages`, `playlists`, `squareItems`, `studioHomeEventTiles`, `studioHomeInsightTiles`, `studioHomeMerchTiles`, `studioHomeMusicTiles`, `tracks`, `videos`. */
         DynamicModules_Items_Multi_Relationship_Object: {
             data?: components["schemas"]["DynamicModules_Items_Resource_Identifier"][];
             links: components["schemas"]["Links"];
@@ -32633,7 +32829,7 @@ export interface components {
         /** @description The viewer has the original subject in their normal collection. Present as an empty object when known present, otherwise omitted. Includes owned and saved playlists and saved mixes across folders; excludes Save for Later. */
         InCollection: Record<string, never>;
         /** @example [] */
-        Included: (components["schemas"]["AcceptedTerms_Resource_Object"] | components["schemas"]["AlbumStatistics_Resource_Object"] | components["schemas"]["Albums_Resource_Object"] | components["schemas"]["Appreciations_Resource_Object"] | components["schemas"]["ArtistBiographies_Resource_Object"] | components["schemas"]["ArtistClaimStatuses_Resource_Object"] | components["schemas"]["ArtistClaims_Resource_Object"] | components["schemas"]["ArtistRoles_Resource_Object"] | components["schemas"]["ArtistSalesStatistics_Resource_Object"] | components["schemas"]["ArtistStreamsStatistics_Resource_Object"] | components["schemas"]["Artists_Resource_Object"] | components["schemas"]["ArtworkLibraries_Resource_Object"] | components["schemas"]["Artworks_Resource_Object"] | components["schemas"]["ChangeEventStreams_Resource_Object"] | components["schemas"]["ClientCertificates_Resource_Object"] | components["schemas"]["Clients_Resource_Object"] | components["schemas"]["CollaborationInviteRedemptions_Resource_Object"] | components["schemas"]["CollaborationInvites_Resource_Object"] | components["schemas"]["CommentSummaries_Resource_Object"] | components["schemas"]["Comments_Resource_Object"] | components["schemas"]["ContentClaims_Resource_Object"] | components["schemas"]["Credits_Resource_Object"] | components["schemas"]["Downloads_Resource_Object"] | components["schemas"]["DspSharingLinks_Resource_Object"] | components["schemas"]["DynamicModules_Resource_Object"] | components["schemas"]["DynamicPages_Resource_Object"] | components["schemas"]["FolderItems_Resource_Object"] | components["schemas"]["Folders_Resource_Object"] | components["schemas"]["Genres_Resource_Object"] | components["schemas"]["Groups_Resource_Object"] | components["schemas"]["Installations_Resource_Object"] | components["schemas"]["Lyrics_Resource_Object"] | components["schemas"]["ManualArtistClaims_Resource_Object"] | components["schemas"]["OfflineTasks_Resource_Object"] | components["schemas"]["PlayQueues_Resource_Object"] | components["schemas"]["PlaylistGenerationSchedules_Resource_Object"] | components["schemas"]["PlaylistGenerations_Resource_Object"] | components["schemas"]["Playlists_Resource_Object"] | components["schemas"]["PriceConfigurations_Resource_Object"] | components["schemas"]["ProviderOwners_Resource_Object"] | components["schemas"]["ProviderProductInfos_Resource_Object"] | components["schemas"]["Providers_Resource_Object"] | components["schemas"]["Purchases_Resource_Object"] | components["schemas"]["ReactionSummaries_Resource_Object"] | components["schemas"]["Reactions_Resource_Object"] | components["schemas"]["ResourceGrantInvitations_Resource_Object"] | components["schemas"]["ResourceGrants_Resource_Object"] | components["schemas"]["SavedShares_Resource_Object"] | components["schemas"]["Scopes_Resource_Object"] | components["schemas"]["SearchHistoryEntries_Resource_Object"] | components["schemas"]["SearchResults_Resource_Object"] | components["schemas"]["SearchSuggestions_Resource_Object"] | components["schemas"]["Shares_Resource_Object"] | components["schemas"]["SharingSummaries_Resource_Object"] | components["schemas"]["SquareConnections_Resource_Object"] | components["schemas"]["SquareItemVariationPhysicalCounts_Resource_Object"] | components["schemas"]["SquareItemVariations_Resource_Object"] | components["schemas"]["SquareItems_Resource_Object"] | components["schemas"]["SquareSites_Resource_Object"] | components["schemas"]["StripeConnections_Resource_Object"] | components["schemas"]["StripeDashboardLinks_Resource_Object"] | components["schemas"]["StudioHomeEventTiles_Resource_Object"] | components["schemas"]["StudioHomeInsightTiles_Resource_Object"] | components["schemas"]["StudioHomeMerchTiles_Resource_Object"] | components["schemas"]["StudioHomeMusicTiles_Resource_Object"] | components["schemas"]["SubscriptionPriceChangeDecisions_Resource_Object"] | components["schemas"]["TemporaryUserTokens_Resource_Object"] | components["schemas"]["Terms_Resource_Object"] | components["schemas"]["TrackFiles_Resource_Object"] | components["schemas"]["TrackManifests_Resource_Object"] | components["schemas"]["TrackSourceFiles_Resource_Object"] | components["schemas"]["TrackStatistics_Resource_Object"] | components["schemas"]["Tracks_Resource_Object"] | components["schemas"]["TracksMetadataStatus_Resource_Object"] | components["schemas"]["UsageRules_Resource_Object"] | components["schemas"]["UserCollectionAlbums_Resource_Object"] | components["schemas"]["UserCollectionArtists_Resource_Object"] | components["schemas"]["UserCollectionFolders_Resource_Object"] | components["schemas"]["UserCollectionPlaylists_Resource_Object"] | components["schemas"]["UserCollectionSaveForLaters_Resource_Object"] | components["schemas"]["UserCollectionTracks_Resource_Object"] | components["schemas"]["UserCollectionVideos_Resource_Object"] | components["schemas"]["UserDailyMixes_Resource_Object"] | components["schemas"]["UserDataExportRequests_Resource_Object"] | components["schemas"]["UserDataExports_Resource_Object"] | components["schemas"]["UserDiscoveryMixes_Resource_Object"] | components["schemas"]["UserFeedItems_Resource_Object"] | components["schemas"]["UserFeeds_Resource_Object"] | components["schemas"]["UserNewReleaseMixes_Resource_Object"] | components["schemas"]["UserOfflineMixes_Resource_Object"] | components["schemas"]["UserPlaybackStates_Resource_Object"] | components["schemas"]["UserRecommendationBlocks_Resource_Object"] | components["schemas"]["UserReports_Resource_Object"] | components["schemas"]["UserSubscriptionPriceChanges_Resource_Object"] | components["schemas"]["Users_Resource_Object"] | components["schemas"]["VideoManifests_Resource_Object"] | components["schemas"]["Videos_Resource_Object"] | components["schemas"]["ViewerContexts_Resource_Object"])[];
+        Included: (components["schemas"]["AcceptedTerms_Resource_Object"] | components["schemas"]["AlbumStatistics_Resource_Object"] | components["schemas"]["Albums_Resource_Object"] | components["schemas"]["Appreciations_Resource_Object"] | components["schemas"]["ArtistBiographies_Resource_Object"] | components["schemas"]["ArtistClaimStatuses_Resource_Object"] | components["schemas"]["ArtistClaims_Resource_Object"] | components["schemas"]["ArtistRoles_Resource_Object"] | components["schemas"]["ArtistSalesStatistics_Resource_Object"] | components["schemas"]["ArtistStreamsStatistics_Resource_Object"] | components["schemas"]["Artists_Resource_Object"] | components["schemas"]["ArtworkLibraries_Resource_Object"] | components["schemas"]["Artworks_Resource_Object"] | components["schemas"]["CatalogSubscriptionProducts_Resource_Object"] | components["schemas"]["ChangeEventStreams_Resource_Object"] | components["schemas"]["ClientCertificates_Resource_Object"] | components["schemas"]["Clients_Resource_Object"] | components["schemas"]["CollaborationInviteRedemptions_Resource_Object"] | components["schemas"]["CollaborationInvites_Resource_Object"] | components["schemas"]["CommentSummaries_Resource_Object"] | components["schemas"]["Comments_Resource_Object"] | components["schemas"]["ContentClaims_Resource_Object"] | components["schemas"]["Credits_Resource_Object"] | components["schemas"]["Downloads_Resource_Object"] | components["schemas"]["DspSharingLinks_Resource_Object"] | components["schemas"]["DynamicModules_Resource_Object"] | components["schemas"]["DynamicPages_Resource_Object"] | components["schemas"]["FolderItems_Resource_Object"] | components["schemas"]["Folders_Resource_Object"] | components["schemas"]["Genres_Resource_Object"] | components["schemas"]["Groups_Resource_Object"] | components["schemas"]["Installations_Resource_Object"] | components["schemas"]["Lyrics_Resource_Object"] | components["schemas"]["ManualArtistClaims_Resource_Object"] | components["schemas"]["OfflineTasks_Resource_Object"] | components["schemas"]["PlayQueues_Resource_Object"] | components["schemas"]["PlaylistGenerationSchedules_Resource_Object"] | components["schemas"]["PlaylistGenerations_Resource_Object"] | components["schemas"]["Playlists_Resource_Object"] | components["schemas"]["PriceConfigurations_Resource_Object"] | components["schemas"]["ProviderOwners_Resource_Object"] | components["schemas"]["ProviderProductInfos_Resource_Object"] | components["schemas"]["Providers_Resource_Object"] | components["schemas"]["Purchases_Resource_Object"] | components["schemas"]["ReactionSummaries_Resource_Object"] | components["schemas"]["Reactions_Resource_Object"] | components["schemas"]["ResourceGrantInvitations_Resource_Object"] | components["schemas"]["ResourceGrants_Resource_Object"] | components["schemas"]["SavedShares_Resource_Object"] | components["schemas"]["Scopes_Resource_Object"] | components["schemas"]["SearchHistoryEntries_Resource_Object"] | components["schemas"]["SearchResults_Resource_Object"] | components["schemas"]["SearchSuggestions_Resource_Object"] | components["schemas"]["Shares_Resource_Object"] | components["schemas"]["SharingSummaries_Resource_Object"] | components["schemas"]["SquareConnections_Resource_Object"] | components["schemas"]["SquareItemVariationPhysicalCounts_Resource_Object"] | components["schemas"]["SquareItemVariations_Resource_Object"] | components["schemas"]["SquareItems_Resource_Object"] | components["schemas"]["SquareSites_Resource_Object"] | components["schemas"]["StripeConnections_Resource_Object"] | components["schemas"]["StripeDashboardLinks_Resource_Object"] | components["schemas"]["StudioHomeEventTiles_Resource_Object"] | components["schemas"]["StudioHomeInsightTiles_Resource_Object"] | components["schemas"]["StudioHomeMerchTiles_Resource_Object"] | components["schemas"]["StudioHomeMusicTiles_Resource_Object"] | components["schemas"]["SubscriptionPriceChangeDecisions_Resource_Object"] | components["schemas"]["TemporaryUserTokens_Resource_Object"] | components["schemas"]["Terms_Resource_Object"] | components["schemas"]["TrackFiles_Resource_Object"] | components["schemas"]["TrackManifests_Resource_Object"] | components["schemas"]["TrackSourceFiles_Resource_Object"] | components["schemas"]["TrackStatistics_Resource_Object"] | components["schemas"]["Tracks_Resource_Object"] | components["schemas"]["TracksMetadataStatus_Resource_Object"] | components["schemas"]["UsageRules_Resource_Object"] | components["schemas"]["UserCollectionAlbums_Resource_Object"] | components["schemas"]["UserCollectionArtists_Resource_Object"] | components["schemas"]["UserCollectionFolders_Resource_Object"] | components["schemas"]["UserCollectionPlaylists_Resource_Object"] | components["schemas"]["UserCollectionSaveForLaters_Resource_Object"] | components["schemas"]["UserCollectionTracks_Resource_Object"] | components["schemas"]["UserCollectionVideos_Resource_Object"] | components["schemas"]["UserDailyMixes_Resource_Object"] | components["schemas"]["UserDataExportRequests_Resource_Object"] | components["schemas"]["UserDataExports_Resource_Object"] | components["schemas"]["UserDiscoveryMixes_Resource_Object"] | components["schemas"]["UserFeedItems_Resource_Object"] | components["schemas"]["UserFeeds_Resource_Object"] | components["schemas"]["UserNewReleaseMixes_Resource_Object"] | components["schemas"]["UserOfflineMixes_Resource_Object"] | components["schemas"]["UserPlaybackStates_Resource_Object"] | components["schemas"]["UserRecommendationBlocks_Resource_Object"] | components["schemas"]["UserReports_Resource_Object"] | components["schemas"]["UserSubscriptionPriceChanges_Resource_Object"] | components["schemas"]["Users_Resource_Object"] | components["schemas"]["VideoManifests_Resource_Object"] | components["schemas"]["Videos_Resource_Object"] | components["schemas"]["ViewerContexts_Resource_Object"])[];
         InstallationsCreateOperation_Payload: {
             data: components["schemas"]["InstallationsCreateOperation_Payload_Data"];
         };
@@ -33144,6 +33340,13 @@ export interface components {
             included?: components["schemas"]["Included"];
             links: components["schemas"]["Links"];
         };
+        OneTimePriceBilling: {
+            /**
+             * @description discriminator enum property added by openapi-typescript
+             * @enum {string}
+             */
+            type: "ONE_TIME";
+        };
         PlayQueuesCreateOperation_Payload: {
             data: components["schemas"]["PlayQueuesCreateOperation_Payload_Data"];
         };
@@ -33162,7 +33365,7 @@ export interface components {
         };
         PlayQueuesCurrentRelationshipUpdateOperation_Payload_Data_Meta: {
             itemId: string;
-            position?: (string | null) | (never | null);
+            position?: string | (never | null);
             updatedByInstallationId?: string;
         };
         PlayQueuesFutureRelationshipAddOperation_Payload: {
@@ -34320,6 +34523,7 @@ export interface components {
             data: components["schemas"]["Playlists_Resource_Object"];
             links: components["schemas"]["Links"];
         };
+        PriceBilling: components["schemas"]["OneTimePriceBilling"] | components["schemas"]["RecurringPriceBilling"];
         PriceConfigurationsCreateOperation_Payload: {
             data: components["schemas"]["PriceConfigurationsCreateOperation_Payload_Data"];
         };
@@ -34330,10 +34534,7 @@ export interface components {
             type: "priceConfigurations";
         };
         PriceConfigurationsCreateOperation_Payload_Data_Attributes: {
-            /**
-             * @description Currency code (ISO 4217)
-             * @enum {string}
-             */
+            /** @enum {string} */
             currency: "USD";
             /**
              * @description Amount in the currency's major units
@@ -34378,17 +34579,44 @@ export interface components {
                 status: string;
             }[];
         };
+        PriceConfigurationsReadByFilter400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
+        PriceConfigurationsReadById400ResponseBody: {
+            errors: {
+                /**
+                 * @example GENERIC_REQUEST_ERROR
+                 * @enum {string}
+                 */
+                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                /** @example Invalid request */
+                detail?: string;
+                /** @example 400 */
+                status: string;
+            }[];
+        };
         PriceConfigurations_Attributes: {
-            /**
-             * @description Currency code (ISO 4217)
-             * @enum {string}
-             */
-            currency: "USD";
+            billing: components["schemas"]["PriceBilling"];
+            /** @description Market the price applies to; WW for a price that applies in every market */
+            countryCode: string;
+            currency: string;
             /**
              * @description Amount in the currency's major units
              * @example 9.99
              */
             price: string;
+            /** @description Whether the price includes the market's consumption tax */
+            taxIncluded: boolean;
         };
         PriceConfigurations_Create_Single_Resource_Data_Document: {
             data: components["schemas"]["PriceConfigurations_Resource_Object"];
@@ -34743,6 +34971,19 @@ export interface components {
             data?: components["schemas"]["Resource_Identifier"] | (never | null);
             links: components["schemas"]["Links"];
         };
+        RecurringPriceBilling: {
+            /**
+             * Format: duration
+             * @description Service time each charge covers, as an ISO 8601 time amount
+             * @example P30D
+             */
+            period: string;
+            /**
+             * @description discriminator enum property added by openapi-typescript
+             * @enum {string}
+             */
+            type: "RECURRING";
+        };
         /** @description Relationship identifier before contextual replacement projection. */
         Replacement_Original_Identifier: {
             /** @example 12345 */
@@ -34771,19 +35012,19 @@ export interface components {
              * @description Time redemption ends; must be in the future and at most a year away. Defaults to seven days after creation.
              * @example 2021-07-08T00:00:00Z
              */
-            expiresAt?: string | null;
+            expiresAt?: string;
             /**
              * Format: int32
-             * @description Number of redemptions permitted, repeated ones included. Unlimited when omitted or null.
+             * @description Number of redemptions permitted, repeated ones included. Unlimited when omitted.
              */
-            maxUses?: number | null;
+            maxUses?: number;
             /**
              * Format: password
              * @description Password a user must send to redeem. Never returned. Must be printable ASCII characters. Playlist invitations cannot have one; 400.
              */
             password?: string;
             /** @description Whether previewGrant gives VIEWER access to the subject, whatever the role, until the invitation expires. Defaults to false. */
-            preview?: boolean | null;
+            preview?: boolean;
             /**
              * @description Role a redemption grants.
              * @enum {string}
@@ -35630,15 +35871,15 @@ export interface components {
         SharesCreateOperation_Payload_Data_Attributes: {
             /**
              * Format: date-time
-             * @description Time bearer access and acceptance expire; must be in the future and at most a year away. Defaults to seven days after creation when omitted or null.
+             * @description Time bearer access and acceptance expire; must be in the future and at most a year away. Defaults to seven days after creation.
              * @example 2021-07-08T00:00:00Z
              */
-            expiresAt?: string | null;
+            expiresAt?: string;
             /**
              * Format: int32
-             * @description Number of saves the share permits. Every save counts as a use, and a used-up share also stops bearer access. Omit or send null for unlimited saves.
+             * @description Number of saves the share permits. Every save counts as a use, and a used-up share also stops bearer access. Omit for unlimited saves.
              */
-            maxUses?: number | null;
+            maxUses?: number;
             /**
              * Format: password
              * @description Password a user must send to save the share. Never returned. Must be printable ASCII characters. A protected share permits no bearer access. A password on a playlist share is rejected with 400.
@@ -37281,6 +37522,8 @@ export interface components {
             links: components["schemas"]["Links"];
         };
         StudioHomeMerchTiles_Attributes: {
+            /** @description Whether the seller's Square connection grants every scope needed to manage merch. */
+            hasRequiredMerchScopes: boolean;
             /**
              * @description Terms types the seller must accept before managing merch; empty when none are missing.
              * @example [
@@ -38242,7 +38485,7 @@ export interface components {
              * @description International Standard Recording Code (ISRC)
              * @example QMJMT1701229
              */
-            isrc: string | null;
+            isrc?: string;
             /**
              * @description Key
              * @enum {string}
@@ -38275,7 +38518,7 @@ export interface components {
              * @description Track version, complements title
              * @example original, mix etc
              */
-            version?: string | null;
+            version?: string;
         };
         Tracks_Create_Single_Resource_Data_Document: {
             data: components["schemas"]["Tracks_Resource_Object"];
@@ -39716,7 +39959,7 @@ export interface components {
             links: components["schemas"]["Links"];
         };
         /** @description Details of the activity represented by the group. */
-        UserFeedItemActivityDetails: components["schemas"]["UserFeedItemAlbumFavouritedDetails"] | components["schemas"]["UserFeedItemAlbumReleasedDetails"] | components["schemas"]["UserFeedItemAlbumSharedDetails"] | components["schemas"]["UserFeedItemArtistFollowedDetails"] | components["schemas"]["UserFeedItemCommentRepliedDetails"] | components["schemas"]["UserFeedItemCopyrightFlaggedDetails"] | components["schemas"]["UserFeedItemHistoryMixReadyDetails"] | components["schemas"]["UserFeedItemPlaylistUpdatedDetails"] | components["schemas"]["UserFeedItemTrackFavouritedDetails"] | components["schemas"]["UserFeedItemTrackPlaylistedDetails"] | components["schemas"]["UserFeedItemTrackPlayMilestoneDetails"] | components["schemas"]["UserFeedItemTrackSourceFileCommentedDetails"];
+        UserFeedItemActivityDetails: components["schemas"]["UserFeedItemAlbumFavouritedDetails"] | components["schemas"]["UserFeedItemAlbumReleasedDetails"] | components["schemas"]["UserFeedItemAlbumSharedDetails"] | components["schemas"]["UserFeedItemArtistFollowedDetails"] | components["schemas"]["UserFeedItemCommentRepliedDetails"] | components["schemas"]["UserFeedItemCopyrightFlaggedDetails"] | components["schemas"]["UserFeedItemFolderJoinedDetails"] | components["schemas"]["UserFeedItemHistoryMixReadyDetails"] | components["schemas"]["UserFeedItemPlaylistUpdatedDetails"] | components["schemas"]["UserFeedItemTrackFavouritedDetails"] | components["schemas"]["UserFeedItemTrackPlaylistedDetails"] | components["schemas"]["UserFeedItemTrackPlayMilestoneDetails"] | components["schemas"]["UserFeedItemTrackSourceFileCommentedDetails"];
         /** @description Listeners saved one of your albums. `eventCount` is the number of distinct people who saved it in the item's day; actors are never listed */
         UserFeedItemAlbumFavouritedDetails: {
             /**
@@ -39771,6 +40014,14 @@ export interface components {
              * @example 1
              */
             matchCount?: number;
+        };
+        /** @description Users joined one of your folders through an invitation. The `subject` is the folder and the actors are the users who joined */
+        UserFeedItemFolderJoinedDetails: {
+            /**
+             * @description Type of activity represented by the group (enum property replaced by openapi-typescript)
+             * @enum {string}
+             */
+            activityType: "FOLDER_JOINED";
         };
         /** @description A new history mix of the viewer's own listening is ready. The `subject` is the mix, as a playlist. `frequency` is how often the mix is generated. `eventCount` is always 1, and actors are never listed */
         UserFeedItemHistoryMixReadyDetails: {
@@ -39922,7 +40173,7 @@ export interface components {
             replacement?: components["schemas"]["Replacement_Provenance"];
         };
         UserFeedItems_Subject_Single_Relationship_Data_Document: components["schemas"]["UserFeedItems_Subject_Single_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
-        /** @description Target resource types: `albums`, `artists`, `comments`, `playlists`, `trackSourceFiles`, `tracks`. */
+        /** @description Target resource types: `albums`, `artists`, `comments`, `folders`, `playlists`, `trackSourceFiles`, `tracks`. */
         UserFeedItems_Subject_Single_Relationship_Object: {
             data?: components["schemas"]["UserFeedItems_Subject_Resource_Identifier"] | (never | null);
             links: components["schemas"]["Links"];
@@ -41516,6 +41767,88 @@ export interface components {
             };
         };
         /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_COUNTRY_CODE`: Country code is not supported
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_COUNTRY_CODE`: Country code is not supported
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        CatalogSubscriptionProductsReadByFilter400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProductsReadByFilter400ResponseBody"];
+            };
+        };
+        /**
          * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
          *
          *     `UNAUTHORIZED`: Access forbidden
@@ -42445,6 +42778,88 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_COUNTRY_CODE`: Country code is not supported
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        PriceConfigurationsReadByFilter400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PriceConfigurationsReadByFilter400ResponseBody"];
+            };
+        };
+        /**
+         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         *
+         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *
+         *     `INVALID_COUNTRY_CODE`: Country code is not supported
+         *
+         *     `INVALID_CURSOR`: Invalid cursor
+         *
+         *     `INVALID_ENUM_VALUE`: Invalid enum value
+         *
+         *     `INVALID_OBJECT_SIZE`: Invalid object size
+         *
+         *     `INVALID_REQUEST_BODY`: Invalid request body
+         *
+         *     `INVALID_RESOURCE_ID`: Invalid resource ID
+         *
+         *     `INVALID_STRING_LENGTH`: Invalid string length
+         *
+         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *
+         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *
+         *     `VALUE_EMPTY`: Value is empty
+         *
+         *     `VALUE_IS_ABSENT`: Value is absent
+         *
+         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
+         *
+         *     `VALUE_TOO_HIGH`: Value too high
+         *
+         *     `VALUE_TOO_LOW`: Value too low
+         */
+        PriceConfigurationsReadById400Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["PriceConfigurationsReadById400ResponseBody"];
             };
         };
         /**
