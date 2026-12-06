@@ -33443,7 +33443,7 @@ export interface components {
             /** @description Queue item identifier; required for ITEM. */
             itemId?: string;
             /**
-             * @description FIRST_FUTURE_ITEM follows shuffle/repeat; no-op when future is empty.
+             * @description Determines how the current queue item is selected.
              * @enum {string}
              */
             mode: "FIRST_FUTURE_ITEM" | "ITEM";
