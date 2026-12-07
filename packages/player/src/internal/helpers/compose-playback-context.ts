@@ -1,13 +1,13 @@
 import type { PlaybackContext } from '../../api/interfaces.js';
 
-import type { StreamInfo } from './manifest-parser.js';
+import type { LocalPlaybackInfo, ShakaStreamInfo } from './local-playback.js';
 import type { PlaybackInfo } from './playback-info-resolver.js';
 
 type Params = {
   assetPosition: number;
   duration: number;
-  playbackInfo: PlaybackInfo;
-  streamInfo: StreamInfo;
+  playbackInfo: LocalPlaybackInfo | PlaybackInfo;
+  streamInfo: ShakaStreamInfo;
 };
 
 export const composePlaybackContext = ({
@@ -16,7 +16,8 @@ export const composePlaybackContext = ({
   playbackInfo,
   streamInfo,
 }: Params): PlaybackContext => ({
-  actualAssetPresentation: playbackInfo.assetPresentation,
+  actualAssetPresentation:
+    'local' in playbackInfo ? 'FULL' : playbackInfo.assetPresentation,
   actualAudioMode: 'audioMode' in playbackInfo ? playbackInfo.audioMode : null,
   actualAudioQuality:
     'audioQuality' in playbackInfo ? playbackInfo.audioQuality : null,
@@ -33,6 +34,7 @@ export const composePlaybackContext = ({
   bitDepth: streamInfo.bitDepth ?? null,
   codec: streamInfo.codec ?? null,
   playbackSessionId: streamInfo.streamingSessionId,
-  previewReason: playbackInfo.previewReason ?? undefined,
+  previewReason:
+    'local' in playbackInfo ? undefined : playbackInfo.previewReason,
   sampleRate: streamInfo.sampleRate ?? null,
 });

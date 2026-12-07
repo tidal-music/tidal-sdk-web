@@ -1,4 +1,4 @@
-import type { MediaProduct } from '../../api/interfaces.js';
+import type { MediaProduct, PlaybackOptions } from '../../api/interfaces.js';
 import * as Config from '../../config.js';
 import { events } from '../../event-bus.js';
 import * as StreamingMetrics from '../../internal/event-tracking/streaming-metrics/index.js';
@@ -16,10 +16,16 @@ import {
 import ConnectionHandler from '../../internal/services/connection-handler.js';
 import {
   getAppropriatePlayer,
+  getLocalAudioPlayer,
   predictPlayerType,
   setActivePlayer,
 } from '../../player/index.js';
 import { playerState } from '../../player/state.js';
+import {
+  localPayload,
+  sourceKey,
+  sessionSourceKey,
+} from '../helpers/local-playback.js';
 import { Pushkin } from '../services/pushkin.js';
 import { trueTime } from '../true-time.js';
 
@@ -44,14 +50,15 @@ export async function load(
   mediaProduct: MediaProduct,
   assetPosition = 0,
   prefetch = false,
+  { source }: PlaybackOptions = {},
 ) {
-  if (!eventSenderStore.hasEventSender()) {
-    throw new Error('Playback not allowed without an event sender.');
+  if (!source) {
+    if (!eventSenderStore.hasEventSender()) {
+      throw new Error('Playback not allowed without an event sender.');
+    }
+    await trueTime.synchronize();
+    Pushkin.ensure().catch(console.error);
   }
-
-  await trueTime.synchronize();
-
-  Pushkin.ensure().catch(console.error);
 
   /**
    * If next has been called and is processing, or is done with, loading the media product
@@ -59,6 +66,7 @@ export async function load(
    */
   if (
     latestNextCall &&
+    latestNextCall.sourceKey === sourceKey(source) &&
     latestNextCall.mediaProduct?.productId === mediaProduct.productId
   ) {
     await latestNextCall.promise;
@@ -69,8 +77,11 @@ export async function load(
    * playbackinfo and player instead of loading it again.
    */
   if (
+    assetPosition === 0 &&
+    sessionSourceKey(playerState.activePlayer?.preloadedStreamingSessionId) ===
+      sourceKey(source) &&
     playerState.activePlayer?.nextItem?.mediaProduct.productId ===
-    mediaProduct.productId
+      mediaProduct.productId
   ) {
     const player = playerState.activePlayer;
 
@@ -91,6 +102,29 @@ export async function load(
     return player.skipToPreloadedMediaProduct();
   }
 
+  if (source) {
+    const player = await getLocalAudioPlayer();
+    const payload = localPayload(mediaProduct, source, assetPosition);
+    try {
+      await reset();
+      setActivePlayer(player);
+      return await player.load(payload, 'explicit');
+    } catch (error) {
+      streamingSessionStore.deleteSession(
+        payload.streamInfo.streamingSessionId,
+      );
+      throw error;
+    }
+  }
+
+  return loadCatalogProduct(mediaProduct, assetPosition, prefetch);
+}
+
+async function loadCatalogProduct(
+  mediaProduct: MediaProduct,
+  assetPosition: number,
+  prefetch: boolean,
+) {
   // Start reset process but do not wait for it to finish - keep fetching PBI.
   // Awaited further down before calling the load method on the player.
   const resetPromise = reset();

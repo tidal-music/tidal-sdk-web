@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Local file playback · TIDAL Player SDK</title>
+  </head>
+  <body>
+    <h1>Local file playback</h1>
+    <label>Audio file <input type="file" accept="audio/*" id="file" /></label>
+    <button id="play" disabled>Play</button>
+    <button id="pause" disabled>Pause</button>
+    <label>Seek <input type="range" id="position" min="0" max="0" step="0.1" value="0" disabled /></label>
+    <output id="status" role="status"></output>
+    <script type="module">
+      import * as Player from '../dist/index.js';
+      const file = document.querySelector('#file');
+      const play = document.querySelector('#play');
+      const pause = document.querySelector('#pause');
+      const position = document.querySelector('#position');
+      const status = document.querySelector('#status');
+      let loaded;
+      file.onchange = async () => {
+        play.disabled = true;
+        loaded = undefined;
+        await Player.reset();
+        position.value = 0;
+        pause.disabled = position.disabled = true;
+        play.disabled = !file.files.length;
+      };
+      play.onclick = async () => {
+        const selected = file.files[0];
+        if (!selected) return;
+        try {
+          if (selected !== loaded) {
+            await Player.load({
+              productType: 'track', productId: 'local-demo',
+              sourceType: 'uploads', sourceId: 'local-demo',
+            }, 0, false, { source: { type: 'local', blob: selected } });
+            loaded = selected;
+            position.max = Player.getPlaybackContext().actualDuration;
+            Player.getMediaElement().ontimeupdate = () => {
+              position.value = Player.getAssetPosition();
+            };
+          }
+          await Player.play();
+          pause.disabled = position.disabled = false;
+        } catch (error) {
+          loaded = undefined;
+          status.textContent = error instanceof Error ? error.message : String(error);
+        }
+      };
+      pause.onclick = () => Player.pause();
+      position.onchange = () => Player.seek(Number(position.value));
+      Player.events.addEventListener('playback-state-change', () => {
+        status.textContent = Player.getPlaybackState();
+      });
+      Player.events.addEventListener('ended', () => { loaded = undefined; });
+    </script>
+  </body>
+</html>

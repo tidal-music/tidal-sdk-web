@@ -1,5 +1,6 @@
 import { events } from '../../event-bus.js';
 import { playerState } from '../../player/state.js';
+import { isLocalSession } from '../helpers/local-playback.js';
 import { trueTime } from '../true-time.js';
 
 /**
@@ -14,6 +15,9 @@ import { trueTime } from '../true-time.js';
  * @see {@link PlaybackStateChange}
  */
 export async function play() {
+  if (isLocalSession(playerState.activePlayer?.currentStreamingSessionId)) {
+    return playerState.activePlayer?.play();
+  }
   await trueTime.synchronize();
 
   const { activePlayer: player } = playerState;

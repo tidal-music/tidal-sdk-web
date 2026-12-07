@@ -14,6 +14,7 @@ import {
 } from '../internal/event-tracking/streaming-metrics/playback-statistics.js';
 import { load } from '../internal/handlers/load.js';
 import { getIsPostPaywall } from '../internal/helpers/get-is-post-paywall.js';
+import { isLocalSession } from '../internal/helpers/local-playback.js';
 import type { StreamInfo } from '../internal/helpers/manifest-parser.js';
 import { normalizeVolume } from '../internal/helpers/normalize-volume.js';
 import type { PlaybackInfo } from '../internal/helpers/playback-info-resolver.js';
@@ -249,7 +250,9 @@ export class BasePlayer {
     }
   }
 
-  adjustedVolume(streamInfo: StreamInfo): number {
+  adjustedVolume(
+    streamInfo: Pick<StreamInfo, 'albumReplayGain' | 'trackReplayGain'>,
+  ): number {
     const level = Config.get('desiredVolumeLevel');
     const loudnessNormalizationMode = Config.get('loudnessNormalizationMode');
 
@@ -399,6 +402,9 @@ export class BasePlayer {
       endReason: EndReason;
     },
   ) {
+    if (isLocalSession(streamingSessionId)) {
+      return;
+    }
     const endTimestamp = trueTime.now();
 
     // Enqueue playback_session before the auxiliary streaming metrics: the
@@ -537,7 +543,7 @@ export class BasePlayer {
 
     const cssi = this.#currentStreamingSessionId;
     const hasNotBeenFinished = cssi
-      ? streamingSessionStore.hasStreamInfo(cssi)
+      ? isLocalSession(cssi) || streamingSessionStore.hasStreamInfo(cssi)
       : false;
 
     // Nothing is preloaded, player is now idle.
@@ -662,7 +668,9 @@ export class BasePlayer {
 
     this.debugLog('mediaProductStarted');
 
-    this.eventTrackingStreamingStarted(streamingSessionId);
+    if (!isLocalSession(streamingSessionId)) {
+      this.eventTrackingStreamingStarted(streamingSessionId);
+    }
     streamingSessionStore.setStartedStreamInfo(streamingSessionId);
     this.updateVolumeLevel();
     this.#hasEmittedPreloadRequest = false;
@@ -920,9 +928,11 @@ export class BasePlayer {
     );
 
     if (!streamInfo) {
+      if (isLocalSession(this.currentStreamingSessionId)) {
+        this.volume = Config.get('desiredVolumeLevel');
+      }
       return;
     }
-
     this.volume = this.adjustedVolume(streamInfo);
   }
 

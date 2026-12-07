@@ -1,6 +1,7 @@
 import * as Config from '../../config.js';
 
 import { db } from './event-session.js';
+import { isLocalSession } from './local-playback.js';
 
 export async function createReducer<P, N extends string>(
   name: N,
@@ -67,6 +68,9 @@ export async function createReducer<P, N extends string>(
   let lastInvocation: Promise<unknown> = Promise.resolve();
 
   return (newData: Partial<P> & { streamingSessionId: string }) => {
+    if (isLocalSession(newData.streamingSessionId)) {
+      return Promise.resolve(undefined);
+    }
     // reduce() never rejects (errors are caught and logged inside).
     const invocation = lastInvocation.then(() => reduce(newData));
     lastInvocation = invocation;
