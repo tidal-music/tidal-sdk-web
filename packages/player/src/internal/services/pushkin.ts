@@ -3,6 +3,7 @@ import * as Config from '../../config.js';
 import { events } from '../../event-bus.js';
 import { getAccessToken, isAuthorizedWithUser } from '../../internal/index.js';
 import { playerState } from '../../player/state.js';
+import { isLocalSession } from '../helpers/local-playback.js';
 import { trueTime } from '../true-time.js';
 
 // Outgoing events: client -> pushkin
@@ -186,6 +187,11 @@ export class Pushkin {
 
     switch (event.type) {
       case 'PRIVILEGED_SESSION_NOTIFICATION': {
+        if (
+          isLocalSession(playerState.activePlayer?.currentStreamingSessionId)
+        ) {
+          break;
+        }
         events.dispatchEvent(
           streamingPrivilegesRevokedEvent(
             String(event.payload.clientDisplayName),

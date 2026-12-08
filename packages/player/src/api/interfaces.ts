@@ -52,6 +52,14 @@ export type PlaybackState = 'IDLE' | 'NOT_PLAYING' | 'PLAYING' | 'STALLED';
 export type LoudnessNormalizationMode = 'ALBUM' | 'NONE' | 'TRACK';
 export type { AudioQuality } from '../internal/types.js';
 
+export type LocalPlaybackSource = {
+  blob: Blob;
+  mimeType?: string;
+  type: 'local';
+};
+
+export type PlaybackOptions = { source?: LocalPlaybackSource };
+
 /**
  * Contains information about a TIDAL media product.
  */

@@ -53,6 +53,22 @@ Building is done with Vite.
 Cypress E2E specs target `https://dev.tidal.com:5173`, so the one-time setup
 above is also a prerequisite for `pnpm cypress:open` / `pnpm cypress:run`.
 
+### Playing a local audio file
+
+Build the player and open `/demo/local-file.html` on the player dev server to try a file from your device. The demo uses the Shaka track player and works without test credentials.
+
+Pass the source separately from the track's queue identity. Use the same file when preloading and playing it so the SDK can reuse the preload. Omit the source on the next request to stream the catalog copy.
+
+```ts
+const options = { source: { type: 'local', blob: file } } as const;
+await Player.setNext(track, [], options);
+// To play immediately:
+await Player.load(track, 0, false, options);
+await Player.play();
+```
+
+The browser must support the audio format. If the file has an empty MIME type, pass its known audio type as `source.mimeType`.
+
 ### Linking
 
 To load TIDAL Player into a project locally without publishing to npm; using `pnpm link`, `yarn link` or `npm link` can be problematic, especially if your project does not also use pnpm like this repo does. If so, you need to manually configure a "hard link" using the `file:` protocol in package.json of the destination project like so:

@@ -1,5 +1,7 @@
 import { trueTime } from '../true-time.js';
 
+import { isLocalSession } from './local-playback.js';
+
 const collectedStreamingMetrics = new Map<string, number>();
 
 /** Builds the in-memory key for one timestamp within one streaming session. */
@@ -9,7 +11,7 @@ function timestampKey(prefix: string, streamingSessionId: string) {
 
 /** Safely collects a timestamp mark for a streaming metrics event. */
 function mark(prefix: string, streamingSessionId: string | undefined) {
-  if (!streamingSessionId) {
+  if (!streamingSessionId || isLocalSession(streamingSessionId)) {
     return;
   }
 
@@ -21,7 +23,7 @@ function mark(prefix: string, streamingSessionId: string | undefined) {
 
 /** Reads a previously collected streaming metrics timestamp. */
 function get(prefix: string, streamingSessionId: string | undefined) {
-  if (!streamingSessionId) {
+  if (!streamingSessionId || isLocalSession(streamingSessionId)) {
     return undefined;
   }
 
@@ -32,7 +34,7 @@ function get(prefix: string, streamingSessionId: string | undefined) {
 
 /** Clears a previously collected streaming metrics timestamp. */
 function clear(prefix: string, streamingSessionId: string | undefined) {
-  if (!streamingSessionId) {
+  if (!streamingSessionId || isLocalSession(streamingSessionId)) {
     return;
   }
 

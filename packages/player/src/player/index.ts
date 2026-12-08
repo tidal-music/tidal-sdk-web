@@ -127,6 +127,17 @@ async function getBrowserPlayer() {
   return players.browser;
 }
 
+export async function getLocalAudioPlayer() {
+  if (
+    !playerConfig.some(
+      config => config.player === 'shaka' && config.itemTypes.includes('track'),
+    )
+  ) {
+    throw new Error('Local audio requires a configured Shaka track player.');
+  }
+  return getShakaPlayer();
+}
+
 async function getShakaPlayer() {
   const { default: ShakaPlayer } = await import('./shakaPlayer.js');
 
