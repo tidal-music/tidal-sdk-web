@@ -6058,14 +6058,14 @@ export interface paths {
                     countryCode?: string;
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /** @description Comma-separated direct relationships to return as linkage only, without related content. */
                     includeLinkage?: "subject"[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -6121,12 +6121,12 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -6515,9 +6515,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: commentSummary
-                     * @example commentSummary
+                     * @example commentSummary.subject.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
+                     * @example commentSummary.subject.track
+                     */
+                    replaceMedia?: string;
                 };
                 header?: never;
                 path: {
@@ -6637,9 +6642,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: reactionSummary
-                     * @example reactionSummary
+                     * @example reactionSummary.subject.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: reactionSummary.subject.track
+                     * @example reactionSummary.subject.track
+                     */
+                    replaceMedia?: string;
                 };
                 header?: never;
                 path: {
@@ -6697,9 +6707,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: rootSubject
-                     * @example rootSubject
+                     * @example rootSubject.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: rootSubject.track
+                     * @example rootSubject.track
+                     */
+                    replaceMedia?: string;
                 };
                 header?: never;
                 path: {
@@ -6757,12 +6772,12 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                 };
@@ -14533,14 +14548,14 @@ export interface paths {
                     countryCode?: string;
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /** @description Comma-separated direct relationships to return as linkage only, without related content. */
                     includeLinkage?: "subject"[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -14596,12 +14611,12 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -14954,12 +14969,12 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: subject
-                     * @example subject.author.albums
+                     * @example subject.track
                      */
                     include?: string[];
                     /**
-                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.author.albums
-                     * @example subject.author.albums
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
+                     * @example subject.track
                      */
                     replaceMedia?: string;
                 };
@@ -20269,12 +20284,17 @@ export interface paths {
             parameters: {
                 query?: {
                     /**
-                     * @description Include related resources. Available relationships: commentSummary, owners, reactionSummary
-                     * @example commentSummary
+                     * @description Include related resources. Available relationships: commentSummary, owners, reactionSummary, track
+                     * @example commentSummary.subject.track
                      */
                     include?: string[];
                     /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("commentSummary" | "owners" | "reactionSummary")[];
+                    includeLinkage?: ("commentSummary" | "owners" | "reactionSummary" | "track")[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
+                     * @example commentSummary.subject.track
+                     */
+                    replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -20334,9 +20354,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: commentSummary
-                     * @example commentSummary
+                     * @example commentSummary.subject.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
+                     * @example commentSummary.subject.track
+                     */
+                    replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -20460,9 +20485,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: reactionSummary
-                     * @example reactionSummary
+                     * @example reactionSummary.subject.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: reactionSummary.subject.track
+                     * @example reactionSummary.subject.track
+                     */
+                    replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -20485,6 +20515,73 @@ export interface paths {
                     };
                     content: {
                         "application/vnd.api+json": components["schemas"]["TrackSourceFiles_ReactionSummary_Single_Relationship_Data_Document"];
+                    };
+                };
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
+                404: components["responses"]["Default404Response"];
+                405: components["responses"]["Default405Response"];
+                406: components["responses"]["Default406Response"];
+                415: components["responses"]["Default415Response"];
+                429: components["responses"]["Default429Response"];
+                500: components["responses"]["Default500Response"];
+                503: components["responses"]["Default503Response"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/trackSourceFiles/{id}/relationships/track": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get track relationship ("to-one").
+         * @description The track this file is the source of.
+         */
+        get: {
+            parameters: {
+                query?: {
+                    /**
+                     * @description Include related resources. Available relationships: track
+                     * @example track
+                     */
+                    include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: track
+                     * @example track
+                     */
+                    replaceMedia?: string;
+                    /** @description Share code used as a bearer credential for the resource. */
+                    shareCode?: string;
+                };
+                header?: never;
+                path: {
+                    /**
+                     * @description Track source file id
+                     * @example a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11
+                     */
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description Successful response */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/vnd.api+json": components["schemas"]["TrackSourceFiles_Track_Single_Relationship_Data_Document"];
                     };
                 };
                 400: components["responses"]["Default400Response"];
@@ -22001,9 +22098,14 @@ export interface paths {
                 query?: {
                     /**
                      * @description Include related resources. Available relationships: sourceFile
-                     * @example sourceFile
+                     * @example sourceFile.track
                      */
                     include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: sourceFile.track
+                     * @example sourceFile.track
+                     */
+                    replaceMedia?: string;
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -25347,12 +25449,12 @@ export interface paths {
                     /** @description Feed surface to read (e.g. `INBOX`) */
                     "filter[surface]": "INBOX" | "FEED";
                     /**
-                     * @description Include related resources. Available relationships: actors, subject
+                     * @description Include related resources. Available relationships: actors, comment, subject
                      * @example actors.albums
                      */
                     include?: string[];
                     /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("actors" | "subject")[];
+                    includeLinkage?: ("actors" | "comment" | "subject")[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -25441,6 +25543,71 @@ export interface paths {
                     };
                     content: {
                         "application/vnd.api+json": components["schemas"]["UserFeedItems_Actors_Multi_Relationship_Data_Document"];
+                    };
+                };
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
+                404: components["responses"]["Default404Response"];
+                405: components["responses"]["Default405Response"];
+                406: components["responses"]["Default406Response"];
+                415: components["responses"]["Default415Response"];
+                429: components["responses"]["Default429Response"];
+                500: components["responses"]["Default500Response"];
+                503: components["responses"]["Default503Response"];
+            };
+        };
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/userFeedItems/{id}/relationships/comment": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get comment relationship ("to-one").
+         * @description The newest comment the activity counts. Empty for every activity type except `TRACK_SOURCE_FILE_COMMENTED`, and when that comment is unavailable.
+         */
+        get: {
+            parameters: {
+                query?: {
+                    /**
+                     * @description Include related resources. Available relationships: comment
+                     * @example comment.author.albums
+                     */
+                    include?: string[];
+                    /**
+                     * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: comment.author.albums
+                     * @example comment.author.albums
+                     */
+                    replaceMedia?: string;
+                };
+                header?: never;
+                path: {
+                    /**
+                     * @description Opaque identifier of a user feed item.
+                     * @example 49XlsRIbQZSrRDe0QZhJ0y9nGzecOTVBOUN8MUUeD1iEbppZTWCgdLaxmzUvtk0K0JodRqxYgJrDQ5DAfi16j2ICfJGJ9MH9S6IvYuKzQAn1UWWSCdMA
+                     */
+                    id: string;
+                };
+                cookie?: never;
+            };
+            requestBody?: never;
+            responses: {
+                /** @description Successful response */
+                200: {
+                    headers: {
+                        [name: string]: unknown;
+                    };
+                    content: {
+                        "application/vnd.api+json": components["schemas"]["UserFeedItems_Comment_Single_Relationship_Data_Document"];
                     };
                 };
                 400: components["responses"]["Default400Response"];
@@ -38261,6 +38428,7 @@ export interface components {
             commentSummary?: components["schemas"]["TrackSourceFiles_CommentSummary_Single_Relationship_Object"];
             owners?: components["schemas"]["TrackSourceFiles_Owners_Multi_Relationship_Object"];
             reactionSummary?: components["schemas"]["TrackSourceFiles_ReactionSummary_Single_Relationship_Object"];
+            track?: components["schemas"]["TrackSourceFiles_Track_Single_Relationship_Object"];
         };
         TrackSourceFiles_Resource_Object: {
             attributes?: components["schemas"]["TrackSourceFiles_Attributes"];
@@ -38279,6 +38447,28 @@ export interface components {
         TrackSourceFiles_Single_Resource_Data_Document: {
             data: components["schemas"]["TrackSourceFiles_Resource_Object"];
             included?: components["schemas"]["Included"];
+            links: components["schemas"]["Links"];
+        };
+        TrackSourceFiles_Track_Resource_Identifier: {
+            /**
+             * @description Resource id
+             * @example 12345
+             */
+            id: string;
+            meta?: components["schemas"]["TrackSourceFiles_Track_Resource_Identifier_Meta"];
+            /**
+             * @description Resource type
+             * @example tracks
+             */
+            type: string;
+        };
+        TrackSourceFiles_Track_Resource_Identifier_Meta: {
+            replacement?: components["schemas"]["Replacement_Provenance"];
+        };
+        TrackSourceFiles_Track_Single_Relationship_Data_Document: components["schemas"]["TrackSourceFiles_Track_Single_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
+        /** @description Target resource types: `tracks`. */
+        TrackSourceFiles_Track_Single_Relationship_Object: {
+            data?: components["schemas"]["TrackSourceFiles_Track_Resource_Identifier"] | (never | null);
             links: components["schemas"]["Links"];
         };
         TrackStatistics_Attributes: {
@@ -40319,6 +40509,12 @@ export interface components {
             /** @description Whether the item contains unseen activity */
             unread: boolean;
         };
+        UserFeedItems_Comment_Single_Relationship_Data_Document: components["schemas"]["UserFeedItems_Comment_Single_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
+        /** @description Target resource types: `comments`. */
+        UserFeedItems_Comment_Single_Relationship_Object: {
+            data?: components["schemas"]["Resource_Identifier"] | (never | null);
+            links: components["schemas"]["Links"];
+        };
         UserFeedItems_Multi_Resource_Data_Document: {
             data: components["schemas"]["UserFeedItems_Resource_Object"][];
             included?: components["schemas"]["Included"];
@@ -40331,6 +40527,7 @@ export interface components {
         };
         UserFeedItems_Relationships: {
             actors?: components["schemas"]["UserFeedItems_Actors_Multi_Relationship_Object"];
+            comment?: components["schemas"]["UserFeedItems_Comment_Single_Relationship_Object"];
             subject?: components["schemas"]["UserFeedItems_Subject_Single_Relationship_Object"];
         };
         UserFeedItems_Resource_Object: {
