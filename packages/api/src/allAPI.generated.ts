@@ -25506,7 +25506,7 @@ export interface paths {
         };
         /**
          * Get actors relationship ("to-many").
-         * @description Artists attributed to the activity. Always empty for `ALBUM_FAVOURITED`, `TRACK_FAVOURITED` and `TRACK_PLAYLISTED`, which are counts only, and for `HISTORY_MIX_READY` and `TRACK_PLAY_MILESTONE`, which nobody else acted on.
+         * @description Artists attributed to the activity: for `ALBUM_RELEASED`, the album's artists, with the ones the listener follows first. Always empty for activities that are counts only or that nobody else acted on.
          */
         get: {
             parameters: {
@@ -29281,6 +29281,18 @@ export interface components {
              * @example 13
              */
             numberOfItems: number;
+            /**
+             * Format: int32
+             * @description Total number of tracks in the album, independent of the entries returned by the items relationship.
+             * @example 12
+             */
+            numberOfTrackItems: number;
+            /**
+             * Format: int32
+             * @description Total number of videos in the album, independent of the entries returned by the items relationship.
+             * @example 1
+             */
+            numberOfVideoItems: number;
             /**
              * Format: int32
              * @description Number of volumes
@@ -38814,6 +38826,18 @@ export interface components {
         };
         Tracks_Albums_Resource_Identifier_Meta: {
             replacement?: components["schemas"]["Replacement_Provenance"];
+            /**
+             * Format: int32
+             * @description Track number within its volume
+             * @example 4
+             */
+            trackNumber: number;
+            /**
+             * Format: int32
+             * @description Volume number on the album
+             * @example 1
+             */
+            volumeNumber: number;
         };
         Tracks_Artists_Multi_Relationship_Data_Document: components["schemas"]["Tracks_Artists_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `artists`. */
@@ -38871,12 +38895,12 @@ export interface components {
              * @description Key
              * @enum {string}
              */
-            key: "UNKNOWN" | "C" | "CSharp" | "D" | "Eb" | "E" | "F" | "FSharp" | "G" | "Ab" | "A" | "Bb" | "B";
+            key?: "UNKNOWN" | "C" | "CSharp" | "D" | "Eb" | "E" | "F" | "FSharp" | "G" | "Ab" | "A" | "Bb" | "B";
             /**
              * @description The scale of the key
              * @enum {string}
              */
-            keyScale: "UNKNOWN" | "MAJOR" | "MINOR" | "AEOLIAN" | "BLUES" | "DORIAN" | "HARMONIC_MINOR" | "LOCRIAN" | "LYDIAN" | "MIXOLYDIAN" | "PENTATONIC_MAJOR" | "PHRYGIAN" | "MELODIC_MINOR" | "PENTATONIC_MINOR";
+            keyScale?: "UNKNOWN" | "MAJOR" | "MINOR" | "AEOLIAN" | "BLUES" | "DORIAN" | "HARMONIC_MINOR" | "LOCRIAN" | "LYDIAN" | "MIXOLYDIAN" | "PENTATONIC_MAJOR" | "PHRYGIAN" | "MELODIC_MINOR" | "PENTATONIC_MINOR";
             mediaTags: string[];
             /**
              * Format: double
@@ -40349,6 +40373,7 @@ export interface components {
              */
             activityType: "ALBUM_FAVOURITED";
         };
+        /** @description An album was released. The item's actors are the album's artists, with the ones the listener follows first */
         UserFeedItemAlbumReleasedDetails: {
             /**
              * @description Type of activity represented by the group (enum property replaced by openapi-typescript)
