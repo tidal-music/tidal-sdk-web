@@ -428,6 +428,45 @@ describe('fetchWithRetry', () => {
       expect(response.status).toBe(200);
     });
 
+    it.each<[number, string, number]>([
+      [429, '2', 2_000],
+      [503, 'Wed, 21 Oct 2015 07:28:02 GMT', 2_000],
+      [429, 'invalid', 400],
+      [429, '-1', 400],
+      [429, '0', 400],
+      [503, 'Wed, 21 Oct 2015 07:27:59 GMT', 400],
+    ])('respects Retry-After on %i (%s)', async (code, value, delay) => {
+      vi.setSystemTime(new Date('2015-10-21T07:28:00Z'));
+      vi.spyOn(Math, 'random').mockReturnValue(0);
+      const response = status(code);
+      response.headers.set('Retry-After', value);
+      const base = vi
+        .fn<(input: Request) => Promise<Response>>()
+        .mockResolvedValueOnce(response)
+        .mockResolvedValueOnce(ok());
+      const pending = fetchWithRetry({}, base)(get());
+
+      await vi.advanceTimersByTimeAsync(delay - 1);
+      expect(base).toHaveBeenCalledTimes(1);
+      await vi.advanceTimersByTimeAsync(1);
+      expect((await pending).status).toBe(200);
+      expect(base).toHaveBeenCalledTimes(2);
+    });
+
+    it('returns the response if Retry-After exceeds maxDelayMs', async () => {
+      const response = status(429);
+      response.headers.set('Retry-After', '60');
+      const base = vi
+        .fn<(input: Request) => Promise<Response>>()
+        .mockResolvedValueOnce(response)
+        .mockResolvedValueOnce(ok());
+      const pending = fetchWithRetry({}, base)(get());
+
+      await vi.runAllTimersAsync();
+      expect((await pending).status).toBe(429);
+      expect(base).toHaveBeenCalledTimes(1);
+    });
+
     it('clamps the delay to maxDelayMs', async () => {
       // Math.random() -> ~1 yields the maximum jitter factor of ~1.0.
       vi.spyOn(Math, 'random').mockReturnValue(0.999_999);
