@@ -21812,6 +21812,11 @@ export interface paths {
             parameters: {
                 query?: {
                     /**
+                     * @description ISO 3166-1 alpha-2 country code
+                     * @example US
+                     */
+                    countryCode?: string;
+                    /**
                      * @description Include related resources. Available relationships: radio
                      * @example radio.items
                      */
