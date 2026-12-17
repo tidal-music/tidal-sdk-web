@@ -1,5 +1,6 @@
 import type { MediaProductTransitionPayload } from '../../api/event/media-product-transition.js';
 
+import { releaseLocalSession } from './local-playback.js';
 import type { StreamInfo } from './manifest-parser.js';
 import type { PlaybackInfo } from './playback-info-resolver.js';
 
@@ -61,6 +62,7 @@ class StreamingSessionStore {
    * @see {@link StreamingSessionStore.clone}
    */
   deleteSession(streamingSessionId: string) {
+    releaseLocalSession(streamingSessionId);
     this.deleteMediaProductTransition(streamingSessionId);
     this.#playbackInfos.delete(streamingSessionId);
     this.#reportedActualStarts.delete(streamingSessionId);

@@ -1,6 +1,7 @@
 import type { MediaProduct } from '../../api/interfaces.js';
 import { events } from '../../event-bus.js';
 import { playerState } from '../../player/state.js';
+import { isLocalSession } from '../helpers/local-playback.js';
 
 /**
  * A class to handle connection lost/reconnect.
@@ -31,7 +32,10 @@ export default class ConnectionHandler {
   static #handleOffline() {
     const { activePlayer: player } = playerState;
 
-    if (!player?.hasStarted()) {
+    if (
+      !player?.hasStarted() ||
+      isLocalSession(player.currentStreamingSessionId)
+    ) {
       return;
     }
 
@@ -52,7 +56,10 @@ export default class ConnectionHandler {
   static #handleOnline() {
     const { activePlayer: player } = playerState;
 
-    if (!player?.hasStarted()) {
+    if (
+      !player?.hasStarted() ||
+      isLocalSession(player.currentStreamingSessionId)
+    ) {
       return;
     }
 
