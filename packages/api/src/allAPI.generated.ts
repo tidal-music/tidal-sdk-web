@@ -50,12 +50,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -67,7 +63,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -91,14 +87,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["AcceptedTermsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -153,12 +144,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -213,12 +200,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -277,12 +260,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -339,12 +318,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -417,12 +392,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -434,7 +405,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -455,17 +426,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Albums_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsCreateResource400Response"];
-                403: components["responses"]["AlbumsCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -532,12 +498,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -553,7 +515,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -576,17 +538,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsDeleteResource400Response"];
-                403: components["responses"]["AlbumsDeleteResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsDeleteResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -602,7 +559,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -629,17 +586,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsUpdateResource400Response"];
-                403: components["responses"]["AlbumsUpdateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsUpdateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["AlbumsUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -690,12 +642,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -764,12 +712,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -788,7 +732,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -815,17 +759,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsArtistsUpdateMultiDataRelationship400Response"];
-                403: components["responses"]["AlbumsArtistsUpdateMultiDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsArtistsUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -883,12 +822,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -907,7 +842,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -934,17 +869,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsCoverArtUpdateMultiDataRelationship400Response"];
-                403: components["responses"]["AlbumsCoverArtUpdateMultiDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsCoverArtUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -1002,12 +932,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1076,12 +1002,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1100,7 +1022,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -1127,17 +1049,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["AlbumsItemsUpdateMultiDataRelationship400Response"];
-                403: components["responses"]["AlbumsItemsUpdateMultiDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["AlbumsItemsUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -1193,12 +1110,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1257,12 +1170,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1324,12 +1233,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1393,12 +1298,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1465,12 +1366,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1535,12 +1432,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1609,12 +1502,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1673,12 +1562,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1740,12 +1625,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1773,7 +1654,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -1806,14 +1687,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -1870,12 +1746,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -1891,7 +1763,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -1921,14 +1793,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -1979,12 +1846,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2030,12 +1893,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2093,12 +1952,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2110,7 +1965,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -2134,14 +1989,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -2201,12 +2051,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2219,7 +2065,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -2245,14 +2091,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -2265,7 +2106,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -2295,14 +2136,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ArtistClaimsUpdateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -2358,12 +2194,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2379,7 +2211,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -2409,14 +2241,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ArtistClaimsAcceptedArtistsUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -2467,12 +2294,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2534,12 +2357,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2588,12 +2407,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2651,12 +2466,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2716,12 +2527,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2783,12 +2590,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2846,12 +2649,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2911,12 +2710,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -2978,12 +2773,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3050,12 +2841,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3067,7 +2854,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -3100,14 +2887,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["ArtistsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -3172,12 +2954,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3193,7 +2971,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -3220,17 +2998,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["ArtistsUpdateResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["ArtistsUpdateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -3291,12 +3064,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3358,12 +3127,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3379,7 +3144,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -3409,14 +3174,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -3470,12 +3230,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3530,12 +3286,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3598,12 +3350,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3666,12 +3414,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3683,7 +3427,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -3713,14 +3457,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -3731,7 +3470,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -3761,14 +3500,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -3827,12 +3561,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -3848,7 +3578,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -3878,14 +3608,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -3936,12 +3661,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4003,12 +3724,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4024,7 +3741,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -4054,14 +3771,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -4122,12 +3834,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4184,12 +3892,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4256,12 +3960,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4318,12 +4018,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4395,12 +4091,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4467,12 +4159,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4525,12 +4213,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4587,12 +4271,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4649,12 +4329,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4709,12 +4385,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4769,12 +4441,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4786,7 +4454,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -4810,14 +4478,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ArtworksCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -4874,12 +4537,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4936,12 +4595,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -4994,15 +4649,11 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProducts_Multi_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["CatalogSubscriptionProductsReadByFilter400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5058,15 +4709,11 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProducts_PriceConfigurations_Multi_Relationship_Data_Document"];
                     };
                 };
-                400: components["responses"]["CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5094,7 +4741,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -5118,14 +4765,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientCertificatesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["ClientCertificatesCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -5177,12 +4819,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientCertificatesReadById403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5239,12 +4877,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientCertificatesOwnersReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5297,12 +4931,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientsReadByFilter403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5314,7 +4944,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -5338,14 +4968,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ClientsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -5400,12 +5025,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientsReadById403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5418,7 +5039,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -5444,14 +5065,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -5464,7 +5080,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -5494,14 +5110,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["ClientsUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ClientsUpdateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -5552,12 +5163,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5614,12 +5221,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5648,7 +5251,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -5672,14 +5275,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["CollaborationInviteRedemptionsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["CollaborationInviteRedemptionsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -5736,12 +5334,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5754,7 +5348,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -5775,17 +5369,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["CollaborationInvites_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["CollaborationInvitesCreateResource400Response"];
-                403: components["responses"]["CollaborationInvitesCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["CollaborationInvitesCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["CollaborationInvitesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -5846,12 +5435,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -5865,7 +5450,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -5891,14 +5476,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["CollaborationInvitesDeleteResource503Response"];
             };
         };
         options?: never;
@@ -5953,12 +5533,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6019,12 +5595,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6089,12 +5661,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6153,12 +5721,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6220,12 +5784,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6237,7 +5797,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -6261,14 +5821,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -6328,12 +5883,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6346,7 +5897,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -6372,14 +5923,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -6392,7 +5938,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -6422,14 +5968,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -6483,12 +6024,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6548,12 +6085,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6610,12 +6143,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6675,12 +6204,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6740,12 +6265,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6805,12 +6326,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6868,12 +6385,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -6885,7 +6398,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -6909,14 +6422,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["ContentClaimsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -6976,12 +6484,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7041,12 +6545,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7106,12 +6606,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7168,12 +6664,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7235,12 +6727,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7300,12 +6788,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7360,12 +6844,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7415,12 +6895,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7474,12 +6950,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7536,12 +7008,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7609,12 +7077,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7674,12 +7138,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7764,12 +7224,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7858,12 +7314,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -7952,12 +7404,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8044,12 +7492,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8136,12 +7580,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8230,12 +7670,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8295,12 +7731,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8357,12 +7789,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8422,12 +7850,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8501,12 +7925,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8519,7 +7939,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -8540,17 +7960,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["FolderItems_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["FolderItemsCreateResource400Response"];
-                403: components["responses"]["FolderItemsCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["FolderItemsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FolderItemsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -8612,12 +8027,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8633,7 +8044,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -8657,16 +8068,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
-                403: components["responses"]["FolderItemsDeleteResource403Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FolderItemsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -8727,12 +8133,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8791,12 +8193,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8858,12 +8256,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -8882,7 +8276,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -8909,17 +8303,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["FolderItems_Parent_Update_Single_Relationship_Data_Document"];
                     };
                 };
-                400: components["responses"]["FolderItemsParentUpdateSingleDataRelationship400Response"];
-                403: components["responses"]["FolderItemsParentUpdateSingleDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["FolderItemsParentUpdateSingleDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FolderItemsParentUpdateSingleDataRelationship503Response"];
             };
         };
         trace?: never;
@@ -8975,12 +8364,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9042,12 +8427,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9107,12 +8488,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9124,7 +8501,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -9145,17 +8522,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Folders_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["FoldersCreateResource400Response"];
-                403: components["responses"]["FoldersCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["FoldersCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FoldersCreateResource503Response"];
             };
         };
         delete?: never;
@@ -9217,12 +8589,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9238,7 +8606,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -9261,17 +8629,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["FoldersDeleteResource400Response"];
-                403: components["responses"]["FoldersDeleteResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["FoldersDeleteResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FoldersDeleteResource503Response"];
             };
         };
         options?: never;
@@ -9287,7 +8650,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -9314,17 +8677,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Folders_Update_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["FoldersUpdateResource400Response"];
-                403: components["responses"]["FoldersUpdateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["FoldersUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -9382,12 +8740,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9449,12 +8803,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9513,12 +8863,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9581,12 +8927,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9650,12 +8992,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9708,12 +9046,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9768,12 +9102,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9819,12 +9149,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9873,12 +9199,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9940,12 +9262,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -9957,7 +9275,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -9981,14 +9299,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -10048,12 +9361,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10121,12 +9430,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10138,7 +9443,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -10168,14 +9473,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -10186,7 +9486,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -10216,14 +9516,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -10277,12 +9572,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10310,7 +9601,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -10334,14 +9625,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["LyricsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -10401,12 +9687,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10419,7 +9701,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -10445,14 +9727,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -10465,7 +9742,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -10495,14 +9772,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -10553,12 +9825,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10623,12 +9891,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10656,7 +9920,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -10680,14 +9944,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -10745,12 +10004,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10812,12 +10067,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10833,7 +10084,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -10863,14 +10114,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -10924,12 +10170,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -10989,12 +10231,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11051,12 +10289,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11108,14 +10342,9 @@ export interface paths {
                 400: components["responses"]["AtomicOperations400Response"];
                 403: components["responses"]["AtomicOperations403Response"];
                 404: components["responses"]["AtomicOperations404Response"];
-                405: components["responses"]["AtomicOperations405Response"];
-                406: components["responses"]["AtomicOperations406Response"];
                 409: components["responses"]["AtomicOperations409Response"];
-                415: components["responses"]["AtomicOperations415Response"];
-                422: components["responses"]["AtomicOperations422Response"];
                 429: components["responses"]["AtomicOperations429Response"];
                 500: components["responses"]["AtomicOperations500Response"];
-                503: components["responses"]["AtomicOperations503Response"];
             };
         };
         delete?: never;
@@ -11173,12 +10402,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11190,7 +10415,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -11214,14 +10439,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -11281,12 +10501,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11299,7 +10515,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11325,14 +10541,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -11345,7 +10556,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11375,14 +10586,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -11427,12 +10633,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11492,12 +10694,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11513,7 +10711,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11543,14 +10741,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -11606,12 +10799,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11623,7 +10812,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11653,14 +10842,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -11671,7 +10855,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11701,14 +10885,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -11721,7 +10900,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -11751,14 +10930,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -11809,12 +10983,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11876,12 +11046,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11939,12 +11105,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -11956,7 +11118,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -11978,16 +11140,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
-                403: components["responses"]["PlaylistGenerationSchedulesCreateResource403Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationSchedulesCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -12043,12 +11200,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12061,7 +11214,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12083,14 +11236,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -12103,7 +11251,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12129,14 +11277,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationSchedulesUpdateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -12186,12 +11329,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12251,12 +11390,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12268,7 +11403,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -12292,14 +11427,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -12359,12 +11489,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12424,12 +11550,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12489,12 +11611,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12556,12 +11674,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12573,7 +11687,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12603,14 +11717,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationsTrackPreferencesAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -12621,7 +11730,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12651,14 +11760,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationsTrackPreferencesRemoveMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -12671,7 +11775,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12701,14 +11805,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistGenerationsTrackPreferencesUpdateMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -12773,12 +11872,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12790,7 +11885,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -12814,14 +11909,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -12886,12 +11976,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -12904,7 +11990,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12930,14 +12016,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -12950,7 +12031,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -12980,14 +12061,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -13039,12 +12115,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13058,7 +12130,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -13088,14 +12160,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -13149,12 +12216,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13216,12 +12279,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13237,7 +12296,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -13267,14 +12326,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -13330,12 +12384,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13406,12 +12456,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13423,7 +12469,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -13453,14 +12499,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["PlaylistsItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -13471,7 +12512,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -13501,14 +12542,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -13521,7 +12557,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -13551,14 +12587,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -13610,12 +12641,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13672,12 +12699,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13734,12 +12757,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13787,15 +12806,11 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Multi_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["PriceConfigurationsReadByFilter400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13807,7 +12822,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -13828,17 +12843,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["PriceConfigurationsCreateResource400Response"];
-                403: components["responses"]["PriceConfigurationsCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["PriceConfigurationsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -13888,15 +12898,11 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["PriceConfigurations_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["PriceConfigurationsReadById400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -13949,12 +12955,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14008,12 +13010,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14065,12 +13063,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14137,12 +13131,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14194,12 +13184,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14261,12 +13247,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14315,12 +13297,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14382,12 +13360,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14444,12 +13418,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14509,12 +13479,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14579,12 +13545,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14643,12 +13605,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14710,12 +13668,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14727,7 +13681,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -14751,14 +13705,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -14785,7 +13734,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -14811,14 +13760,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -14875,12 +13819,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -14937,12 +13877,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15002,12 +13938,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15071,12 +14003,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15088,7 +14016,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -15109,17 +14037,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrantInvitations_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["ResourceGrantInvitationsCreateResource400Response"];
-                403: components["responses"]["ResourceGrantInvitationsCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["ResourceGrantInvitationsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["ResourceGrantInvitationsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -15179,12 +14102,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15200,7 +14119,7 @@ export interface paths {
                     revokeGrants?: boolean;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -15226,14 +14145,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["ResourceGrantInvitationsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -15287,12 +14201,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15352,12 +14262,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15417,12 +14323,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15488,12 +14390,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15505,7 +14403,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -15526,17 +14424,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrants_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["ResourceGrantsCreateResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["ResourceGrantsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["ResourceGrantsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["ResourceGrantsCreateResource429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["ResourceGrantsCreateResource503Response"];
             };
         };
         delete?: never;
@@ -15593,12 +14486,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15611,7 +14500,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -15634,14 +14523,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["ResourceGrantsDeleteResource503Response"];
             };
         };
         options?: never;
@@ -15654,7 +14538,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -15678,17 +14562,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["ResourceGrants_Update_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["ResourceGrantsUpdateResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["ResourceGrantsUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -15739,12 +14618,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15801,12 +14676,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15863,12 +14734,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -15897,7 +14764,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -15921,14 +14788,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SavedSharesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["SavedSharesCreateResource409Response"];
                 429: components["responses"]["SavedSharesCreateResource429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["SavedSharesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -15974,12 +14836,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16008,7 +14866,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -16034,14 +14892,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -16121,12 +14974,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16210,12 +15059,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16299,12 +15144,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16388,12 +15229,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16477,12 +15314,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16566,12 +15399,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16655,12 +15484,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16728,12 +15553,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16802,12 +15623,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16871,12 +15688,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16939,12 +15752,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -16957,7 +15766,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -16978,17 +15787,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Shares_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["SharesCreateResource400Response"];
-                403: components["responses"]["SharesCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["SharesCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["SharesCreateResource503Response"];
             };
         };
         delete?: never;
@@ -17049,12 +15853,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17071,7 +15871,7 @@ export interface paths {
                     revokeGrants?: boolean;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -17097,14 +15897,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["SharesDeleteResource503Response"];
             };
         };
         options?: never;
@@ -17118,7 +15913,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -17148,14 +15943,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["SharesUpdateResource503Response"];
             };
         };
         trace?: never;
@@ -17206,12 +15996,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17274,12 +16060,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17337,12 +16119,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17399,12 +16177,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17432,7 +16206,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -17456,14 +16230,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareConnectionsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -17518,12 +16287,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareConnectionsReadById403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17578,12 +16343,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareConnectionsSelectedSiteReadSingleDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17599,7 +16360,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -17629,14 +16390,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareConnectionsSelectedSiteUpdateSingleDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareConnectionsSelectedSiteUpdateSingleDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -17687,12 +16443,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareConnectionsSitesReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17720,7 +16472,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path?: never;
@@ -17744,14 +16496,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationPhysicalCountsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationPhysicalCountsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -17777,7 +16524,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path?: never;
@@ -17801,14 +16548,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -17863,13 +16605,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsReadById403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsReadById409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -17882,7 +16620,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -17908,14 +16646,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsDeleteResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -17928,7 +16661,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -17958,14 +16691,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsUpdateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -18016,13 +16744,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsArtworksReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsArtworksReadMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18038,7 +16762,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -18068,15 +16792,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemVariationsArtworksUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemVariationsArtworksUpdateMultiDataRelationship409Response"];
-                413: components["responses"]["SquareItemVariationsArtworksUpdateMultiDataRelationship413Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -18127,12 +16845,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18191,13 +16905,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsReadByFilter403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsReadByFilter409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18254,13 +16964,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsReadById403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsReadById409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18273,7 +16979,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -18299,14 +17005,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsDeleteResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsDeleteResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -18319,7 +17020,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -18349,14 +17050,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsUpdateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsUpdateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -18407,13 +17103,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsArtworksReadMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18429,7 +17121,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -18459,15 +17151,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsArtworksUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsArtworksUpdateMultiDataRelationship409Response"];
-                413: components["responses"]["SquareItemsArtworksUpdateMultiDataRelationship413Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -18518,12 +17204,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18580,13 +17262,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsVariationsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsVariationsReadMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18602,7 +17280,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key": string;
                 };
                 path: {
@@ -18632,14 +17310,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareItemsVariationsUpdateMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareItemsVariationsUpdateMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -18690,13 +17363,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareSitesItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareSitesItemsReadMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18708,7 +17377,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -18738,14 +17407,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareSitesItemsAddMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareSitesItemsAddMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -18756,7 +17420,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -18786,14 +17450,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["SquareSitesItemsRemoveMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SquareSitesItemsRemoveMultiDataRelationship409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -18840,12 +17499,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18857,7 +17512,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -18881,14 +17536,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -18943,12 +17593,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -18998,12 +17644,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19060,12 +17702,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19114,12 +17752,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19181,12 +17815,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19248,12 +17878,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19310,12 +17936,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19372,12 +17994,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19432,12 +18050,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19499,12 +18113,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19566,12 +18176,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19624,12 +18230,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19641,7 +18243,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -19665,14 +18267,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SubscriptionPriceChangeDecisionsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -19702,7 +18299,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -19732,14 +18329,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["SubscriptionPriceChangeDecisionsUpdateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -19788,12 +18380,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19821,7 +18409,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -19845,14 +18433,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -19904,12 +18487,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -19966,12 +18545,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20021,12 +18596,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20075,12 +18646,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20132,12 +18699,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["TrackFilesReadById403Response"];
                 404: components["responses"]["TrackFilesReadById404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20194,12 +18757,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["TrackManifestsReadById403Response"];
                 404: components["responses"]["TrackManifestsReadById404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20229,7 +18788,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -20250,17 +18809,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["TrackSourceFiles_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["TrackSourceFilesCreateResource400Response"];
-                403: components["responses"]["TrackSourceFilesCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TrackSourceFilesCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -20322,12 +18876,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20389,12 +18939,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20453,12 +18999,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20520,12 +19062,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20587,12 +19125,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20651,12 +19185,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20713,12 +19243,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20791,12 +19317,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20808,7 +19330,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -20829,17 +19351,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Tracks_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["TracksCreateResource400Response"];
-                403: components["responses"]["TracksCreateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TracksCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -20906,12 +19423,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -20927,7 +19440,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -20950,17 +19463,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["TracksDeleteResource400Response"];
-                403: components["responses"]["TracksDeleteResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TracksDeleteResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -20976,7 +19484,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -21003,17 +19511,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["TracksUpdateResource400Response"];
-                403: components["responses"]["TracksUpdateResource403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TracksUpdateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -21076,12 +19579,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21100,7 +19599,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -21127,17 +19626,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["TracksAlbumsUpdateMultiDataRelationship400Response"];
-                403: components["responses"]["TracksAlbumsUpdateMultiDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TracksAlbumsUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -21200,12 +19694,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21224,7 +19714,7 @@ export interface paths {
                     shareCode?: string;
                 };
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -21251,17 +19741,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["TracksArtistsUpdateMultiDataRelationship400Response"];
-                403: components["responses"]["TracksArtistsUpdateMultiDataRelationship403Response"];
+                400: components["responses"]["Default400Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["TracksArtistsUpdateMultiDataRelationship409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -21319,12 +19804,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21381,12 +19862,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21450,12 +19927,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21519,12 +19992,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21581,12 +20050,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21645,12 +20110,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21712,12 +20173,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21781,12 +20238,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21855,12 +20308,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21927,12 +20376,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -21997,12 +20442,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22071,12 +20512,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22138,12 +20575,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22212,12 +20645,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22274,12 +20703,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22341,12 +20766,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22395,12 +20816,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22428,7 +20845,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -22449,17 +20866,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["UsageRules_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["UsageRulesCreateResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["UsageRulesCreateResource403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["UsageRulesCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -22506,12 +20918,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22578,12 +20986,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22654,12 +21058,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["UserCollectionAlbumsItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22671,7 +21071,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -22701,14 +21101,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionAlbumsItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -22719,7 +21114,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -22749,14 +21144,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -22810,12 +21200,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22882,12 +21268,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22958,12 +21340,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["UserCollectionArtistsItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -22975,7 +21353,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23005,14 +21383,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionArtistsItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -23023,7 +21396,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23053,14 +21426,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -23114,12 +21482,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23177,12 +21541,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23194,7 +21554,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -23218,14 +21578,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -23285,12 +21640,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23303,7 +21654,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23326,17 +21677,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["Mutation_Response_Document"];
                     };
                 };
-                400: components["responses"]["UserCollectionFoldersDeleteResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["UserCollectionFoldersDeleteResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -23349,7 +21695,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23379,14 +21725,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -23444,12 +21785,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23461,7 +21798,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23491,14 +21828,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -23509,7 +21841,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23539,14 +21871,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -23600,12 +21927,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23665,12 +21988,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23737,12 +22056,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23809,12 +22124,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["UserCollectionPlaylistsItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -23826,7 +22137,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23856,14 +22167,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionPlaylistsItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -23874,7 +22180,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -23904,14 +22210,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -23965,12 +22266,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24032,12 +22329,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24099,12 +22392,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24116,7 +22405,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24146,14 +22435,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionSaveForLatersItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -24164,7 +22448,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24194,14 +22478,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -24255,12 +22534,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24327,12 +22602,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24403,12 +22674,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["UserCollectionTracksItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24420,7 +22687,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24450,14 +22717,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionTracksItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -24468,7 +22730,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24498,14 +22760,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -24559,12 +22816,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24631,12 +22884,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24707,12 +22956,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["UserCollectionVideosItemsReadMultiDataRelationship403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24724,7 +22969,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24754,14 +22999,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserCollectionVideosItemsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -24772,7 +23012,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -24802,14 +23042,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -24863,12 +23098,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -24935,12 +23166,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25007,12 +23234,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25040,7 +23263,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -25064,14 +23287,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -25121,12 +23339,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25138,7 +23352,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -25159,17 +23373,12 @@ export interface paths {
                         "application/vnd.api+json": components["schemas"]["UserDataExports_Create_Single_Resource_Data_Document"];
                     };
                 };
-                400: components["responses"]["UserDataExportsCreateResource400Response"];
+                400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserDataExportsCreateResource409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -25217,12 +23426,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25275,12 +23480,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25347,12 +23548,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25419,12 +23616,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25486,12 +23679,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25553,12 +23742,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25618,12 +23803,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25683,12 +23864,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25737,12 +23914,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25758,7 +23931,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -25788,14 +23961,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -25856,12 +24024,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -25928,12 +24092,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26000,12 +24160,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26072,12 +24228,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26139,12 +24291,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26160,7 +24308,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26190,14 +24338,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -26251,12 +24394,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26272,7 +24411,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26302,14 +24441,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -26365,12 +24499,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26382,7 +24512,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26412,14 +24542,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -26430,7 +24555,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26460,14 +24585,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -26515,12 +24635,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26580,12 +24696,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26601,7 +24713,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26631,14 +24743,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         trace?: never;
@@ -26699,12 +24806,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26766,12 +24869,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26783,7 +24882,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26813,14 +24912,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserRecommendationBlocksArtistsAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -26831,7 +24925,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -26861,14 +24955,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -26922,12 +25011,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -26989,12 +25074,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27006,7 +25087,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -27036,14 +25117,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserRecommendationBlocksTracksAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -27054,7 +25130,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -27084,14 +25160,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -27150,12 +25221,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27167,7 +25234,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -27197,14 +25264,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["UserRecommendationBlocksVideosAddMultiDataRelationshipWithResponse409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         /**
@@ -27215,7 +25277,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path: {
@@ -27245,14 +25307,9 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
                 409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         options?: never;
@@ -27277,7 +25334,7 @@ export interface paths {
             parameters: {
                 query?: never;
                 header?: {
-                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+                    /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
                     "Idempotency-Key"?: components["parameters"]["IdempotencyKey"];
                 };
                 path?: never;
@@ -27299,16 +25356,11 @@ export interface paths {
                     };
                 };
                 400: components["responses"]["Default400Response"];
-                403: components["responses"]["UserReportsCreateResource403Response"];
+                403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                409: components["responses"]["Idempotency409Response"];
-                415: components["responses"]["Default415Response"];
-                422: components["responses"]["Idempotency422Response"];
+                409: components["responses"]["UserReportsCreateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         delete?: never;
@@ -27359,12 +25411,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27419,12 +25467,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27486,12 +25530,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27551,12 +25591,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27608,12 +25644,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["VideoManifestsReadById403Response"];
                 404: components["responses"]["VideoManifestsReadById404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27678,12 +25710,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27750,12 +25778,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27822,12 +25846,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27894,12 +25914,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -27961,12 +25977,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28028,12 +26040,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28098,12 +26106,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28170,12 +26174,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28242,12 +26242,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28309,12 +26305,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28374,12 +26366,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28437,12 +26425,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28501,12 +26485,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28565,12 +26545,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28629,12 +26605,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28691,12 +26663,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28753,12 +26721,8 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                405: components["responses"]["Default405Response"];
-                406: components["responses"]["Default406Response"];
-                415: components["responses"]["Default415Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
-                503: components["responses"]["Default503Response"];
             };
         };
         put?: never;
@@ -28798,7 +26762,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -28909,29 +26873,16 @@ export interface components {
             /** @enum {string} */
             type: "artists";
         };
-        AlbumsArtistsUpdateMultiDataRelationship400ResponseBody: {
+        AlbumsArtistsUpdateMultiDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        AlbumsArtistsUpdateMultiDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -28951,29 +26902,16 @@ export interface components {
             /** @enum {string} */
             type: "artworks";
         };
-        AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody: {
+        AlbumsCoverArtUpdateMultiDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -29031,55 +26969,29 @@ export interface components {
             /** @enum {string} */
             type: "folders";
         };
-        AlbumsCreateResource400ResponseBody: {
+        AlbumsCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
+                /** @example 409 */
                 status: string;
             }[];
         };
-        AlbumsCreateResource403ResponseBody: {
+        AlbumsDeleteResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        AlbumsDeleteResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        AlbumsDeleteResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -29111,29 +27023,16 @@ export interface components {
              */
             positionIndex: number;
         };
-        AlbumsItemsUpdateMultiDataRelationship400ResponseBody: {
+        AlbumsItemsUpdateMultiDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        AlbumsItemsUpdateMultiDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -29186,42 +27085,16 @@ export interface components {
             /** @enum {string} */
             type: "genres";
         };
-        AlbumsUpdateResource400ResponseBody: {
+        AlbumsUpdateResource409ResponseBody: {
             errors: {
                 /**
                  * @example BARCODE_NOT_ASSIGNABLE
                  * @enum {string}
                  */
-                code: "BARCODE_NOT_ASSIGNABLE" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                code: "BARCODE_NOT_ASSIGNABLE" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "PUBLISH_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED";
                 /** @example This barcode cannot be claimed. */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        AlbumsUpdateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "NOT_ACCEPTABLE" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "PUBLISH_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        AlbumsUpdateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -29687,6 +27560,19 @@ export interface components {
             /** @enum {string} */
             type: "artists";
         };
+        ArtistClaimsAcceptedArtistsUpdateMultiDataRelationship409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         ArtistClaimsCreateOperation_Payload: {
             data: components["schemas"]["ArtistClaimsCreateOperation_Payload_Data"];
             meta: components["schemas"]["ArtistClaimsCreateOperation_Payload_Meta"];
@@ -29719,6 +27605,19 @@ export interface components {
         ArtistClaimsUpdateOperation_Payload_Meta: {
             authorizationCode: string;
             redirectUri: string;
+        };
+        ArtistClaimsUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         ArtistClaims_AcceptedArtists_Multi_Relationship_Data_Document: components["schemas"]["ArtistClaims_AcceptedArtists_Multi_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `artists`. */
@@ -30286,7 +28185,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -30365,26 +28264,13 @@ export interface components {
         ArtistsUpdateOperation_Payload_Meta: {
             dryRun?: boolean;
         };
-        ArtistsUpdateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PROFILE_COLOR_CONTRAST_TOO_LOW" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
         ArtistsUpdateResource409ResponseBody: {
             errors: {
                 /**
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -30866,6 +28752,19 @@ export interface components {
             /** Format: int64 */
             size: number;
         };
+        ArtworksCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
+                 * @enum {string}
+                 */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         Artworks_Attributes: {
             /** @description Artwork files */
             files: components["schemas"]["Artwork_File"][];
@@ -30917,10 +28816,10 @@ export interface components {
         AtomicOperations400ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example INVALID_REQUEST
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                code: "INVALID_REQUEST";
                 /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
@@ -30954,68 +28853,16 @@ export interface components {
                 status: string;
             }[];
         };
-        AtomicOperations405ResponseBody: {
-            errors: {
-                /**
-                 * @example METHOD_NOT_ALLOWED
-                 * @enum {string}
-                 */
-                code: "METHOD_NOT_ALLOWED";
-                /** @example HTTP method not allowed */
-                detail?: string;
-                /** @example 405 */
-                status: string;
-            }[];
-        };
-        AtomicOperations406ResponseBody: {
-            errors: {
-                /**
-                 * @example NOT_ACCEPTABLE
-                 * @enum {string}
-                 */
-                code: "NOT_ACCEPTABLE";
-                /** @example No acceptable response media type */
-                detail?: string;
-                /** @example 406 */
-                status: string;
-            }[];
-        };
         AtomicOperations409ResponseBody: {
             errors: {
                 /**
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
                 /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        AtomicOperations415ResponseBody: {
-            errors: {
-                /**
-                 * @example UNSUPPORTED_MEDIA_TYPE
-                 * @enum {string}
-                 */
-                code: "UNSUPPORTED_MEDIA_TYPE";
-                /** @example Unsupported request media type or encoding */
-                detail?: string;
-                /** @example 415 */
-                status: string;
-            }[];
-        };
-        AtomicOperations422ResponseBody: {
-            errors: {
-                /**
-                 * @example IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH
-                 * @enum {string}
-                 */
-                code: "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
-                /** @example Idempotency key reused for a different request */
-                detail?: string;
-                /** @example 422 */
                 status: string;
             }[];
         };
@@ -31042,19 +28889,6 @@ export interface components {
                 /** @example Internal server error */
                 detail?: string;
                 /** @example 500 */
-                status: string;
-            }[];
-        };
-        AtomicOperations503ResponseBody: {
-            errors: {
-                /**
-                 * @example SERVICE_UNAVAILABLE
-                 * @enum {string}
-                 */
-                code: "SERVICE_UNAVAILABLE";
-                /** @example Service temporarily unavailable */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -31110,32 +28944,6 @@ export interface components {
             peakAmplitude?: number;
             /** Format: float */
             replayGain?: number;
-        };
-        CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        CatalogSubscriptionProductsReadByFilter400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
         };
         CatalogSubscriptionProducts_Attributes: {
             /** @enum {string} */
@@ -31226,7 +29034,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -31341,14 +29149,27 @@ export interface components {
         ClientsCreateResource403ResponseBody: {
             errors: {
                 /**
-                 * @example QUOTA_EXCEEDED
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "QUOTA_EXCEEDED" | "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
-                /** @example Quota exceeded */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
                 /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientsCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
+                 * @enum {string}
+                 */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
+                detail?: string;
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -31417,14 +29238,27 @@ export interface components {
         ClientsUpdateResource403ResponseBody: {
             errors: {
                 /**
-                 * @example QUOTA_EXCEEDED
+                 * @example REQUIRED_TERMS_NOT_ACCEPTED
                  * @enum {string}
                  */
-                code: "QUOTA_EXCEEDED" | "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
-                /** @example Quota exceeded */
+                code: "REQUIRED_TERMS_NOT_ACCEPTED" | "UNAUTHORIZED";
+                /** @example Latest terms and conditions must be accepted */
                 detail?: string;
                 meta?: components["schemas"]["MissingTermsMeta"];
                 /** @example 403 */
+                status: string;
+            }[];
+        };
+        ClientsUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
+                 * @enum {string}
+                 */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
+                detail?: string;
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -31511,16 +29345,16 @@ export interface components {
             /** @enum {string} */
             type: "collaborationInvites";
         };
-        CollaborationInviteRedemptionsCreateResource503ResponseBody: {
+        CollaborationInviteRedemptionsCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example ACCESS_OPERATION_RETRY
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "TOO_MANY_COLLABORATORS";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -31567,55 +29401,16 @@ export interface components {
             /** @enum {string} */
             type: "playlists";
         };
-        CollaborationInvitesCreateResource400ResponseBody: {
+        CollaborationInvitesCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED" | "TOO_MANY_COLLABORATORS";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        CollaborationInvitesCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example QUOTA_EXCEEDED
-                 * @enum {string}
-                 */
-                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Quota exceeded */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        CollaborationInvitesCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        CollaborationInvitesDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -31901,7 +29696,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -32051,10 +29846,10 @@ export interface components {
         Default400ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example INVALID_REQUEST
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
+                code: "INVALID_REQUEST";
                 /** @example Invalid request */
                 detail?: string;
                 /** @example 400 */
@@ -32087,45 +29882,6 @@ export interface components {
                 status: string;
             }[];
         };
-        Default405ResponseBody: {
-            errors: {
-                /**
-                 * @example METHOD_NOT_ALLOWED
-                 * @enum {string}
-                 */
-                code: "METHOD_NOT_ALLOWED";
-                /** @example HTTP method not allowed */
-                detail?: string;
-                /** @example 405 */
-                status: string;
-            }[];
-        };
-        Default406ResponseBody: {
-            errors: {
-                /**
-                 * @example NOT_ACCEPTABLE
-                 * @enum {string}
-                 */
-                code: "NOT_ACCEPTABLE";
-                /** @example No acceptable response media type */
-                detail?: string;
-                /** @example 406 */
-                status: string;
-            }[];
-        };
-        Default415ResponseBody: {
-            errors: {
-                /**
-                 * @example UNSUPPORTED_MEDIA_TYPE
-                 * @enum {string}
-                 */
-                code: "UNSUPPORTED_MEDIA_TYPE";
-                /** @example Unsupported request media type or encoding */
-                detail?: string;
-                /** @example 415 */
-                status: string;
-            }[];
-        };
         Default429ResponseBody: {
             errors: {
                 /**
@@ -32149,19 +29905,6 @@ export interface components {
                 /** @example Internal server error */
                 detail?: string;
                 /** @example 500 */
-                status: string;
-            }[];
-        };
-        Default503ResponseBody: {
-            errors: {
-                /**
-                 * @example SERVICE_UNAVAILABLE
-                 * @enum {string}
-                 */
-                code: "SERVICE_UNAVAILABLE";
-                /** @example Service temporarily unavailable */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -32630,81 +30373,16 @@ export interface components {
             /** @enum {string} */
             type: "folders" | "albums";
         };
-        FolderItemsCreateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example FOLDER_CYCLE_NOT_ALLOWED
-                 * @enum {string}
-                 */
-                code: "FOLDER_CYCLE_NOT_ALLOWED" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example A folder cannot be placed inside itself or one of its descendants */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        FolderItemsCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
         FolderItemsCreateResource409ResponseBody: {
             errors: {
                 /**
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        FolderItemsCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        FolderItemsDeleteResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        FolderItemsDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -32717,42 +30395,16 @@ export interface components {
             /** @enum {string} */
             type: "folders";
         };
-        FolderItemsParentUpdateSingleDataRelationship400ResponseBody: {
+        FolderItemsParentUpdateSingleDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example FOLDER_CYCLE_NOT_ALLOWED
+                 * @example CONFLICT
                  * @enum {string}
                  */
-                code: "FOLDER_CYCLE_NOT_ALLOWED" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example A folder cannot be placed inside itself or one of its descendants */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Resource conflict */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        FolderItemsParentUpdateSingleDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        FolderItemsParentUpdateSingleDataRelationship503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -32878,68 +30530,16 @@ export interface components {
         FoldersCreateOperation_Payload_Data_Relationships_Parent: {
             data: components["schemas"]["FoldersParentIdentifier"];
         };
-        FoldersCreateResource400ResponseBody: {
+        FoldersCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        FoldersCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        FoldersCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        FoldersDeleteResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        FoldersDeleteResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -32949,23 +30549,10 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        FoldersDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -32991,45 +30578,6 @@ export interface components {
         };
         FoldersUpdateOperation_Payload_Data_Attributes: {
             name: string;
-        };
-        FoldersUpdateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "LOCATION_AND_PARENT" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        FoldersUpdateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        FoldersUpdateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
         };
         Folders_Attributes: {
             /** @description Whether this is the root folder. */
@@ -33181,23 +30729,10 @@ export interface components {
                  * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        Idempotency422ResponseBody: {
-            errors: {
-                /**
-                 * @example IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH
-                 * @enum {string}
-                 */
-                code: "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
-                /** @example Idempotency key reused for a different request */
-                detail?: string;
-                /** @example 422 */
                 status: string;
             }[];
         };
@@ -33403,7 +30938,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -34146,26 +31681,13 @@ export interface components {
             /** @enum {string} */
             type: "playlists";
         };
-        PlaylistGenerationSchedulesCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example QUOTA_EXCEEDED
-                 * @enum {string}
-                 */
-                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Active playlist schedule limit reached */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
         PlaylistGenerationSchedulesCreateResource409ResponseBody: {
             errors: {
                 /**
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -34196,7 +31718,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -34311,7 +31833,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying. */
                 detail?: string;
                 /** @example 409 */
@@ -34324,7 +31846,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying. */
                 detail?: string;
                 /** @example 409 */
@@ -34377,7 +31899,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying. */
                 detail?: string;
                 /** @example 409 */
@@ -34390,7 +31912,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying. */
                 detail?: string;
                 /** @example 409 */
@@ -34582,7 +32104,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_PLAYLIST
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_PLAYLIST" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_PLAYLIST";
+                code: "DUPLICATE_ITEMS_IN_PLAYLIST" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Playlist already contains one or more requested items */
                 detail?: string;
                 /** @example 409 */
@@ -34928,55 +32450,16 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums";
         };
-        PriceConfigurationsCreateResource400ResponseBody: {
+        PriceConfigurationsCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        PriceConfigurationsCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        PriceConfigurationsReadByFilter400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        PriceConfigurationsReadById400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_COUNTRY_CODE" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -35417,55 +32900,16 @@ export interface components {
             /** @enum {string} */
             type: "albums" | "tracks" | "folders" | "playlists";
         };
-        ResourceGrantInvitationsCreateResource400ResponseBody: {
+        ResourceGrantInvitationsCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED" | "TOO_MANY_COLLABORATORS";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        ResourceGrantInvitationsCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        ResourceGrantInvitationsCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        ResourceGrantInvitationsDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -35604,27 +33048,14 @@ export interface components {
              */
             password?: string;
         };
-        ResourceGrantsCreateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
         ResourceGrantsCreateResource403ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example SHARE_PASSWORD_INVALID
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "SHARE_PASSWORD_INVALID" | "SHARE_PASSWORD_REQUIRED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
+                code: "SHARE_PASSWORD_INVALID" | "SHARE_PASSWORD_REQUIRED" | "UNAUTHORIZED";
+                /** @example The invitation password is incorrect */
                 detail?: string;
                 /** @example 403 */
                 status: string;
@@ -35636,7 +33067,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "TOO_MANY_COLLABORATORS";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -35653,32 +33084,6 @@ export interface components {
                 /** @example Too many invitation password attempts; try again later */
                 detail?: string;
                 /** @example 429 */
-                status: string;
-            }[];
-        };
-        ResourceGrantsCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        ResourceGrantsDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -35720,32 +33125,6 @@ export interface components {
         ResourceGrantsUpdateOperation_Payload_Data_Attributes: {
             /** @enum {string} */
             role: "VIEWER" | "COLLABORATOR";
-        };
-        ResourceGrantsUpdateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "ROOT_FOLDER_NOT_MODIFIABLE" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        ResourceGrantsUpdateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
         };
         ResourceGrants_Attributes: {
             /** @description Code of a bearer grant: whoever presents it as `shareCode` holds the role on the subject and everything below it. */
@@ -35897,6 +33276,19 @@ export interface components {
                 status: string;
             }[];
         };
+        SavedSharesCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
+                 * @enum {string}
+                 */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "TOO_MANY_COLLABORATORS";
+                /** @example Request already in progress for this idempotency key */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
+        };
         SavedSharesCreateResource429ResponseBody: {
             errors: {
                 /**
@@ -35907,19 +33299,6 @@ export interface components {
                 /** @example Too many invitation password attempts; try again later */
                 detail?: string;
                 /** @example 429 */
-                status: string;
-            }[];
-        };
-        SavedSharesCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
                 status: string;
             }[];
         };
@@ -36277,55 +33656,16 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums" | "playlists";
         };
-        SharesCreateResource400ResponseBody: {
+        SharesCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "TOO_MANY_COLLABORATORS" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED" | "TOO_MANY_COLLABORATORS";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        SharesCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        SharesCreateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
-        };
-        SharesDeleteResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -36340,19 +33680,6 @@ export interface components {
         };
         SharesUpdateOperation_Payload_Data_Attributes: {
             password?: string | (never | null);
-        };
-        SharesUpdateResource503ResponseBody: {
-            errors: {
-                /**
-                 * @example ACCESS_OPERATION_RETRY
-                 * @enum {string}
-                 */
-                code: "ACCESS_OPERATION_RETRY" | "INTERNAL_SERVER_ERROR" | "SERVICE_UNAVAILABLE";
-                /** @example The operation could not finish; retry the request */
-                detail?: string;
-                /** @example 503 */
-                status: string;
-            }[];
         };
         Shares_Attributes: {
             /**
@@ -36614,7 +33941,7 @@ export interface components {
                  * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_SITES_SCOPE";
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_SITES_SCOPE";
                 /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
@@ -36760,7 +34087,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square inventory cannot accept this physical count in its current state */
                 detail?: string;
                 /** @example 409 */
@@ -36861,23 +34188,10 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square variation changed; reload it before editing its artworks */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        SquareItemVariationsArtworksUpdateMultiDataRelationship413ResponseBody: {
-            errors: {
-                /**
-                 * @example ARTWORK_IMAGE_TOO_LARGE
-                 * @enum {string}
-                 */
-                code: "ARTWORK_IMAGE_TOO_LARGE";
-                /** @example Square images must be at most 15 MB (15,000,000 bytes) */
-                detail?: string;
-                /** @example 413 */
                 status: string;
             }[];
         };
@@ -36948,7 +34262,7 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square item changed; reload it before changing its variations */
                 detail?: string;
                 /** @example 409 */
@@ -36975,7 +34289,7 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "LAST_VARIATION" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "LAST_VARIATION" | "MISSING_ITEMS_SCOPE";
                 /** @example Square item changed; reload it before changing its variations */
                 detail?: string;
                 /** @example 409 */
@@ -37057,7 +34371,7 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "UNSUPPORTED_VARIATION_PRICING";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE" | "UNSUPPORTED_VARIATION_PRICING";
                 /** @example Square variation changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
@@ -37221,23 +34535,10 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square item changed; reload it before editing its artworks */
                 detail?: string;
                 /** @example 409 */
-                status: string;
-            }[];
-        };
-        SquareItemsArtworksUpdateMultiDataRelationship413ResponseBody: {
-            errors: {
-                /**
-                 * @example ARTWORK_IMAGE_TOO_LARGE
-                 * @enum {string}
-                 */
-                code: "ARTWORK_IMAGE_TOO_LARGE";
-                /** @example Square images must be at most 15 MB (15,000,000 bytes) */
-                detail?: string;
-                /** @example 413 */
                 status: string;
             }[];
         };
@@ -37285,7 +34586,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
@@ -37389,7 +34690,7 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square catalog item changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
@@ -37464,7 +34765,7 @@ export interface components {
                  * @example CATALOG_VERSION_MISMATCH
                  * @enum {string}
                  */
-                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE";
+                code: "CATALOG_VERSION_MISMATCH" | "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE";
                 /** @example Square catalog item changed; reload it before editing */
                 detail?: string;
                 /** @example 409 */
@@ -37598,7 +34899,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
                 /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
@@ -37672,7 +34973,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "MISSING_ITEMS_SCOPE" | "SITE_NOT_SELECTED";
                 /** @example Another request is changing the Square catalog */
                 detail?: string;
                 /** @example 409 */
@@ -38037,7 +35338,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -38066,7 +35367,7 @@ export interface components {
                  * @example CONFLICT
                  * @enum {string}
                  */
-                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example Resource conflict */
                 detail?: string;
                 /** @example 409 */
@@ -38380,29 +35681,16 @@ export interface components {
             /** @enum {string} */
             type: "tracks";
         };
-        TrackSourceFilesCreateResource400ResponseBody: {
+        TrackSourceFilesCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_ERROR" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid upload request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        TrackSourceFilesCreateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example SOURCE_FILES_QUOTA_EXCEEDED
-                 * @enum {string}
-                 */
-                code: "SOURCE_FILES_QUOTA_EXCEEDED" | "STORAGE_QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Upload quota exceeded */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -38544,29 +35832,16 @@ export interface components {
             /** @enum {string} */
             type: "albums";
         };
-        TracksAlbumsUpdateMultiDataRelationship400ResponseBody: {
+        TracksAlbumsUpdateMultiDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        TracksAlbumsUpdateMultiDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -38586,29 +35861,16 @@ export interface components {
             /** @enum {string} */
             type: "artists";
         };
-        TracksArtistsUpdateMultiDataRelationship400ResponseBody: {
+        TracksArtistsUpdateMultiDataRelationship409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        TracksArtistsUpdateMultiDataRelationship403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -38664,55 +35926,29 @@ export interface components {
             /** @enum {string} */
             type: "genres";
         };
-        TracksCreateResource400ResponseBody: {
+        TracksCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 400 */
+                /** @example 409 */
                 status: string;
             }[];
         };
-        TracksCreateResource403ResponseBody: {
+        TracksDeleteResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 403 */
-                status: string;
-            }[];
-        };
-        TracksDeleteResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        TracksDeleteResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -38784,29 +36020,16 @@ export interface components {
             /** @enum {string} */
             type: "genres";
         };
-        TracksUpdateResource400ResponseBody: {
+        TracksUpdateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example CONFLICT
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "ISRC_NOT_ASSIGNABLE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "ISRC_NOT_ASSIGNABLE" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "PUBLISH_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED";
+                /** @example Resource conflict */
                 detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
-        TracksUpdateResource403ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "NOT_ACCEPTABLE" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "PUBLISH_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
-                detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -39155,29 +36378,29 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "albums" | "videos";
         };
-        UsageRulesCreateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example GENERIC_REQUEST_ERROR
-                 * @enum {string}
-                 */
-                code: "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Invalid request */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
         UsageRulesCreateResource403ResponseBody: {
             errors: {
                 /**
-                 * @example GENERIC_REQUEST_ERROR
+                 * @example UNAUTHORIZED
                  * @enum {string}
                  */
-                code: "GENERIC_REQUEST_ERROR" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Request not allowed */
+                code: "UNAUTHORIZED";
+                /** @example Access forbidden */
                 detail?: string;
                 /** @example 403 */
+                status: string;
+            }[];
+        };
+        UsageRulesCreateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
+                 * @enum {string}
+                 */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "PAID_USAGE_NOT_ALLOWED_FOR_AI" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
+                detail?: string;
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -39234,7 +36457,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -39371,7 +36594,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -39519,16 +36742,16 @@ export interface components {
         UserCollectionFoldersCreateOperation_Payload_Data_Relationships_UserCollection: {
             data: components["schemas"]["UserCollection"];
         };
-        UserCollectionFoldersDeleteResource400ResponseBody: {
+        UserCollectionFoldersDeleteResource409ResponseBody: {
             errors: {
                 /**
-                 * @example FOLDER_NOT_EMPTY
+                 * @example CONFLICT
                  * @enum {string}
                  */
-                code: "FOLDER_NOT_EMPTY" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example Folder must be empty and owned by you */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
+                /** @example Resource conflict */
                 detail?: string;
-                /** @example 400 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -39643,7 +36866,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -39779,7 +37002,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -39898,7 +37121,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -40035,7 +37258,7 @@ export interface components {
                  * @example DUPLICATE_ITEMS_IN_COLLECTION
                  * @enum {string}
                  */
-                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "TOO_MANY_ITEMS_IN_COLLECTION";
+                code: "DUPLICATE_ITEMS_IN_COLLECTION" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Collection already contains one or more items */
                 detail?: string;
                 /** @example 409 */
@@ -40251,26 +37474,13 @@ export interface components {
              */
             locale?: string;
         };
-        UserDataExportsCreateResource400ResponseBody: {
-            errors: {
-                /**
-                 * @example DATA_TYPES_NOT_AVAILABLE
-                 * @enum {string}
-                 */
-                code: "DATA_TYPES_NOT_AVAILABLE" | "GENERIC_REQUEST_ERROR" | "INVALID_ARRAY_LENGTH" | "INVALID_CURSOR" | "INVALID_ENUM_VALUE" | "INVALID_OBJECT_SIZE" | "INVALID_REQUEST_BODY" | "INVALID_RESOURCE_ID" | "INVALID_STRING_LENGTH" | "INVALID_VALUE_TYPE" | "MISSING_REQUIRED_PARAMETER" | "VALUE_EMPTY" | "VALUE_IS_ABSENT" | "VALUE_REGEX_MISMATCH" | "VALUE_TOO_HIGH" | "VALUE_TOO_LOW";
-                /** @example One or more of the selected data types are not available */
-                detail?: string;
-                /** @example 400 */
-                status: string;
-            }[];
-        };
         UserDataExportsCreateResource409ResponseBody: {
             errors: {
                 /**
                  * @example DATA_EXPORT_REQUESTED_TOO_RECENTLY
                  * @enum {string}
                  */
-                code: "DATA_EXPORT_REQUESTED_TOO_RECENTLY" | "DATA_EXPORT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_IN_PROGRESS";
+                code: "DATA_EXPORT_REQUESTED_TOO_RECENTLY" | "DATA_EXPORT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
                 /** @example A data export was prepared recently; wait before requesting another */
                 detail?: string;
                 /** @example 409 */
@@ -40852,7 +38062,7 @@ export interface components {
                  * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
@@ -40881,7 +38091,7 @@ export interface components {
                  * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
@@ -40910,7 +38120,7 @@ export interface components {
                  * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED";
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
                 /** @example Request already in progress for this idempotency key */
                 detail?: string;
                 /** @example 409 */
@@ -41097,16 +38307,16 @@ export interface components {
             /** @enum {string} */
             type: "tracks" | "artists" | "playlists";
         };
-        UserReportsCreateResource403ResponseBody: {
+        UserReportsCreateResource409ResponseBody: {
             errors: {
                 /**
-                 * @example QUOTA_EXCEEDED
+                 * @example IDEMPOTENT_REQUEST_IN_PROGRESS
                  * @enum {string}
                  */
-                code: "QUOTA_EXCEEDED" | "UNAUTHORIZED";
-                /** @example Active report limit reached */
+                code: "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH" | "QUOTA_EXCEEDED";
+                /** @example Request already in progress for this idempotency key */
                 detail?: string;
-                /** @example 403 */
+                /** @example 409 */
                 status: string;
             }[];
         };
@@ -41636,6 +38846,8 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         AcceptedTermsCreateResource409Response: {
             headers: {
@@ -41646,368 +38858,139 @@ export interface components {
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        AlbumsArtistsUpdateMultiDataRelationship400Response: {
+        AlbumsArtistsUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsArtistsUpdateMultiDataRelationship400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsArtistsUpdateMultiDataRelationship409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        AlbumsArtistsUpdateMultiDataRelationship403Response: {
+        AlbumsCoverArtUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsArtistsUpdateMultiDataRelationship403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsCoverArtUpdateMultiDataRelationship409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        AlbumsCoverArtUpdateMultiDataRelationship400Response: {
+        AlbumsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        AlbumsCoverArtUpdateMultiDataRelationship403Response: {
+        AlbumsDeleteResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsDeleteResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        AlbumsCreateResource400Response: {
+        AlbumsItemsUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        AlbumsCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        AlbumsDeleteResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsDeleteResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        AlbumsDeleteResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsDeleteResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        AlbumsItemsUpdateMultiDataRelationship400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsItemsUpdateMultiDataRelationship400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        AlbumsItemsUpdateMultiDataRelationship403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsItemsUpdateMultiDataRelationship403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsItemsUpdateMultiDataRelationship409ResponseBody"];
             };
         };
         /**
          * @description `BARCODE_NOT_ASSIGNABLE`: This barcode cannot be claimed.
          *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *     `CONFLICT`: Resource conflict
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        AlbumsUpdateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `NOT_ACCEPTABLE`: An album cannot be published until at least one of its tracks has passed moderation
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
          *
          *     `PUBLISH_NOT_ALLOWED_FOR_AI`: AI-generated content cannot be published
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        AlbumsUpdateResource403Response: {
+        AlbumsUpdateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        AlbumsUpdateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource503ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["AlbumsUpdateResource409ResponseBody"];
             };
         };
         /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         */
+        ArtistClaimsAcceptedArtistsUpdateMultiDataRelationship409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtistClaimsAcceptedArtistsUpdateMultiDataRelationship409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         */
+        ArtistClaimsUpdateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtistClaimsUpdateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         ArtistsCreateResource409Response: {
             headers: {
@@ -42018,50 +39001,11 @@ export interface components {
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `PROFILE_COLOR_CONTRAST_TOO_LOW`: Foreground and background colours must have at least 3:1 contrast
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        ArtistsUpdateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ArtistsUpdateResource400ResponseBody"];
-            };
-        };
-        /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         ArtistsUpdateResource409Response: {
             headers: {
@@ -42072,36 +39016,21 @@ export interface components {
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
+        ArtworksCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ArtworksCreateResource409ResponseBody"];
+            };
+        };
+        /** @description `INVALID_REQUEST`: Invalid request */
         AtomicOperations400Response: {
             headers: {
                 [name: string]: unknown;
@@ -42132,28 +39061,12 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations404ResponseBody"];
             };
         };
-        /** @description `METHOD_NOT_ALLOWED`: HTTP method not allowed */
-        AtomicOperations405Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations405ResponseBody"];
-            };
-        };
-        /** @description `NOT_ACCEPTABLE`: No acceptable response media type */
-        AtomicOperations406Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations406ResponseBody"];
-            };
-        };
         /**
          * @description `CONFLICT`: Another request is changing the Square catalog
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          *
@@ -42165,24 +39078,6 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations409ResponseBody"];
-            };
-        };
-        /** @description `UNSUPPORTED_MEDIA_TYPE`: Unsupported request media type or encoding */
-        AtomicOperations415Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations415ResponseBody"];
-            };
-        };
-        /** @description `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request */
-        AtomicOperations422Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations422ResponseBody"];
             };
         };
         /** @description `TOO_MANY_REQUESTS`: Rate limit exceeded */
@@ -42203,97 +39098,6 @@ export interface components {
                 "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations500ResponseBody"];
             };
         };
-        /** @description `SERVICE_UNAVAILABLE`: Service temporarily unavailable */
-        AtomicOperations503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json;ext=\"https://jsonapi.org/ext/atomic\"": components["schemas"]["AtomicOperations503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_COUNTRY_CODE`: Country code is not supported
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_COUNTRY_CODE`: Country code is not supported
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        CatalogSubscriptionProductsReadByFilter400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["CatalogSubscriptionProductsReadByFilter400ResponseBody"];
-            };
-        };
         /**
          * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
          *
@@ -42311,6 +39115,8 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         ClientCertificatesCreateResource409Response: {
             headers: {
@@ -42347,9 +39153,7 @@ export interface components {
             };
         };
         /**
-         * @description `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
          *
          *     `UNAUTHORIZED`: Access forbidden
          */
@@ -42359,6 +39163,21 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["ClientsCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         */
+        ClientsCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["ClientsCreateResource409ResponseBody"];
             };
         };
         /**
@@ -42401,9 +39220,7 @@ export interface components {
             };
         };
         /**
-         * @description `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
+         * @description `REQUIRED_TERMS_NOT_ACCEPTED`: Latest terms and conditions must be accepted
          *
          *     `UNAUTHORIZED`: Access forbidden
          */
@@ -42416,102 +39233,58 @@ export interface components {
             };
         };
         /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
-        CollaborationInviteRedemptionsCreateResource503Response: {
+        ClientsUpdateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["CollaborationInviteRedemptionsCreateResource503ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["ClientsUpdateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        CollaborationInvitesCreateResource400Response: {
+        CollaborationInviteRedemptionsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["CollaborationInviteRedemptionsCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `QUOTA_EXCEEDED`: Quota exceeded
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `UNAUTHORIZED`: Access forbidden
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
          */
-        CollaborationInvitesCreateResource403Response: {
+        CollaborationInvitesCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        CollaborationInvitesCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        CollaborationInvitesDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["CollaborationInvitesDeleteResource503ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["CollaborationInvitesCreateResource409ResponseBody"];
             };
         };
         /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         ContentClaimsCreateResource409Response: {
             headers: {
@@ -42521,37 +39294,7 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["ContentClaimsCreateResource409ResponseBody"];
             };
         };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
+        /** @description `INVALID_REQUEST`: Invalid request */
         Default400Response: {
             headers: {
                 [name: string]: unknown;
@@ -42578,33 +39321,6 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default404ResponseBody"];
             };
         };
-        /** @description `METHOD_NOT_ALLOWED`: HTTP method not allowed */
-        Default405Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["Default405ResponseBody"];
-            };
-        };
-        /** @description `NOT_ACCEPTABLE`: No acceptable response media type */
-        Default406Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["Default406ResponseBody"];
-            };
-        };
-        /** @description `UNSUPPORTED_MEDIA_TYPE`: Unsupported request media type or encoding */
-        Default415Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["Default415ResponseBody"];
-            };
-        };
         /** @description `TOO_MANY_REQUESTS`: Rate limit exceeded */
         Default429Response: {
             headers: {
@@ -42623,73 +39339,14 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Default500ResponseBody"];
             };
         };
-        /** @description `SERVICE_UNAVAILABLE`: Service temporarily unavailable */
-        Default503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["Default503ResponseBody"];
-            };
-        };
-        /**
-         * @description `FOLDER_CYCLE_NOT_ALLOWED`: A folder cannot be placed inside itself or one of its descendants
-         *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        FolderItemsCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        FolderItemsCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource403ResponseBody"];
-            };
-        };
         /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         FolderItemsCreateResource409Response: {
             headers: {
@@ -42700,244 +39357,45 @@ export interface components {
             };
         };
         /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         * @description `CONFLICT`: Resource conflict
          *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        FolderItemsCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        FolderItemsDeleteResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsDeleteResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        FolderItemsDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsDeleteResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `FOLDER_CYCLE_NOT_ALLOWED`: A folder cannot be placed inside itself or one of its descendants
-         *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        FolderItemsParentUpdateSingleDataRelationship400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        FolderItemsParentUpdateSingleDataRelationship403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        FolderItemsParentUpdateSingleDataRelationship503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        FoldersCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        FoldersCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        FoldersCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        FoldersDeleteResource400Response: {
+        FolderItemsParentUpdateSingleDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["FolderItemsParentUpdateSingleDataRelationship409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        FoldersDeleteResource403Response: {
+        FoldersCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["FoldersCreateResource409ResponseBody"];
             };
         };
         /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         FoldersDeleteResource409Response: {
             headers: {
@@ -42948,88 +39406,10 @@ export interface components {
             };
         };
         /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
-        FoldersDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersDeleteResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `LOCATION_AND_PARENT`: Supply location or the deprecated parent, not both
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        FoldersUpdateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersUpdateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        FoldersUpdateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersUpdateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        FoldersUpdateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["FoldersUpdateResource503ResponseBody"];
-            };
-        };
-        /** @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key */
         Idempotency409Response: {
             headers: {
                 [name: string]: unknown;
@@ -43038,19 +39418,12 @@ export interface components {
                 "application/vnd.api+json": components["schemas"]["Idempotency409ResponseBody"];
             };
         };
-        /** @description `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request */
-        Idempotency422Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["Idempotency422ResponseBody"];
-            };
-        };
         /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         LyricsCreateResource409Response: {
             headers: {
@@ -43061,22 +39434,13 @@ export interface components {
             };
         };
         /**
-         * @description `QUOTA_EXCEEDED`: Active playlist schedule limit reached
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        PlaylistGenerationSchedulesCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["PlaylistGenerationSchedulesCreateResource403ResponseBody"];
-            };
-        };
-        /**
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         PlaylistGenerationSchedulesCreateResource409Response: {
             headers: {
@@ -43090,6 +39454,8 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         PlaylistGenerationSchedulesUpdateResource409Response: {
             headers: {
@@ -43103,6 +39469,8 @@ export interface components {
          * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         PlaylistGenerationsCreateResource409Response: {
             headers: {
@@ -43116,6 +39484,8 @@ export interface components {
          * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         PlaylistGenerationsTrackPreferencesAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -43129,6 +39499,8 @@ export interface components {
          * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         PlaylistGenerationsTrackPreferencesRemoveMultiDataRelationship409Response: {
             headers: {
@@ -43142,6 +39514,8 @@ export interface components {
          * @description `CONFLICT`: The playlist state conflicts with the request: the preference version or base generation is stale, or the track preference selected for update does not exist. Refresh the current generation and track preferences before retrying.
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         PlaylistGenerationsTrackPreferencesUpdateMultiDataRelationship409Response: {
             headers: {
@@ -43156,7 +39530,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_PLAYLIST`: Playlist item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         PlaylistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -43167,278 +39543,41 @@ export interface components {
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        PriceConfigurationsCreateResource400Response: {
+        PriceConfigurationsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
          *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        PriceConfigurationsCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["PriceConfigurationsCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_COUNTRY_CODE`: Country code is not supported
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        PriceConfigurationsReadByFilter400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["PriceConfigurationsReadByFilter400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_COUNTRY_CODE`: Country code is not supported
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        PriceConfigurationsReadById400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["PriceConfigurationsReadById400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
          *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        ResourceGrantInvitationsCreateResource400Response: {
+        ResourceGrantInvitationsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        ResourceGrantInvitationsCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        ResourceGrantInvitationsCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        ResourceGrantInvitationsDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantInvitationsDeleteResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
-         *
-         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        ResourceGrantsCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `SHARE_PASSWORD_INVALID`: The invitation password is incorrect
+         * @description `SHARE_PASSWORD_INVALID`: The invitation password is incorrect
          *
          *     `SHARE_PASSWORD_REQUIRED`: The invitation is password protected; send its password
          *
@@ -43456,6 +39595,10 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
          */
         ResourceGrantsCreateResource409Response: {
             headers: {
@@ -43479,88 +39622,6 @@ export interface components {
             };
         };
         /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        ResourceGrantsCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantsCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        ResourceGrantsDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantsDeleteResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `ROOT_FOLDER_NOT_MODIFIABLE`: The root folder cannot be renamed or deleted
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        ResourceGrantsUpdateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantsUpdateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        ResourceGrantsUpdateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["ResourceGrantsUpdateResource503ResponseBody"];
-            };
-        };
-        /**
          * @description `SHARE_PASSWORD_INVALID`: The invitation password is incorrect
          *
          *     `SHARE_PASSWORD_REQUIRED`: The invitation is password protected; send its password
@@ -43573,6 +39634,21 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource403ResponseBody"];
+            };
+        };
+        /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
+         */
+        SavedSharesCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource409ResponseBody"];
             };
         };
         /**
@@ -43589,117 +39665,20 @@ export interface components {
             };
         };
         /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        SavedSharesCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SavedSharesCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        SharesCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SharesCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
          *
-         *     `UNAUTHORIZED`: Access forbidden
+         *     `TOO_MANY_COLLABORATORS`: Playlist cannot have more than 50 collaborators
          */
-        SharesCreateResource403Response: {
+        SharesCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["SharesCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        SharesCreateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SharesCreateResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        SharesDeleteResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SharesDeleteResource503ResponseBody"];
-            };
-        };
-        /**
-         * @description `ACCESS_OPERATION_RETRY`: The operation could not finish; retry the request
-         *
-         *     `INTERNAL_SERVER_ERROR`: Service temporarily unavailable
-         *
-         *     `SERVICE_UNAVAILABLE`: Service temporarily unavailable
-         */
-        SharesUpdateResource503Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SharesUpdateResource503ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["SharesCreateResource409ResponseBody"];
             };
         };
         /**
@@ -43757,6 +39736,8 @@ export interface components {
         /**
          * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_SITES_SCOPE`: Square credential lacks required site scopes; run Square onboarding again
          */
         SquareConnectionsSelectedSiteUpdateSingleDataRelationship409Response: {
@@ -43797,6 +39778,8 @@ export interface components {
          * @description `CONFLICT`: Square inventory cannot accept this physical count in its current state
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog and inventory scopes; reconnect Square
          */
@@ -43854,6 +39837,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
         SquareItemVariationsArtworksUpdateMultiDataRelationship409Response: {
@@ -43862,15 +39847,6 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksUpdateMultiDataRelationship409ResponseBody"];
-            };
-        };
-        /** @description `ARTWORK_IMAGE_TOO_LARGE`: Square images must be at most 15 MB (15,000,000 bytes) */
-        SquareItemVariationsArtworksUpdateMultiDataRelationship413Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SquareItemVariationsArtworksUpdateMultiDataRelationship413ResponseBody"];
             };
         };
         /**
@@ -43892,6 +39868,8 @@ export interface components {
          *     `CONFLICT`: Another request is changing the Square catalog
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
@@ -43922,6 +39900,8 @@ export interface components {
          *     `CONFLICT`: Another request is changing the Square catalog
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `LAST_VARIATION`: An item must retain at least one variation
          *
@@ -43977,6 +39957,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          *
          *     `UNSUPPORTED_VARIATION_PRICING`: This variation's pricing cannot be edited here; edit it in Square Dashboard
@@ -44018,6 +40000,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
         SquareItemsArtworksUpdateMultiDataRelationship409Response: {
@@ -44026,15 +40010,6 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["SquareItemsArtworksUpdateMultiDataRelationship409ResponseBody"];
-            };
-        };
-        /** @description `ARTWORK_IMAGE_TOO_LARGE`: Square images must be at most 15 MB (15,000,000 bytes) */
-        SquareItemsArtworksUpdateMultiDataRelationship413Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["SquareItemsArtworksUpdateMultiDataRelationship413ResponseBody"];
             };
         };
         /**
@@ -44054,6 +40029,8 @@ export interface components {
          * @description `CONFLICT`: Another request is changing the Square catalog
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
@@ -44129,6 +40106,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
         SquareItemsUpdateResource409Response: {
@@ -44181,6 +40160,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          */
         SquareItemsVariationsUpdateMultiDataRelationship409Response: {
@@ -44208,6 +40189,8 @@ export interface components {
          * @description `CONFLICT`: Another request is changing the Square catalog
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          *
@@ -44265,6 +40248,8 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
          *     `MISSING_ITEMS_SCOPE`: Square credential lacks the catalog scopes; run Square onboarding again to reconnect
          *
          *     `SITE_NOT_SELECTED`: The site isn't the seller's selected Square Online site; select it to manage its items
@@ -44281,6 +40266,8 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         SubscriptionPriceChangeDecisionsCreateResource409Response: {
             headers: {
@@ -44294,6 +40281,8 @@ export interface components {
          * @description `CONFLICT`: Resource conflict
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         SubscriptionPriceChangeDecisionsUpdateResource409Response: {
             headers: {
@@ -44372,403 +40361,104 @@ export interface components {
             };
         };
         /**
-         * @description `GENERIC_ERROR`: Invalid upload request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        TrackSourceFilesCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TrackSourceFilesCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `SOURCE_FILES_QUOTA_EXCEEDED`: Upload quota exceeded
-         *
-         *     `STORAGE_QUOTA_EXCEEDED`: Upload quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        TrackSourceFilesCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TrackSourceFilesCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        TracksAlbumsUpdateMultiDataRelationship400Response: {
+        TrackSourceFilesCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksAlbumsUpdateMultiDataRelationship400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TrackSourceFilesCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        TracksAlbumsUpdateMultiDataRelationship403Response: {
+        TracksAlbumsUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksAlbumsUpdateMultiDataRelationship403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TracksAlbumsUpdateMultiDataRelationship409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        TracksArtistsUpdateMultiDataRelationship400Response: {
+        TracksArtistsUpdateMultiDataRelationship409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksArtistsUpdateMultiDataRelationship400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TracksArtistsUpdateMultiDataRelationship409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        TracksArtistsUpdateMultiDataRelationship403Response: {
+        TracksCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksArtistsUpdateMultiDataRelationship403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TracksCreateResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
          */
-        TracksCreateResource400Response: {
+        TracksDeleteResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksCreateResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TracksDeleteResource409ResponseBody"];
             };
         };
         /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
+         * @description `CONFLICT`: Resource conflict
          *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        TracksCreateResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TracksCreateResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        TracksDeleteResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TracksDeleteResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
-         */
-        TracksDeleteResource403Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TracksDeleteResource403ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          *
          *     `ISRC_NOT_ASSIGNABLE`: This ISRC cannot be claimed.
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        TracksUpdateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["TracksUpdateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `NOT_ACCEPTABLE`: The access type is incompatible with the track's moderation status
          *
          *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
          *
          *     `PUBLISH_NOT_ALLOWED_FOR_AI`: AI-generated content cannot be published
          *
          *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden
          */
-        TracksUpdateResource403Response: {
+        TracksUpdateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["TracksUpdateResource403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["TracksUpdateResource409ResponseBody"];
             };
         };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        UsageRulesCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["UsageRulesCreateResource400ResponseBody"];
-            };
-        };
-        /**
-         * @description `GENERIC_REQUEST_ERROR`: Request not allowed
-         *
-         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
-         *
-         *     `QUOTA_EXCEEDED`: Quota exceeded
-         *
-         *     `UNAUTHORIZED`: Access forbidden; An active seller connection is required for paid usage rules
-         */
+        /** @description `UNAUTHORIZED`: Access forbidden; An active seller connection is required for paid usage rules */
         UsageRulesCreateResource403Response: {
             headers: {
                 [name: string]: unknown;
@@ -44778,11 +40468,30 @@ export interface components {
             };
         };
         /**
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `PAID_USAGE_NOT_ALLOWED_FOR_AI`: Paid usage is not allowed for AI content
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
+         */
+        UsageRulesCreateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["UsageRulesCreateResource409ResponseBody"];
+            };
+        };
+        /**
          * @description `DUPLICATE_ITEMS_IN_COLLECTION`: Collection already contains one or more items
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionAlbumsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44806,7 +40515,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionArtistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44826,44 +40537,18 @@ export interface components {
             };
         };
         /**
-         * @description `FOLDER_NOT_EMPTY`: Folder must be empty and owned by you
+         * @description `CONFLICT`: Resource conflict
          *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
-        UserCollectionFoldersDeleteResource400Response: {
+        UserCollectionFoldersDeleteResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["UserCollectionFoldersDeleteResource400ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["UserCollectionFoldersDeleteResource409ResponseBody"];
             };
         };
         /**
@@ -44871,7 +40556,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionPlaylistsItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44895,7 +40582,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionSaveForLatersItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44910,7 +40599,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionTracksItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44934,7 +40625,9 @@ export interface components {
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `TOO_MANY_ITEMS_IN_COLLECTION`: Collection item limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserCollectionVideosItemsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -44954,52 +40647,13 @@ export interface components {
             };
         };
         /**
-         * @description `DATA_TYPES_NOT_AVAILABLE`: One or more of the selected data types are not available
-         *
-         *     `GENERIC_REQUEST_ERROR`: Invalid request
-         *
-         *     `INVALID_ARRAY_LENGTH`: Invalid array length
-         *
-         *     `INVALID_CURSOR`: Invalid cursor
-         *
-         *     `INVALID_ENUM_VALUE`: Invalid enum value
-         *
-         *     `INVALID_OBJECT_SIZE`: Invalid object size
-         *
-         *     `INVALID_REQUEST_BODY`: Invalid request body
-         *
-         *     `INVALID_RESOURCE_ID`: Invalid resource ID
-         *
-         *     `INVALID_STRING_LENGTH`: Invalid string length
-         *
-         *     `INVALID_VALUE_TYPE`: Invalid value type
-         *
-         *     `MISSING_REQUIRED_PARAMETER`: Missing required parameter
-         *
-         *     `VALUE_EMPTY`: Value is empty
-         *
-         *     `VALUE_IS_ABSENT`: Value is absent
-         *
-         *     `VALUE_REGEX_MISMATCH`: Value does not match the required format
-         *
-         *     `VALUE_TOO_HIGH`: Value too high
-         *
-         *     `VALUE_TOO_LOW`: Value too low
-         */
-        UserDataExportsCreateResource400Response: {
-            headers: {
-                [name: string]: unknown;
-            };
-            content: {
-                "application/vnd.api+json": components["schemas"]["UserDataExportsCreateResource400ResponseBody"];
-            };
-        };
-        /**
          * @description `DATA_EXPORT_REQUESTED_TOO_RECENTLY`: A data export was prepared recently; wait before requesting another
          *
          *     `DATA_EXPORT_REQUEST_IN_PROGRESS`: Another data export request is being handled; try again shortly
          *
          *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
          */
         UserDataExportsCreateResource409Response: {
             headers: {
@@ -45012,7 +40666,9 @@ export interface components {
         /**
          * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserRecommendationBlocksArtistsAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -45025,7 +40681,9 @@ export interface components {
         /**
          * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserRecommendationBlocksTracksAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -45038,7 +40696,9 @@ export interface components {
         /**
          * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `MAXIMUM_NUMBER_OF_BLOCKS_EXCEEDED`: Recommendation block limit reached
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
         UserRecommendationBlocksVideosAddMultiDataRelationshipWithResponse409Response: {
             headers: {
@@ -45049,16 +40709,18 @@ export interface components {
             };
         };
         /**
-         * @description `QUOTA_EXCEEDED`: Active report limit reached
+         * @description `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
          *
-         *     `UNAUTHORIZED`: Access forbidden
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         *
+         *     `QUOTA_EXCEEDED`: Quota exceeded
          */
-        UserReportsCreateResource403Response: {
+        UserReportsCreateResource409Response: {
             headers: {
                 [name: string]: unknown;
             };
             content: {
-                "application/vnd.api+json": components["schemas"]["UserReportsCreateResource403ResponseBody"];
+                "application/vnd.api+json": components["schemas"]["UserReportsCreateResource409ResponseBody"];
             };
         };
         /**
@@ -45097,7 +40759,7 @@ export interface components {
         };
     };
     parameters: {
-        /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 422 error is returned. */
+        /** @description Unique idempotency key for safe retry of mutation requests. If the same caller repeats a key with the same method, path, query and payload, the original response is replayed. If the request differs, a 409 error is returned. */
         IdempotencyKey: string;
     };
     requestBodies: never;
