@@ -5,6 +5,97 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.73.0] - 2026-12-17
+
+### Added
+
+- Schema `AlbumsArtistsUpdateMultiDataRelationship409ResponseBody`
+- Schema `AlbumsCoverArtUpdateMultiDataRelationship409ResponseBody`
+- Schema `AlbumsCreateResource409ResponseBody`
+- Schema `AlbumsDeleteResource409ResponseBody`
+- Schema `AlbumsItemsUpdateMultiDataRelationship409ResponseBody`
+- Schema `AlbumsUpdateResource409ResponseBody`
+- Schema `ArtistClaimsAcceptedArtistsUpdateMultiDataRelationship409ResponseBody`
+- Schema `ArtistClaimsUpdateResource409ResponseBody`
+- Schema `ArtworksCreateResource409ResponseBody`
+- Schema `ClientsCreateResource409ResponseBody`
+- Schema `ClientsUpdateResource409ResponseBody`
+- Schema `CollaborationInviteRedemptionsCreateResource409ResponseBody`
+- Schema `CollaborationInvitesCreateResource409ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship409ResponseBody`
+- Schema `FoldersCreateResource409ResponseBody`
+- Schema `PriceConfigurationsCreateResource409ResponseBody`
+- Schema `ResourceGrantInvitationsCreateResource409ResponseBody`
+- Schema `SavedSharesCreateResource409ResponseBody`
+- Schema `SharesCreateResource409ResponseBody`
+- Schema `TrackSourceFilesCreateResource409ResponseBody`
+- Schema `TracksAlbumsUpdateMultiDataRelationship409ResponseBody`
+- Schema `TracksArtistsUpdateMultiDataRelationship409ResponseBody`
+- Schema `TracksCreateResource409ResponseBody`
+- Schema `TracksDeleteResource409ResponseBody`
+- Schema `TracksUpdateResource409ResponseBody`
+- Schema `UsageRulesCreateResource409ResponseBody`
+- Schema `UserCollectionFoldersDeleteResource409ResponseBody`
+- Schema `UserReportsCreateResource409ResponseBody`
+
+### Changed
+
+- Sync to new API definitions (version: 2026.12.16.1)
+
+### Removed
+
+- Schema `AlbumsArtistsUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsArtistsUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsCoverArtUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsCoverArtUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsCreateResource400ResponseBody`
+- Schema `AlbumsCreateResource403ResponseBody`
+- Schema `AlbumsDeleteResource400ResponseBody`
+- Schema `AlbumsDeleteResource403ResponseBody`
+- Schema `AlbumsItemsUpdateMultiDataRelationship400ResponseBody`
+- Schema `AlbumsItemsUpdateMultiDataRelationship403ResponseBody`
+- Schema `AlbumsUpdateResource400ResponseBody`
+- Schema `AlbumsUpdateResource403ResponseBody`
+- Schema `AlbumsUpdateResource503ResponseBody`
+- Schema `ArtistsUpdateResource400ResponseBody`
+- Schema `AtomicOperations405ResponseBody`
+- Schema `AtomicOperations406ResponseBody`
+- Schema `AtomicOperations415ResponseBody`
+- Schema `AtomicOperations422ResponseBody`
+- Schema `AtomicOperations503ResponseBody`
+- Schema `CatalogSubscriptionProductsPriceConfigurationsReadMultiDataRelationship400ResponseBody`
+- Schema `CatalogSubscriptionProductsReadByFilter400ResponseBody`
+- Schema `CollaborationInviteRedemptionsCreateResource503ResponseBody`
+- Schema `CollaborationInvitesCreateResource400ResponseBody`
+- Schema `CollaborationInvitesCreateResource403ResponseBody`
+- Schema `CollaborationInvitesCreateResource503ResponseBody`
+- Schema `CollaborationInvitesDeleteResource503ResponseBody`
+- Schema `Default405ResponseBody`
+- Schema `Default406ResponseBody`
+- Schema `Default415ResponseBody`
+- Schema `Default503ResponseBody`
+- Schema `FolderItemsCreateResource400ResponseBody`
+- Schema `FolderItemsCreateResource403ResponseBody`
+- Schema `FolderItemsCreateResource503ResponseBody`
+- Schema `FolderItemsDeleteResource403ResponseBody`
+- Schema `FolderItemsDeleteResource503ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship400ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship403ResponseBody`
+- Schema `FolderItemsParentUpdateSingleDataRelationship503ResponseBody`
+- Schema `FoldersCreateResource400ResponseBody`
+- Schema `FoldersCreateResource403ResponseBody`
+- Schema `FoldersCreateResource503ResponseBody`
+- Schema `FoldersDeleteResource400ResponseBody`
+- Schema `FoldersDeleteResource403ResponseBody`
+- Schema `FoldersDeleteResource503ResponseBody`
+- Schema `FoldersUpdateResource400ResponseBody`
+- Schema `FoldersUpdateResource403ResponseBody`
+- Schema `FoldersUpdateResource503ResponseBody`
+- Schema `Idempotency422ResponseBody`
+- Schema `PlaylistGenerationSchedulesCreateResource403ResponseBody`
+- Schema `PriceConfigurationsCreateResource400ResponseBody`
+- …and 36 more
+
 ## [0.72.0] - 2026-12-16
 
 ### Changed
