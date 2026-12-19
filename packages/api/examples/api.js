@@ -2,6 +2,7 @@
 import { credentialsProvider, init as initAuth } from '@tidal-music/auth';
 
 import { createAPIClient } from '../dist';
+import { findTopHit } from './find-top-hit.js';
 
 /**
  * Runs the example with a client ID and client secret (from https://developer.tidal.com).
@@ -258,7 +259,7 @@ async function runExample(clientId, clientSecret, searchTerm, playlistId) {
 
     results.innerHTML += '<h2>Search:</h2><h3>Page 1 Results:</h3>';
     topHits.data.forEach(hit => {
-      const item = data.included?.find(i => i.id === hit.id);
+      const item = findTopHit(data.included, hit);
       if (item) {
         const text = item.attributes.title || item.attributes.name;
         results.innerHTML += `<li><b>${hit.type}:</b>${text}</li>`;
@@ -294,7 +295,7 @@ async function runExample(clientId, clientSecret, searchTerm, playlistId) {
     } else {
       results.innerHTML += '<h3>Page 2 Results:</h3>';
       data2.data?.forEach(hit => {
-        const item = data2.included?.find(i => i.id === hit.id);
+        const item = findTopHit(data2.included, hit);
         if (item) {
           const text = item.attributes.title || item.attributes.name;
           results.innerHTML += `<li><b>${hit.type}:</b>${text}</li>`;
