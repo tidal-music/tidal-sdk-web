@@ -29,8 +29,8 @@ export interface paths {
                      * @example terms
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "terms")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, terms */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -117,6 +117,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -233,8 +235,8 @@ export interface paths {
                     countryCode?: string;
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -291,6 +293,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -360,8 +364,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albumStatistics" | "artists" | "coverArt" | "genres" | "items" | "location" | "owners" | "priceConfig" | "providers" | "replacement" | "shares" | "similarAlbums" | "suggestedCoverArts" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albumStatistics, artists, coverArt, genres, items, location, owners, priceConfig, providers, replacement, shares, similarAlbums, suggestedCoverArts, usageRules */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -464,8 +468,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albumStatistics" | "artists" | "coverArt" | "genres" | "items" | "location" | "owners" | "priceConfig" | "providers" | "replacement" | "shares" | "similarAlbums" | "suggestedCoverArts" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albumStatistics, artists, coverArt, genres, items, location, owners, priceConfig, providers, replacement, shares, similarAlbums, suggestedCoverArts, usageRules */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artists.albums
                      * @example artists.albums
@@ -615,6 +619,8 @@ export interface paths {
                      * @example albumStatistics
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included albumStatistics resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -678,6 +684,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -793,6 +801,8 @@ export interface paths {
                      * @example coverArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included coverArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -968,6 +978,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -1078,6 +1090,8 @@ export interface paths {
                      * @example location.children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included location resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: location.children.subject
                      * @example location.children.subject
@@ -1141,6 +1155,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -1334,6 +1350,8 @@ export interface paths {
                      * @example replacement
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included replacement resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: replacement
                      * @example replacement
@@ -1398,6 +1416,8 @@ export interface paths {
                      * @example shares.sharedResources
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included shares resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -1468,6 +1488,8 @@ export interface paths {
                      * @example similarAlbums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included similarAlbums resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -1533,6 +1555,8 @@ export interface paths {
                      * @example suggestedCoverArts
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included suggestedCoverArts resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -1719,8 +1743,8 @@ export interface paths {
                     countryCode?: string;
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -1819,6 +1843,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -1926,8 +1952,8 @@ export interface paths {
                      * @example acceptedArtists.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("acceptedArtists" | "owners" | "recommendedArtists")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: acceptedArtists, owners, recommendedArtists */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: acceptedArtists.albums
                      * @example acceptedArtists.albums
@@ -2019,8 +2045,8 @@ export interface paths {
                      * @example acceptedArtists.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("acceptedArtists" | "owners" | "recommendedArtists")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: acceptedArtists, owners, recommendedArtists */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: acceptedArtists.albums
                      * @example acceptedArtists.albums
@@ -2162,6 +2188,8 @@ export interface paths {
                      * @example acceptedArtists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included acceptedArtists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -2267,6 +2295,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -2325,6 +2355,8 @@ export interface paths {
                      * @example recommendedArtists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included recommendedArtists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -2440,8 +2472,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artist" | "topSellers")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artist, topSellers */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -2497,6 +2529,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -2558,6 +2592,8 @@ export interface paths {
                      * @example topSellers
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included topSellers resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -2623,8 +2659,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artist" | "topTracks")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artist, topTracks */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -2680,6 +2716,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -2741,6 +2779,8 @@ export interface paths {
                      * @example topTracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included topTracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -2815,8 +2855,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "bannerArt" | "biography" | "claimStatus" | "followers" | "following" | "logoArt" | "owners" | "profileArt" | "radio" | "roles" | "similarArtists" | "trackProviders" | "tracks" | "videos")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, bannerArt, biography, claimStatus, followers, following, logoArt, owners, profileArt, radio, roles, similarArtists, trackProviders, tracks, videos */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -2922,8 +2962,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "bannerArt" | "biography" | "claimStatus" | "followers" | "following" | "logoArt" | "owners" | "profileArt" | "radio" | "roles" | "similarArtists" | "trackProviders" | "tracks" | "videos")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, bannerArt, biography, claimStatus, followers, following, logoArt, owners, profileArt, radio, roles, similarArtists, trackProviders, tracks, videos */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -3032,6 +3072,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included albums resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -3100,6 +3142,8 @@ export interface paths {
                      * @example bannerArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included bannerArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -3205,6 +3249,8 @@ export interface paths {
                      * @example biography
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included biography resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -3317,6 +3363,8 @@ export interface paths {
                      * @example followers.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included followers resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -3381,6 +3429,8 @@ export interface paths {
                      * @example following.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included following resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -3534,6 +3584,8 @@ export interface paths {
                      * @example logoArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included logoArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -3634,6 +3686,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -3697,6 +3751,8 @@ export interface paths {
                      * @example profileArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included profileArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -3802,6 +3858,8 @@ export interface paths {
                      * @example radio.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included radio resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -3928,6 +3986,8 @@ export interface paths {
                      * @example similarArtists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included similarArtists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -4059,6 +4119,8 @@ export interface paths {
                      * @example tracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included tracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -4127,6 +4189,8 @@ export interface paths {
                      * @example videos
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included videos resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -4192,8 +4256,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artworks" | "randomArtwork")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artworks, randomArtwork */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -4244,8 +4308,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artworks" | "randomArtwork")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artworks, randomArtwork */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -4302,6 +4366,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artworks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -4360,6 +4426,8 @@ export interface paths {
                      * @example randomArtwork
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included randomArtwork resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -4420,8 +4488,8 @@ export interface paths {
                     countryCode?: string;
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -4510,8 +4578,8 @@ export interface paths {
                     countryCode?: string;
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -4568,6 +4636,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -4631,8 +4701,8 @@ export interface paths {
                      * @example priceConfigurations
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "priceConfigurations"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: priceConfigurations */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -4792,8 +4862,8 @@ export interface paths {
                 query?: {
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -4850,6 +4920,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -4910,8 +4982,8 @@ export interface paths {
                      * @example certificates
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("certificates" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: certificates, owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -4998,8 +5070,8 @@ export interface paths {
                      * @example certificates
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("certificates" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: certificates, owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -5136,6 +5208,8 @@ export interface paths {
                      * @example certificates
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included certificates resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -5194,6 +5268,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -5308,8 +5384,8 @@ export interface paths {
                      * @example subject.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.items
                      * @example subject.items
@@ -5403,8 +5479,8 @@ export interface paths {
                      * @example subject.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.items
                      * @example subject.items
@@ -5506,6 +5582,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -5565,6 +5643,8 @@ export interface paths {
                      * @example subject.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.items
                      * @example subject.items
@@ -5633,8 +5713,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "subject"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -5692,6 +5772,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -5754,8 +5836,8 @@ export interface paths {
                      * @example author.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("author" | "commentSummary" | "owners" | "reactionSummary" | "rootSubject" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: author, commentSummary, owners, reactionSummary, rootSubject, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -5851,8 +5933,8 @@ export interface paths {
                      * @example author.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("author" | "commentSummary" | "owners" | "reactionSummary" | "rootSubject" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: author, commentSummary, owners, reactionSummary, rootSubject, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: author.albums
                      * @example author.albums
@@ -5994,6 +6076,8 @@ export interface paths {
                      * @example author.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included author resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: author.albums
                      * @example author.albums
@@ -6055,6 +6139,8 @@ export interface paths {
                      * @example commentSummary.subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included commentSummary resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
                      * @example commentSummary.subject.track
@@ -6116,6 +6202,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -6174,6 +6262,8 @@ export interface paths {
                      * @example reactionSummary.subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included reactionSummary resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: reactionSummary.subject.track
                      * @example reactionSummary.subject.track
@@ -6235,6 +6325,8 @@ export interface paths {
                      * @example rootSubject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included rootSubject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: rootSubject.track
                      * @example rootSubject.track
@@ -6296,6 +6388,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -6359,8 +6453,8 @@ export interface paths {
                      * @example claimedResource
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("claimedResource" | "claimingArtist" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: claimedResource, claimingArtist, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: claimedResource
                      * @example claimedResource
@@ -6452,8 +6546,8 @@ export interface paths {
                      * @example claimedResource
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("claimedResource" | "claimingArtist" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: claimedResource, claimingArtist, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: claimedResource
                      * @example claimedResource
@@ -6515,6 +6609,8 @@ export interface paths {
                      * @example claimedResource
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included claimedResource resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: claimedResource
                      * @example claimedResource
@@ -6576,6 +6672,8 @@ export interface paths {
                      * @example claimingArtist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included claimingArtist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: claimingArtist.albums
                      * @example claimingArtist.albums
@@ -6637,6 +6735,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -6695,8 +6795,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artist" | "category")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artist, category */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -6758,6 +6858,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -6874,8 +6976,8 @@ export interface paths {
                     "filter[id]": string[];
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -6923,8 +7025,8 @@ export interface paths {
                 query?: {
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -6981,6 +7083,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -7051,8 +7155,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "subject"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -7108,6 +7212,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -7191,8 +7297,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "seedItem")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, seedItem */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7275,8 +7381,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "seedItem")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, seedItem */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7365,6 +7471,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7455,6 +7563,8 @@ export interface paths {
                      * @example seedItem
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included seedItem resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7547,8 +7657,8 @@ export interface paths {
                      * @example modules.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("modules" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: modules, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7631,6 +7741,8 @@ export interface paths {
                      * @example modules.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included modules resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -7701,6 +7813,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -7762,6 +7876,8 @@ export interface paths {
                      * @example coverArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included coverArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -7820,6 +7936,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -7895,8 +8013,8 @@ export interface paths {
                      * @example breadcrumb.children.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("breadcrumb" | "owners" | "parent" | "sharingSummary" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: breadcrumb, owners, parent, sharingSummary, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -7993,8 +8111,8 @@ export interface paths {
                      * @example breadcrumb.children.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("breadcrumb" | "owners" | "parent" | "sharingSummary" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: breadcrumb, owners, parent, sharingSummary, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: breadcrumb.children.subject
                      * @example breadcrumb.children.subject
@@ -8099,6 +8217,8 @@ export interface paths {
                      * @example breadcrumb.children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included breadcrumb resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -8164,6 +8284,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -8224,6 +8346,8 @@ export interface paths {
                      * @example parent.children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included parent resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: parent.children.subject
                      * @example parent.children.subject
@@ -8332,6 +8456,8 @@ export interface paths {
                      * @example sharingSummary.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included sharingSummary resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: sharingSummary.subject
                      * @example sharingSummary.subject
@@ -8395,6 +8521,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -8460,8 +8588,8 @@ export interface paths {
                      * @example children.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("children" | "location" | "owners" | "parent" | "preview")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: children, location, owners, parent, preview */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: children.subject
                      * @example children.subject
@@ -8555,8 +8683,8 @@ export interface paths {
                      * @example children.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("children" | "location" | "owners" | "parent" | "preview")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: children, location, owners, parent, preview */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: children.subject
                      * @example children.subject
@@ -8706,6 +8834,8 @@ export interface paths {
                      * @example children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included children resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -8771,6 +8901,8 @@ export interface paths {
                      * @example location.children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included location resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: location.children.subject
                      * @example location.children.subject
@@ -8834,6 +8966,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -8895,6 +9029,8 @@ export interface paths {
                      * @example parent.children.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included parent resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: parent.children.subject
                      * @example parent.children.subject
@@ -8958,6 +9094,8 @@ export interface paths {
                      * @example preview.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included preview resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -9234,8 +9372,8 @@ export interface paths {
                      * @example offlineInventory
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("offlineInventory" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: offlineInventory, owners */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -9329,8 +9467,8 @@ export interface paths {
                      * @example offlineInventory
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("offlineInventory" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: offlineInventory, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: offlineInventory
                      * @example offlineInventory
@@ -9398,6 +9536,8 @@ export interface paths {
                      * @example offlineInventory
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included offlineInventory resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -9545,6 +9685,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -9655,8 +9797,8 @@ export interface paths {
                      * @example track
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "track")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, track */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: track
                      * @example track
@@ -9798,6 +9940,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -9861,6 +10005,8 @@ export interface paths {
                      * @example track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included track resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: track
                      * @example track
@@ -9976,8 +10122,8 @@ export interface paths {
                      * @example collection
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("collection" | "item" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: collection, item, owners */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -10035,8 +10181,8 @@ export interface paths {
                      * @example collection
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("collection" | "item" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: collection, item, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: collection
                      * @example collection
@@ -10140,6 +10286,8 @@ export interface paths {
                      * @example collection
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included collection resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: collection
                      * @example collection
@@ -10201,6 +10349,8 @@ export interface paths {
                      * @example item
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included item resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: item
                      * @example item
@@ -10262,6 +10412,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -10374,8 +10526,8 @@ export interface paths {
                      * @example current
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("changeEventStream" | "current" | "future" | "owners" | "past")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: changeEventStream, current, future, owners, past */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -10469,8 +10621,8 @@ export interface paths {
                      * @example current
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("changeEventStream" | "current" | "future" | "owners" | "past")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: changeEventStream, current, future, owners, past */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: current
                      * @example current
@@ -10664,6 +10816,8 @@ export interface paths {
                      * @example current
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included current resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: current
                      * @example current
@@ -10767,6 +10921,8 @@ export interface paths {
                      * @example future
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included future resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -10956,6 +11112,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -11014,6 +11172,8 @@ export interface paths {
                      * @example past
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included past resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -11079,8 +11239,8 @@ export interface paths {
                      * @example playlist.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "playlist"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: playlist */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: playlist.items
                      * @example playlist.items
@@ -11172,8 +11332,8 @@ export interface paths {
                      * @example playlist.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "playlist"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: playlist */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: playlist.items
                      * @example playlist.items
@@ -11303,6 +11463,8 @@ export interface paths {
                      * @example playlist.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included playlist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: playlist.items
                      * @example playlist.items
@@ -11364,8 +11526,8 @@ export interface paths {
                      * @example baseGeneration.trackPreferences
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("baseGeneration" | "playlist" | "trackPreferences")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: baseGeneration, playlist, trackPreferences */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: baseGeneration.trackPreferences
                      * @example baseGeneration.trackPreferences
@@ -11457,8 +11619,8 @@ export interface paths {
                      * @example baseGeneration.trackPreferences
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("baseGeneration" | "playlist" | "trackPreferences")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: baseGeneration, playlist, trackPreferences */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: baseGeneration.trackPreferences
                      * @example baseGeneration.trackPreferences
@@ -11520,6 +11682,8 @@ export interface paths {
                      * @example baseGeneration.trackPreferences
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included baseGeneration resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: baseGeneration.trackPreferences
                      * @example baseGeneration.trackPreferences
@@ -11581,6 +11745,8 @@ export interface paths {
                      * @example playlist.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included playlist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: playlist.items
                      * @example playlist.items
@@ -11642,6 +11808,8 @@ export interface paths {
                      * @example trackPreferences
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included trackPreferences resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -11842,8 +12010,8 @@ export interface paths {
                      * @example curators.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("collaboratorProfiles" | "collaborators" | "coverArt" | "curators" | "items" | "ownerProfiles" | "owners" | "suggestedCoverArts")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: collaboratorProfiles, collaborators, coverArt, curators, items, ownerProfiles, owners, suggestedCoverArts */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -11944,8 +12112,8 @@ export interface paths {
                      * @example curators.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("collaboratorProfiles" | "collaborators" | "coverArt" | "curators" | "items" | "ownerProfiles" | "owners" | "suggestedCoverArts")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: collaboratorProfiles, collaborators, coverArt, curators, items, ownerProfiles, owners, suggestedCoverArts */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: curators.albums
                      * @example curators.albums
@@ -12088,6 +12256,8 @@ export interface paths {
                      * @example collaboratorProfiles
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included collaboratorProfiles resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12189,6 +12359,8 @@ export interface paths {
                      * @example collaborators
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included collaborators resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12252,6 +12424,8 @@ export interface paths {
                      * @example coverArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included coverArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12352,6 +12526,8 @@ export interface paths {
                      * @example curators.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included curators resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -12422,6 +12598,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -12614,6 +12792,8 @@ export interface paths {
                      * @example ownerProfiles
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included ownerProfiles resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12672,6 +12852,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12730,6 +12912,8 @@ export interface paths {
                      * @example suggestedCoverArts
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included suggestedCoverArts resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -12934,8 +13118,8 @@ export interface paths {
                      * @example provider
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "provider")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, provider */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -12986,6 +13170,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -13105,8 +13291,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("provider" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: provider, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -13220,6 +13406,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -13332,8 +13520,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -13391,6 +13579,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -13449,6 +13639,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -13517,8 +13709,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "subject"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -13576,6 +13768,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -13640,8 +13834,8 @@ export interface paths {
                      * @example author.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("author" | "owners" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: author, owners, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -13789,6 +13983,8 @@ export interface paths {
                      * @example author.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included author resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: author.albums
                      * @example author.albums
@@ -13850,6 +14046,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -13908,6 +14106,8 @@ export interface paths {
                      * @example subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject.track
                      * @example subject.track
@@ -13975,8 +14175,8 @@ export interface paths {
                      * @example previewGrant.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "previewGrant" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, previewGrant, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -14070,8 +14270,8 @@ export interface paths {
                      * @example previewGrant.subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "previewGrant" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, previewGrant, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: previewGrant.subject
                      * @example previewGrant.subject
@@ -14174,6 +14374,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -14232,6 +14434,8 @@ export interface paths {
                      * @example previewGrant.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included previewGrant resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: previewGrant.subject
                      * @example previewGrant.subject
@@ -14293,6 +14497,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -14362,8 +14568,8 @@ export interface paths {
                      * @example grantee.artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("grantee" | "invitation" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: grantee, invitation, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -14457,8 +14663,8 @@ export interface paths {
                      * @example grantee.artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("grantee" | "invitation" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: grantee, invitation, subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: grantee.artist.albums
                      * @example grantee.artist.albums
@@ -14591,6 +14797,8 @@ export interface paths {
                      * @example grantee.artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included grantee resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: grantee.artist.albums
                      * @example grantee.artist.albums
@@ -14649,6 +14857,8 @@ export interface paths {
                      * @example invitation.subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included invitation resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: invitation.subject
                      * @example invitation.subject
@@ -14707,6 +14917,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -14943,8 +15155,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "artists" | "playlists" | "topHits" | "tracks" | "videos")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, artists, playlists, topHits, tracks, videos */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -15025,6 +15237,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included albums resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15110,6 +15324,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15195,6 +15411,8 @@ export interface paths {
                      * @example playlists.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included playlists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15280,6 +15498,8 @@ export interface paths {
                      * @example topHits
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included topHits resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15365,6 +15585,8 @@ export interface paths {
                      * @example tracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included tracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15450,6 +15672,8 @@ export interface paths {
                      * @example videos
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included videos resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15527,8 +15751,8 @@ export interface paths {
                      * @example directHits
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("directHits" | "history")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: directHits, history */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: directHits
                      * @example directHits
@@ -15594,6 +15818,8 @@ export interface paths {
                      * @example directHits
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included directHits resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15724,8 +15950,8 @@ export interface paths {
                      * @example sharedResources
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "sharedResources")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, sharedResources */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -15821,8 +16047,8 @@ export interface paths {
                      * @example sharedResources
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("owners" | "sharedResources")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners, sharedResources */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: sharedResources
                      * @example sharedResources
@@ -15969,6 +16195,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -16028,6 +16256,8 @@ export interface paths {
                      * @example sharedResources
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included sharedResources resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -16093,8 +16323,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "subject"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: subject */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -16150,6 +16380,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -16260,8 +16492,8 @@ export interface paths {
                      * @example selectedSite
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("selectedSite" | "sites")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: selectedSite, sites */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -16318,6 +16550,8 @@ export interface paths {
                      * @example selectedSite
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included selectedSite resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -16416,6 +16650,8 @@ export interface paths {
                      * @example sites
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included sites resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -16578,8 +16814,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artworks" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artworks, owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -16717,6 +16953,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artworks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -16818,6 +17056,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -16882,8 +17122,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artworks" | "owners" | "variations")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artworks, owners, variations */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -16937,8 +17177,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artworks" | "owners" | "variations")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artworks, owners, variations */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -17076,6 +17316,8 @@ export interface paths {
                      * @example artworks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artworks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17177,6 +17419,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17235,6 +17479,8 @@ export interface paths {
                      * @example variations
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included variations resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17336,6 +17582,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17478,8 +17726,8 @@ export interface paths {
                     "filter[owners.id]": string[];
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -17566,6 +17814,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17623,8 +17873,8 @@ export interface paths {
                     "filter[owners.id]": string[];
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -17675,6 +17925,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -17783,8 +18035,8 @@ export interface paths {
                      * @example items.topTracks
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: items.topTracks
                      * @example items.topTracks
@@ -17846,6 +18098,8 @@ export interface paths {
                      * @example items.topTracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -17909,8 +18163,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "squareConnection")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, squareConnection */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -17967,6 +18221,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -18025,6 +18281,8 @@ export interface paths {
                      * @example squareConnection
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included squareConnection resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -18081,8 +18339,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: items
                      * @example items
@@ -18144,6 +18402,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -18209,8 +18469,8 @@ export interface paths {
                      * @example priceChange
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "priceChange"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: priceChange */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -18355,6 +18615,8 @@ export interface paths {
                      * @example priceChange
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included priceChange resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -18460,8 +18722,8 @@ export interface paths {
                 query?: {
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -18518,6 +18780,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -18781,7 +19045,7 @@ export interface paths {
         /**
          * Create single trackSourceFile.
          * @description Create a track source file. <p/>
-         *     The response contains a upload link that must be used to upload the actual content.<p/>
+         *     The response contains an upload link that must be used to upload the actual content.<p/>
          *     The headers in the upload link response must be sent doing the actual upload.
          */
         post: {
@@ -18842,8 +19106,8 @@ export interface paths {
                      * @example commentSummary.subject.track
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("commentSummary" | "owners" | "reactionSummary" | "track")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: commentSummary, owners, reactionSummary, track */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
                      * @example commentSummary.subject.track
@@ -18907,6 +19171,8 @@ export interface paths {
                      * @example commentSummary.subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included commentSummary resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: commentSummary.subject.track
                      * @example commentSummary.subject.track
@@ -18970,6 +19236,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -19030,6 +19298,8 @@ export interface paths {
                      * @example reactionSummary.subject.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included reactionSummary resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: reactionSummary.subject.track
                      * @example reactionSummary.subject.track
@@ -19093,6 +19363,8 @@ export interface paths {
                      * @example track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included track resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: track
                      * @example track
@@ -19158,8 +19430,8 @@ export interface paths {
                     countryCode?: string;
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -19216,6 +19488,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -19285,8 +19559,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "artists" | "credits" | "download" | "genres" | "lyrics" | "metadataStatus" | "owners" | "priceConfig" | "providers" | "radio" | "replacement" | "shares" | "similarTracks" | "sourceFile" | "suggestedTracks" | "trackStatistics" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, artists, credits, download, genres, lyrics, metadataStatus, owners, priceConfig, providers, radio, replacement, shares, similarTracks, sourceFile, suggestedTracks, trackStatistics, usageRules */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -19389,8 +19663,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "artists" | "credits" | "download" | "genres" | "lyrics" | "metadataStatus" | "owners" | "priceConfig" | "providers" | "radio" | "replacement" | "shares" | "similarTracks" | "sourceFile" | "suggestedTracks" | "trackStatistics" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, artists, credits, download, genres, lyrics, metadataStatus, owners, priceConfig, providers, radio, replacement, shares, similarTracks, sourceFile, suggestedTracks, trackStatistics, usageRules */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -19545,6 +19819,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included albums resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -19660,6 +19936,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -19770,6 +20048,8 @@ export interface paths {
                      * @example credits.artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included credits resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -19835,6 +20115,8 @@ export interface paths {
                      * @example download
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included download resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -19958,6 +20240,8 @@ export interface paths {
                      * @example lyrics.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included lyrics resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -20081,6 +20365,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /** @description Share code used as a bearer credential for the resource. */
@@ -20274,6 +20560,8 @@ export interface paths {
                      * @example radio.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included radio resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -20344,6 +20632,8 @@ export interface paths {
                      * @example replacement
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included replacement resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: replacement
                      * @example replacement
@@ -20408,6 +20698,8 @@ export interface paths {
                      * @example shares.sharedResources
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included shares resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -20478,6 +20770,8 @@ export interface paths {
                      * @example similarTracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included similarTracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -20543,6 +20837,8 @@ export interface paths {
                      * @example sourceFile.track
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included sourceFile resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: sourceFile.track
                      * @example sourceFile.track
@@ -20611,6 +20907,8 @@ export interface paths {
                      * @example suggestedTracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included suggestedTracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -20676,6 +20974,8 @@ export interface paths {
                      * @example trackStatistics
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included trackStatistics resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Share code used as a bearer credential for the resource. */
                     shareCode?: string;
                 };
@@ -20949,8 +21249,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -21019,6 +21319,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -21173,6 +21475,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -21231,8 +21535,8 @@ export interface paths {
                      * @example items.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -21301,6 +21605,8 @@ export interface paths {
                      * @example items.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -21455,6 +21761,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -21515,8 +21823,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners" | "userCollection")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners, userCollection */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: items.items
                      * @example items.items
@@ -21608,8 +21916,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners" | "userCollection")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners, userCollection */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: items.items
                      * @example items.items
@@ -21751,6 +22059,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -21900,6 +22210,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -21958,6 +22270,8 @@ export interface paths {
                      * @example userCollection.items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included userCollection resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: userCollection.items.items
                      * @example userCollection.items.items
@@ -22019,8 +22333,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -22090,6 +22404,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -22239,6 +22555,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -22297,8 +22615,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: items
                      * @example items
@@ -22360,6 +22678,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -22507,6 +22827,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -22565,8 +22887,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -22635,6 +22957,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -22789,6 +23113,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -22847,8 +23173,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("items" | "owners")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items, owners */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -22917,6 +23243,8 @@ export interface paths {
                      * @example items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -23071,6 +23399,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -23129,8 +23459,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -23197,6 +23527,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -23316,8 +23648,8 @@ export interface paths {
                     "filter[owners.id]": string[];
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -23403,8 +23735,8 @@ export interface paths {
                 query?: {
                     /** @description Include related resources. Available relationships: owners */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "owners"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: owners */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -23457,6 +23789,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -23511,8 +23845,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -23579,6 +23913,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -23651,8 +23987,8 @@ export interface paths {
                      * @example actors.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("actors" | "comment" | "subject")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: actors, comment, subject */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -23710,6 +24046,8 @@ export interface paths {
                      * @example actors.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included actors resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -23773,6 +24111,8 @@ export interface paths {
                      * @example comment.author.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included comment resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: comment.author.albums
                      * @example comment.author.albums
@@ -23834,6 +24174,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -23987,8 +24329,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -24055,6 +24397,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -24123,8 +24467,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "items"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: items */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -24191,6 +24535,8 @@ export interface paths {
                      * @example items.items
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included items resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -24259,8 +24605,8 @@ export interface paths {
                      * @example activePlayer.offlineInventory
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("activePlayer" | "availablePlayers" | "changeEventStream" | "playQueue")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: activePlayer, availablePlayers, changeEventStream, playQueue */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: activePlayer.offlineInventory
                      * @example activePlayer.offlineInventory
@@ -24364,6 +24710,8 @@ export interface paths {
                      * @example activePlayer.offlineInventory
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included activePlayer resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: activePlayer.offlineInventory
                      * @example activePlayer.offlineInventory
@@ -24467,6 +24815,8 @@ export interface paths {
                      * @example availablePlayers.offlineInventory
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included availablePlayers resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -24666,6 +25016,8 @@ export interface paths {
                      * @example playQueue.current
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included playQueue resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: playQueue.current
                      * @example playQueue.current
@@ -24769,8 +25121,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("artists" | "owners" | "tracks" | "videos")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artists, owners, tracks, videos */
+                    includeLinkage?: string[];
                     /**
                      * @description BCP 47 locale (e.g., en-US, nb-NO, pt-BR). Defaults to en-US if not provided or unsupported.
                      * @example en-US
@@ -24837,6 +25189,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -24984,6 +25338,8 @@ export interface paths {
                      * @example owners
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included owners resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -25042,6 +25398,8 @@ export interface paths {
                      * @example tracks
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included tracks resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -25189,6 +25547,8 @@ export interface paths {
                      * @example videos
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included videos resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -25390,8 +25750,8 @@ export interface paths {
                      * @example decision
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "decision"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: decision */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path?: never;
@@ -25442,6 +25802,8 @@ export interface paths {
                      * @example decision
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included decision resources without related content. */
+                    includeLinkage?: string[];
                 };
                 header?: never;
                 path: {
@@ -25498,8 +25860,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: "artist"[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: artist */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -25561,6 +25923,8 @@ export interface paths {
                      * @example artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artist resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: artist.albums
                      * @example artist.albums
@@ -25684,8 +26048,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "artists" | "credits" | "providers" | "replacement" | "similarVideos" | "suggestedVideos" | "thumbnailArt" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, artists, credits, providers, replacement, similarVideos, suggestedVideos, thumbnailArt, usageRules */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -25746,8 +26110,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("albums" | "artists" | "credits" | "providers" | "replacement" | "similarVideos" | "suggestedVideos" | "thumbnailArt" | "usageRules")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: albums, artists, credits, providers, replacement, similarVideos, suggestedVideos, thumbnailArt, usageRules */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: albums
                      * @example albums
@@ -25814,6 +26178,8 @@ export interface paths {
                      * @example albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included albums resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -25882,6 +26248,8 @@ export interface paths {
                      * @example artists.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included artists resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -25945,6 +26313,8 @@ export interface paths {
                      * @example credits.artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included credits resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -26076,6 +26446,8 @@ export interface paths {
                      * @example replacement
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included replacement resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: replacement
                      * @example replacement
@@ -26142,6 +26514,8 @@ export interface paths {
                      * @example similarVideos
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included similarVideos resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -26210,6 +26584,8 @@ export interface paths {
                      * @example suggestedVideos
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included suggestedVideos resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -26278,6 +26654,8 @@ export interface paths {
                      * @example thumbnailArt
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included thumbnailArt resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                 };
@@ -26399,8 +26777,8 @@ export interface paths {
                      * @example comments.author.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("comments" | "reactions" | "subject" | "viewer")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: comments, reactions, subject, viewer */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: comments.author.albums
                      * @example comments.author.albums
@@ -26456,8 +26834,8 @@ export interface paths {
                      * @example comments.author.albums
                      */
                     include?: string[];
-                    /** @description Comma-separated direct relationships to return as linkage only, without related content. */
-                    includeLinkage?: ("comments" | "reactions" | "subject" | "viewer")[];
+                    /** @description Return relationship linkage without related content. Available direct relationships: comments, reactions, subject, viewer */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: comments.author.albums
                      * @example comments.author.albums
@@ -26516,6 +26894,8 @@ export interface paths {
                      * @example comments.author.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included comments resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -26576,6 +26956,8 @@ export interface paths {
                      * @example reactions.author.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included reactions resources without related content. */
+                    includeLinkage?: string[];
                     /** @description Server-generated cursor value pointing a certain page of items. Optional, targets first page if not specified */
                     "page[cursor]"?: string;
                     /**
@@ -26636,6 +27018,8 @@ export interface paths {
                      * @example subject
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included subject resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: subject
                      * @example subject
@@ -26694,6 +27078,8 @@ export interface paths {
                      * @example viewer.artist.albums
                      */
                     include?: string[];
+                    /** @description Return nested relationship linkage on included viewer resources without related content. */
+                    includeLinkage?: string[];
                     /**
                      * @description Applies context-dependent replacements to media resource identifiers in selected relationships without changing stored data. Paths are comma-separated and follow `include` syntax. Example: viewer.artist.albums
                      * @example viewer.artist.albums
