@@ -9,6 +9,7 @@
  * where B is the base delay, n is the zero-based retry number, j is a random
  * jitter factor in [0.8, 1) and M is the maximum delay.
  *
+ * Retry-After sets a minimum delay. If it exceeds M, return the response.
  * Write requests (POST/PATCH/PUT/DELETE) are passed through untouched.
  */
 
@@ -86,10 +87,12 @@ export function fetchWithRetry(
         if (retries.status >= policies.status.maxRetries) {
           return attempt.response;
         }
-        await sleep(
-          backoffDelay(policies.status, retries.status),
-          input.signal,
-        );
+        const minimum = retryAfterMs(attempt.response.headers);
+        if (minimum > policies.status.maxDelayMs) {
+          return attempt.response;
+        }
+        const delay = backoffDelay(policies.status, retries.status);
+        await sleep(Math.max(minimum, delay), input.signal);
         retries.status += 1;
         continue;
       }
@@ -126,6 +129,18 @@ function resolvePolicies(options: RetryOptions): RetryPolicies {
 
 function isRetryableStatus(status: number): boolean {
   return status === 429 || (status >= 500 && status < 600);
+}
+
+function retryAfterMs(headers: Headers): number {
+  const value = headers.get('Retry-After');
+  if (!value) {
+    return 0;
+  }
+  if (/^\d+$/.test(value)) {
+    return Number(value) * 1_000;
+  }
+  const date = /^[a-z]{3}/i.test(value) ? Date.parse(value) : NaN;
+  return Number.isNaN(date) ? 0 : date - new Date().getTime();
 }
 
 /** D = min(B * 2 ** n * j, M), with jitter j in [0.8, 1). */
