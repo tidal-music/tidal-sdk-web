@@ -9793,6 +9793,11 @@ export interface paths {
             parameters: {
                 query?: {
                     /**
+                     * @description ISO 3166-1 alpha-2 country code
+                     * @example US
+                     */
+                    countryCode?: string;
+                    /**
                      * @description Include related resources. Available relationships: owners, track
                      * @example track
                      */
@@ -20235,6 +20240,11 @@ export interface paths {
         get: {
             parameters: {
                 query?: {
+                    /**
+                     * @description ISO 3166-1 alpha-2 country code
+                     * @example US
+                     */
+                    countryCode?: string;
                     /**
                      * @description Include related resources. Available relationships: lyrics
                      * @example lyrics.track
