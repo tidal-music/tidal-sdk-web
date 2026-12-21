@@ -74,7 +74,7 @@
     "cypress": "16.6.0",
     "esbuild": "0.28.2",
     "js-levenshtein": "1.1.6",
-    "rollup": "4.71.1",
+    "rollup": "5.0.4",
     "shaka-player": "5.3.9",
     "sinon": "22.1.0",
     "@typescript/native": "npm:typescript@7.1.2",
