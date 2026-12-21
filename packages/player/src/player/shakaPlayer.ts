@@ -10,7 +10,11 @@ import * as Config from '../config.js';
 import { events } from '../event-bus.js';
 import * as StreamingMetrics from '../internal/event-tracking/streaming-metrics/index.js';
 import { composePlaybackContext } from '../internal/helpers/compose-playback-context.js';
-import type { StreamInfo } from '../internal/helpers/manifest-parser.js';
+import {
+  isLocalSession,
+  type LocalPlaybackInfo,
+  type ShakaStreamInfo,
+} from '../internal/helpers/local-playback.js';
 import { createMediaElementErrorCircuitBreaker } from '../internal/helpers/media-element-error-circuit-breaker.js';
 import type { PlaybackInfo } from '../internal/helpers/playback-info-resolver.js';
 import { timestamps } from '../internal/helpers/streaming-metrics-timestamps.js';
@@ -30,11 +34,16 @@ import {
   mediaElementOne,
   mediaElementTwo,
 } from './audio-context-store.js';
-import type { LoadPayload } from './basePlayer.js';
+import type { LoadPayload as CatalogPayload } from './basePlayer.js';
 import { BasePlayer } from './basePlayer.js';
 import * as FairplayDRM from './fairplay-drm.js';
 import { registerStalls } from './stalls.js';
 import { playerState } from './state.js';
+
+type LoadPayload = Omit<CatalogPayload, 'playbackInfo' | 'streamInfo'> & {
+  playbackInfo: LocalPlaybackInfo | PlaybackInfo;
+  streamInfo: ShakaStreamInfo;
+};
 
 let outputDevices: OutputDevices | undefined;
 
@@ -1040,8 +1049,8 @@ export default class ShakaPlayer extends BasePlayer {
 
     assetUriOrPreloader: shaka.media.PreloadManager | string;
     mediaProduct: MediaProduct;
-    playbackInfo: PlaybackInfo;
-    streamInfo: StreamInfo;
+    playbackInfo: LocalPlaybackInfo | PlaybackInfo;
+    streamInfo: ShakaStreamInfo;
   }) {
     this.debugLog('loadAndDispatchMediaProductTransition');
     this.currentTime = assetPosition;
@@ -1050,6 +1059,9 @@ export default class ShakaPlayer extends BasePlayer {
     const mediaElement = this.#getActiveMediaElement();
 
     if (!shakaInstance || !mediaElement) {
+      if ('local' in playbackInfo) {
+        throw new Error('Shaka playback is unavailable.');
+      }
       return;
     }
 
@@ -1130,7 +1142,11 @@ export default class ShakaPlayer extends BasePlayer {
     }
 
     try {
-      await shakaInstance.load(assetUriOrPreloader, assetPosition);
+      await shakaInstance.load(
+        assetUriOrPreloader,
+        assetPosition,
+        'local' in playbackInfo ? playbackInfo.mimeType : undefined,
+      );
       this.debugLog('Load completed successfully');
     } catch (e) {
       const error = e as shaka.extern.Error;
@@ -1148,6 +1164,9 @@ export default class ShakaPlayer extends BasePlayer {
       // hasStarted() is false, so the placeholder mediaProductTransition and
       // saved streamInfo would otherwise leak in streamingSessionStore.
       streamingSessionStore.deleteSession(streamInfo.streamingSessionId);
+      if ('local' in playbackInfo) {
+        throw e;
+      }
       return;
     }
 
@@ -1257,6 +1276,46 @@ export default class ShakaPlayer extends BasePlayer {
       this.#mediaElementEventHandlers.seekedHandler,
       { passive: true },
     );
+  }
+
+  #replaceInactiveSession(
+    inactiveMediaElement: HTMLMediaElement,
+    streamingSessionId: string,
+  ) {
+    // If the inactive player still holds a pending session (from a previous
+    // track whose 'ended' event hasn't fired yet after a crossfade swap),
+    // finalize it now before overwriting -- otherwise the ended event would
+    // later finish the new (wrong) session id.
+    const inactivePendingSessionId =
+      this.#activePlayer === 1
+        ? this.#playerTwoSessionId
+        : this.#playerOneSessionId;
+
+    if (inactivePendingSessionId) {
+      this.debugLog(
+        `Finalizing pending session ${inactivePendingSessionId} on inactive player before preload`,
+      );
+      const savedPlaybackState = this.playbackState;
+      const savedCurrentSessionId = this.currentStreamingSessionId;
+      const savedCurrentTime = this.currentTime;
+
+      if (inactiveMediaElement.readyState > HTMLMediaElement.HAVE_NOTHING) {
+        this.currentTime = inactiveMediaElement.currentTime;
+      }
+      this.currentStreamingSessionId = inactivePendingSessionId;
+      this.finishCurrentMediaProduct('completed', true);
+
+      this.currentStreamingSessionId = savedCurrentSessionId;
+      this.playbackState = savedPlaybackState;
+      this.currentTime = savedCurrentTime;
+    }
+
+    // Track which session is on which player
+    if (this.#activePlayer === 1) {
+      this.#playerTwoSessionId = streamingSessionId;
+    } else {
+      this.#playerOneSessionId = streamingSessionId;
+    }
   }
 
   #scheduleCrossfadeTrigger() {
@@ -1682,6 +1741,9 @@ export default class ShakaPlayer extends BasePlayer {
     const shakaInstance = this.#getActiveShakaInstance();
 
     if (!shakaInstance || !mediaElement) {
+      if ('local' in playbackInfo) {
+        throw new Error('Shaka playback is unavailable.');
+      }
       return;
     }
 
@@ -1726,6 +1788,9 @@ export default class ShakaPlayer extends BasePlayer {
     const inactiveMediaElement = this.#getInactiveMediaElement();
 
     if (!inactiveShakaInstance || !inactiveMediaElement) {
+      if ('local' in payload.playbackInfo) {
+        throw new Error('Shaka preload is unavailable.');
+      }
       console.warn('Inactive Shaka instance or media element not initialized.');
       return;
     }
@@ -1737,40 +1802,10 @@ export default class ShakaPlayer extends BasePlayer {
     // Set preloaded session ID BEFORE loading to handle adaptation events
     this.preloadedStreamingSessionId = payload.streamInfo.streamingSessionId;
 
-    // If the inactive player still holds a pending session (from a previous
-    // track whose 'ended' event hasn't fired yet after a crossfade swap),
-    // finalize it now before overwriting -- otherwise the ended event would
-    // later finish the new (wrong) session id.
-    const inactivePendingSessionId =
-      this.#activePlayer === 1
-        ? this.#playerTwoSessionId
-        : this.#playerOneSessionId;
-
-    if (inactivePendingSessionId) {
-      this.debugLog(
-        `Finalizing pending session ${inactivePendingSessionId} on inactive player before preload`,
-      );
-      const savedPlaybackState = this.playbackState;
-      const savedCurrentSessionId = this.currentStreamingSessionId;
-      const savedCurrentTime = this.currentTime;
-
-      if (inactiveMediaElement.readyState > HTMLMediaElement.HAVE_NOTHING) {
-        this.currentTime = inactiveMediaElement.currentTime;
-      }
-      this.currentStreamingSessionId = inactivePendingSessionId;
-      this.finishCurrentMediaProduct('completed', true);
-
-      this.currentStreamingSessionId = savedCurrentSessionId;
-      this.playbackState = savedPlaybackState;
-      this.currentTime = savedCurrentTime;
-    }
-
-    // Track which session is on which player
-    if (this.#activePlayer === 1) {
-      this.#playerTwoSessionId = payload.streamInfo.streamingSessionId;
-    } else {
-      this.#playerOneSessionId = payload.streamInfo.streamingSessionId;
-    }
+    this.#replaceInactiveSession(
+      inactiveMediaElement,
+      payload.streamInfo.streamingSessionId,
+    );
 
     // Save a placeholder media product transition BEFORE load()
     // This ensures it exists when Shaka fires adaptation events during load
@@ -1795,7 +1830,13 @@ export default class ShakaPlayer extends BasePlayer {
 
     try {
       // Load into inactive player - Shaka will start buffering automatically
-      await inactiveShakaInstance.load(payload.streamInfo.streamUrl);
+      await inactiveShakaInstance.load(
+        payload.streamInfo.streamUrl,
+        0,
+        'local' in payload.playbackInfo
+          ? payload.playbackInfo.mimeType
+          : undefined,
+      );
       this.debugLog('Next track loaded in inactive player');
 
       // Set volume to 0 and position to 0
@@ -1905,6 +1946,12 @@ export default class ShakaPlayer extends BasePlayer {
       // or buffering). A precise setTimeout makes the trigger reliable.
       this.#scheduleCrossfadeTrigger();
     } catch (error) {
+      if (
+        this.preloadedStreamingSessionId !==
+        payload.streamInfo.streamingSessionId
+      ) {
+        return;
+      }
       console.error('Failed to load next track:', error);
 
       try {
@@ -1927,6 +1974,9 @@ export default class ShakaPlayer extends BasePlayer {
         this.#playerTwoSessionId = undefined;
       } else {
         this.#playerOneSessionId = undefined;
+      }
+      if ('local' in payload.playbackInfo) {
+        throw error;
       }
     }
   }
@@ -2047,6 +2097,7 @@ export default class ShakaPlayer extends BasePlayer {
 
     // Capture before unloadPreloadedMediaProduct() clears it -- we use this
     // below to skip the redundant inactive-player unload in the unload-loop.
+    const outgoingSessionId = this.currentStreamingSessionId;
     const hadPreloadToTearDown =
       !keepPreload && !!this.preloadedStreamingSessionId;
 
@@ -2125,6 +2176,9 @@ export default class ShakaPlayer extends BasePlayer {
     }
 
     await Promise.all(promises);
+    if (outgoingSessionId && isLocalSession(outgoingSessionId)) {
+      streamingSessionStore.deleteSession(outgoingSessionId);
+    }
   }
 
   // eslint-disable-next-line @typescript-eslint/no-misused-promises

@@ -1,4 +1,4 @@
-import type { MediaProduct } from '../../api/interfaces.js';
+import type { MediaProduct, PlaybackOptions } from '../../api/interfaces.js';
 import * as Config from '../../config.js';
 import { generateGUID } from '../../internal/helpers/generate-guid.js';
 import { getIsPostPaywall } from '../../internal/helpers/get-is-post-paywall.js';
@@ -8,33 +8,50 @@ import type { PlaybackInfo } from '../../internal/helpers/playback-info-resolver
 import {
   cancelQueuedOnendedHandler,
   getAppropriatePlayer,
+  getLocalAudioPlayer,
   maybeSwitchPlayerOnEnd,
   predictPlayerType,
+  setActivePlayer,
   unloadPreloadedMediaProduct,
 } from '../../player/index.js';
 import { playerState } from '../../player/state.js';
 import * as PlayLog from '../event-tracking/play-log/index.js';
 import * as StreamingMetrics from '../event-tracking/streaming-metrics/index.js';
+import {
+  localPayload,
+  sourceKey,
+  isLocalSession,
+} from '../helpers/local-playback.js';
 import { streamingSessionStore } from '../helpers/streaming-session-store.js';
 import { credentialsProviderStore, eventSenderStore } from '../index.js';
 import { trueTime } from '../true-time.js';
 
-let controller: AbortController;
+let controller: AbortController | undefined;
+
+export function cancelPendingNext() {
+  controller?.abort();
+  latestNextCall = undefined;
+}
 
 /**
  * Cache the latest next call to assert on it for subsequent load and
  * next calls, to re-use the promise for the same media products.
  */
-export let latestNextCall: {
-  mediaProduct: MediaProduct | undefined;
-  promise: ReturnType<typeof _setNext>;
-};
+export let latestNextCall:
+  | {
+      mediaProduct: MediaProduct | undefined;
+      promise: ReturnType<typeof _setNext>;
+      sourceKey?: string;
+    }
+  | undefined;
 
 async function _setNext(
-  mediaProduct?: MediaProduct,
-  sessionTags: Array<string> = [],
+  mediaProduct: MediaProduct | undefined,
+  sessionTags: Array<string>,
+  { source }: PlaybackOptions,
+  signal: AbortSignal,
 ) {
-  if (!eventSenderStore.hasEventSender()) {
+  if (mediaProduct && !source && !eventSenderStore.hasEventSender()) {
     throw new Error('Playback not allowed without an event sender.');
   }
 
@@ -45,6 +62,46 @@ async function _setNext(
     return unloadPreloadedMediaProduct();
   }
 
+  if (source) {
+    const player = await getLocalAudioPlayer();
+    await player.ready;
+    if (signal.aborted) {
+      return;
+    }
+    await unloadPreloadedMediaProduct();
+    if (signal.aborted) {
+      return;
+    }
+    if (!playerState.activePlayer) {
+      setActivePlayer(player);
+    }
+    playerState.preloadPlayer = player;
+    const payload = localPayload(mediaProduct, source, 0);
+    try {
+      await player.next(payload);
+      if (!signal.aborted) {
+        maybeSwitchPlayerOnEnd(player);
+      }
+    } catch (error) {
+      streamingSessionStore.deleteSession(
+        payload.streamInfo.streamingSessionId,
+      );
+      throw error;
+    }
+    return;
+  }
+
+  if (isLocalSession(playerState.preloadedStreamingSessionId)) {
+    await unloadPreloadedMediaProduct();
+  }
+  return preloadCatalogProduct(mediaProduct, sessionTags, signal);
+}
+
+async function preloadCatalogProduct(
+  mediaProduct: MediaProduct,
+  sessionTags: Array<string>,
+  signal: AbortSignal,
+) {
   const streamingSessionId = generateGUID();
 
   // For repeat playbacks, we clone the streaming session to a new streaming session id.
@@ -121,12 +178,17 @@ async function _setNext(
 
   const mimeType = playbackInfo.manifestMimeType;
 
-  playerState.preloadPlayer = await getAppropriatePlayer(
+  const preloadPlayer = await getAppropriatePlayer(
     mediaProduct.productType,
     'trackId' in playbackInfo ? playbackInfo.audioQuality : undefined,
     mimeType,
   );
 
+  if (signal.aborted) {
+    streamingSessionStore.deleteSession(streamingSessionId);
+    return;
+  }
+  playerState.preloadPlayer = preloadPlayer;
   const streamInfo = parseManifest(playbackInfo);
 
   streamingSessionStore.saveStreamInfo(
@@ -188,7 +250,9 @@ async function _setNext(
     });
   }
 
-  maybeSwitchPlayerOnEnd(playerState.preloadPlayer);
+  if (!signal.aborted) {
+    maybeSwitchPlayerOnEnd(preloadPlayer);
+  }
 }
 
 /**
@@ -203,6 +267,7 @@ async function _setNext(
 export function setNext(
   mediaProduct?: MediaProduct,
   sessionTags: Array<string> = [],
+  { source }: PlaybackOptions = {},
 ) {
   /**
    * If next has already been called with the same media product,
@@ -212,6 +277,7 @@ export function setNext(
   if (
     mediaProduct !== undefined &&
     latestNextCall &&
+    latestNextCall.sourceKey === sourceKey(source) &&
     latestNextCall.mediaProduct?.productId === mediaProduct.productId
   ) {
     // Spam protection, return same promise as before
@@ -220,14 +286,22 @@ export function setNext(
     }
   }
 
-  controller = new AbortController();
-  const promise = _setNext(mediaProduct, sessionTags).then(() => {
-    controller.abort('done');
+  controller?.abort();
+  const request = new AbortController();
+  controller = request;
+  const promise = _setNext(
+    mediaProduct,
+    sessionTags,
+    { source },
+    request.signal,
+  ).finally(() => {
+    request.abort('done');
   });
 
   latestNextCall = {
     mediaProduct,
     promise,
+    sourceKey: sourceKey(source),
   };
 
   return promise;
