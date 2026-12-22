@@ -24658,7 +24658,7 @@ export interface paths {
         head?: never;
         /**
          * Update single userPlaybackState.
-         * @description Updates existing userPlaybackState.
+         * @description Atomically applies active-player selection, then playback status.
          */
         patch: {
             parameters: {
@@ -24694,7 +24694,7 @@ export interface paths {
                 400: components["responses"]["Default400Response"];
                 403: components["responses"]["Default403Response"];
                 404: components["responses"]["Default404Response"];
-                409: components["responses"]["Idempotency409Response"];
+                409: components["responses"]["UserPlaybackStatesUpdateResource409Response"];
                 429: components["responses"]["Default429Response"];
                 500: components["responses"]["Default500Response"];
             };
@@ -38354,19 +38354,48 @@ export interface components {
             /** @enum {string} */
             type: "playQueues";
         };
+        /** @description Selects without attachment or heartbeat; null data clears. */
+        UserPlaybackStatesUpdateOperation_ActivePlayer: {
+            data: components["schemas"]["UserPlaybackStatesUpdateOperation_Player"] | (never | null);
+        };
         UserPlaybackStatesUpdateOperation_Payload: {
             data: components["schemas"]["UserPlaybackStatesUpdateOperation_Payload_Data"];
         };
         UserPlaybackStatesUpdateOperation_Payload_Data: {
-            attributes: components["schemas"]["UserPlaybackStatesUpdateOperation_Payload_Data_Attributes"];
+            attributes?: components["schemas"]["UserPlaybackStatesUpdateOperation_Payload_Data_Attributes"];
             /** @description Also accepts `me`. */
             id: string;
+            relationships?: components["schemas"]["UserPlaybackStatesUpdateOperation_Payload_Data_Relationships"];
             /** @enum {string} */
             type: "userPlaybackStates";
         };
         UserPlaybackStatesUpdateOperation_Payload_Data_Attributes: {
-            /** @enum {string} */
+            /**
+             * @description Requested playback status for the selected play queue and active player.
+             * @enum {string}
+             */
             playbackStatus?: "PLAYING" | "PAUSED";
+        };
+        UserPlaybackStatesUpdateOperation_Payload_Data_Relationships: {
+            activePlayer?: components["schemas"]["UserPlaybackStatesUpdateOperation_ActivePlayer"];
+        };
+        UserPlaybackStatesUpdateOperation_Player: {
+            id: string;
+            /** @enum {string} */
+            type: "installations";
+        };
+        UserPlaybackStatesUpdateResource409ResponseBody: {
+            errors: {
+                /**
+                 * @example CONFLICT
+                 * @enum {string}
+                 */
+                code: "CONFLICT" | "IDEMPOTENT_REQUEST_IN_PROGRESS" | "IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH";
+                /** @example Resource conflict */
+                detail?: string;
+                /** @example 409 */
+                status: string;
+            }[];
         };
         UserPlaybackStates_ActivePlayer_Single_Relationship_Data_Document: components["schemas"]["UserPlaybackStates_ActivePlayer_Single_Relationship_Object"] & components["schemas"]["Top_Level_Included"];
         /** @description Target resource types: `installations`. */
@@ -41057,6 +41086,21 @@ export interface components {
             };
             content: {
                 "application/vnd.api+json": components["schemas"]["UserDataExportsCreateResource409ResponseBody"];
+            };
+        };
+        /**
+         * @description `CONFLICT`: Resource conflict
+         *
+         *     `IDEMPOTENT_REQUEST_IN_PROGRESS`: Request already in progress for this idempotency key
+         *
+         *     `IDEMPOTENT_REQUEST_PAYLOAD_MISMATCH`: Idempotency key reused for a different request
+         */
+        UserPlaybackStatesUpdateResource409Response: {
+            headers: {
+                [name: string]: unknown;
+            };
+            content: {
+                "application/vnd.api+json": components["schemas"]["UserPlaybackStatesUpdateResource409ResponseBody"];
             };
         };
         /**
