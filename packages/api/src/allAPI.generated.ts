@@ -11055,7 +11055,7 @@ export interface paths {
         head?: never;
         /**
          * Update future relationship ("to-many").
-         * @description Incrementally moves existing future occurrences selected by data[].meta.itemId, in their current queue order, before meta.positionBefore. Preserves memberships and unselected entries' metadata and relative order. Empty data is rejected. Returns empty data and meta.revision as an acknowledgement.
+         * @description Incrementally moves existing future occurrences selected by data[].meta.itemId, in their current queue order, before meta.positionBefore, or to the back when meta is omitted. Preserves memberships and unselected entries' metadata and relative order. Empty data is rejected. Returns empty data and meta.revision as an acknowledgement.
          */
         patch: {
             parameters: {
@@ -31719,7 +31719,7 @@ export interface components {
         };
         PlayQueuesFutureRelationshipUpdateOperation_Payload: {
             data: components["schemas"]["PlayQueuesFutureRelationshipUpdateOperation_Payload_Data"][];
-            meta: {
+            meta?: {
                 /**
                  * @description Relationship mutation mode. INCREMENTAL updates selected existing entries without adding or removing memberships; REPLACE_ALL replaces the complete membership and its order where applicable. Omission defaults to INCREMENTAL.
                  * @default INCREMENTAL
@@ -31727,6 +31727,13 @@ export interface components {
                  */
                 mode: "INCREMENTAL";
                 positionBefore: string;
+            } | {
+                /**
+                 * @description Relationship mutation mode. INCREMENTAL updates selected existing entries without adding or removing memberships; REPLACE_ALL replaces the complete membership and its order where applicable. Omission defaults to INCREMENTAL.
+                 * @default INCREMENTAL
+                 * @enum {string}
+                 */
+                mode: "INCREMENTAL";
             };
         };
         PlayQueuesFutureRelationshipUpdateOperation_Payload_Data: {
