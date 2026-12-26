@@ -9,7 +9,7 @@ overrides:
   "ajv@>=8": 8.20.0
   "basic-ftp": 6.2.6
   "diff@>=5 <6": 9.0.0
-  "diff@>=8": 9.0.0
+  "diff@>=8": 10.0.1
   "flatted": 3.6.1
   "js-yaml@>=4": 4.3.3
   "koa": 3.3.1
